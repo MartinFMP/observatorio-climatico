@@ -15,6 +15,7 @@ from pathlib import Path
 import re
 import sys
 from zoneinfo import ZoneInfo
+from urllib.error import HTTPError, URLError
 
 from fuentes_lluvias.cliente import JsonClient, write_json
 from fuentes_lluvias.modelo import build_series, load_csv, merge_observations, normalize_department, save_csv
@@ -30,6 +31,59 @@ def periods_between(start, end):
     while cursor <= last:
         yield cursor.strftime('%Y%m')
         cursor = date(cursor.year + (cursor.month == 12), cursor.month % 12 + 1, 1)
+
+
+def transient_inventory_error(error):
+    cause = error.__cause__ if isinstance(error.__cause__, HTTPError) else error
+    if isinstance(cause, HTTPError):
+        return cause.code == 429 or cause.code >= 500
+    return isinstance(error, (URLError, TimeoutError, ConnectionError))
+
+
+def validated_cached_snapshot(args, directory, previous, departments):
+    """Reuse exact stored outputs only after checking their factual consistency."""
+    if args.estaciones or args.departamentos or args.incluir_diferidas or args.refrescar:
+        raise ValueError('La reserva requiere la seleccion predeterminada, sin filtros ni refresco forzado')
+    stations = json.loads((directory / 'estaciones.json').read_text(encoding='utf-8'))
+    if not isinstance(stations, list) or not stations:
+        raise ValueError('No hay un inventario guardado valido')
+    ids = {}
+    for station in stations:
+        if (not isinstance(station, dict) or not isinstance(station.get('station_id'), str)
+                or not station['station_id'] or not isinstance(station.get('station_name'), str)
+                or station.get('department') not in departments or station.get('source') != 'senamhi'
+                or station['station_id'] in ids):
+            raise ValueError('El inventario guardado es inconsistente')
+        ids[station['station_id']] = station['department']
+    output = directory / 'series_lluvias_actuales.json'
+    payload = json.loads(output.read_text(encoding='utf-8'))
+    if (not isinstance(payload, dict) or payload.get('source') != 'senamhi'
+            or payload.get('units') != 'mm' or payload.get('start') != args.desde
+            or payload.get('department_regions') != departments):
+        raise ValueError('Las series guardadas no corresponden a la seleccion')
+    end = date.fromisoformat(payload.get('end', ''))
+    if not date.fromisoformat(args.desde) <= end <= date.fromisoformat(args.hasta):
+        raise ValueError('El corte guardado no corresponde al rango solicitado')
+    records = [record for record in previous if record.station_id in ids]
+    if any(record.department != ids[record.station_id] for record in records):
+        raise ValueError('La estacion y sus observaciones no coinciden')
+    if any(record.date > payload['end'] for record in records):
+        raise ValueError('Las observaciones exceden el corte de las series guardadas')
+    valid = [record for record in records if record.precipitation_mm is not None
+             and args.desde <= record.date <= payload['end']]
+    if not valid:
+        raise ValueError('No hay observaciones validas guardadas para el rango')
+    expected = build_series(records, args.desde, payload['end'], departments, station_inventory=stations)
+    months = payload.get('months')
+    if not isinstance(months, list) or any(not isinstance(month, dict) for month in months):
+        raise ValueError('Las series guardadas no son validas')
+    actual = [{key:value for key,value in month.items() if key != 'period_status'} for month in months]
+    if actual != expected['months']:
+        raise ValueError('Las series guardadas no coinciden con las observaciones')
+    through = max(record.date for record in valid)
+    print('ADVERTENCIA: SENAMHI no respondio; se conservan datos guardados hasta ' + through
+          + '. No se descargaron observaciones nuevas.', file=sys.stderr, flush=True)
+    return output
 
 
 def run(args):
@@ -75,7 +129,13 @@ def run(args):
                             refresh_periods={(today.replace(day=1) - timedelta(days=1)).strftime('%Y%m')})
         provider = SenamhiSource(client.get_json)
         requested_ids = args.estaciones.split(',') if args.estaciones else None
-        stations = provider.get_stations(include_delayed=args.incluir_diferidas, station_ids=requested_ids)
+        try:
+            stations = provider.get_stations(include_delayed=args.incluir_diferidas, station_ids=requested_ids)
+        except (OSError, ValueError) as error:
+            if (not getattr(args, 'keep_cache_on_error', False) or offline
+                    or not transient_inventory_error(error)):
+                raise
+            return validated_cached_snapshot(args, directory, previous, departments)
         stations = [station for station in stations if station['department'] in departments]
         if not stations:
             raise ValueError('No hay estaciones convencionales para la selección')
@@ -141,6 +201,8 @@ def argument_parser():
     parser.add_argument('--workers', type=int, default=4)
     parser.add_argument('--espera', type=float, default=0.15)
     parser.add_argument('--refrescar', action='store_true', help='Reconsultar también los meses cerrados ya descargados')
+    parser.add_argument('--keep-cache-on-error', action='store_true',
+                        help='Conservar datos validados si el inventario SENAMHI no responde')
     parser.add_argument('--solo-cache', action='store_true', help='Reprocesar solo copias descargadas, sin conexión a SENAMHI')
     return parser
 

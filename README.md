@@ -137,6 +137,19 @@ descubrir el cambio de indicador, zona y variables sin abrir el panel de forma
 automática. Conserva el mismo espacio en la cabecera y un área táctil de 44 px,
 igual que el botón para cerrar filtros.
 
+### Fallos temporales al consultar SENAMHI
+
+En GitHub Actions la consulta de lluvias usa `--keep-cache-on-error`. Si el
+inventario de estaciones falla por un timeout o error transitorio de red, el
+proceso solo continua cuando el CSV, el inventario y las series guardadas son
+validos y consistentes. No realiza nuevas consultas mensuales ni cambia los
+archivos de observaciones; avisa del ultimo dia realmente observado. El dashboard
+y MM-Bot conservan ese corte de lluvias, aunque se publique una pagina nueva.
+Actions conserva tambien los archivos procesados para reutilizar el ultimo corte validado entre corridas. Sin esa opcion el comando mantiene el fallo estricto. Los errores de datos,
+configuracion o archivos locales no se ocultan con esta reserva.
+
+Pruebas de esta correccion: 19 aprobadas, cobertura del modulo 93 %. Una prueba con la cache real y timeout simulado confirmo corte 27/12/2026 y archivos procesados sin modificaciones. Revision final sin bloqueos HIGH.
+
 ## Desplegar MM-Bot en Render
 
 El dashboard permanece en GitHub Pages; Render aloja únicamente la API del chat.

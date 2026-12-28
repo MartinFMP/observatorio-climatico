@@ -52,9 +52,14 @@ jobs:
       - name: Recuperar respuestas anteriores de SENAMHI
         uses: actions/cache/restore@v4
         with:
-          path: data/lluvias_actuales/senamhi/raw
-          key: senamhi-raw-v1-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: senamhi-raw-v1-
+          path: |
+            data/lluvias_actuales/senamhi/raw
+            data/lluvias_actuales/senamhi/observaciones_diarias.csv
+            data/lluvias_actuales/senamhi/estaciones.json
+            data/lluvias_actuales/senamhi/series_lluvias_actuales.json
+            data/lluvias_actuales/senamhi/ultima_consulta.json
+          key: senamhi-processed-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: senamhi-processed-v2-
 
       - name: Recuperar ultima consulta de caudales
         uses: actions/cache/restore@v4
@@ -76,7 +81,7 @@ jobs:
         run: python -m SST.costa_imarpe --keep-cache-on-error
 
       - name: Consultar SENAMHI
-        run: python scraping_lluvias_senamhi.py
+        run: python scraping_lluvias_senamhi.py --keep-cache-on-error
 
       - name: Consultar caudales de SENAMHI
         run: python -m Caudales.actualizar --keep-cache-on-error
@@ -89,8 +94,13 @@ jobs:
       - name: Conservar respuestas para la siguiente corrida
         uses: actions/cache/save@v4
         with:
-          path: data/lluvias_actuales/senamhi/raw
-          key: senamhi-raw-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            data/lluvias_actuales/senamhi/raw
+            data/lluvias_actuales/senamhi/observaciones_diarias.csv
+            data/lluvias_actuales/senamhi/estaciones.json
+            data/lluvias_actuales/senamhi/series_lluvias_actuales.json
+            data/lluvias_actuales/senamhi/ultima_consulta.json
+          key: senamhi-processed-v2-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Conservar consulta de caudales
         uses: actions/cache/save@v4
