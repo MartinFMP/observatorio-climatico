@@ -1,0 +1,298 @@
+{
+  "region_type": "equatorial_section_estimate",
+  "label": "Corte Ecuatorial Aproximado (90°O-80°O)",
+  "longitude": "90°O-80°O",
+  "pentad_center": "2026-10-15",
+  "report_date": "2026-10-19",
+  "ppt_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.ppt",
+  "source_image_sha256": "52dfca1c3dbc26f67e14f307b5cb7ecdb76ef5c187a3b3ec6fbc29a9a4cf7400",
+  "climatology": "No especificada en la diapositiva; no homologada a 1991-2020",
+  "method": "Area de pixeles por intervalo de color; puntos medios si todos los intervalos son cerrados. Saturacion positiva: limite inferior ponderado, sin limite superior finito; saturacion negativa: limite superior. Ambos extremos abiertos: valor no identificable",
+  "bounds_scope": "Intervalos de color de pixeles clasificados, no intervalo de confianza ni limites de toda la region",
+  "limitations": "Corte ecuatorial; no promedio regional Niño 1+2. Se excluyen margen blanco exterior, marco, rejilla y pixeles sin color identificable. No es promedio mensual.",
+  "calibration": {
+    "frame": [
+      72,
+      72,
+      545,
+      203
+    ],
+    "support": [
+      513,
+      74,
+      541,
+      202
+    ],
+    "rgb_distance_tolerance": 24,
+    "min_classification_coverage": 0.9,
+    "longitude_from_w": 90,
+    "longitude_to_w": 80,
+    "palette_rgb": [
+      [
+        45,
+        30,
+        165
+      ],
+      [
+        20,
+        100,
+        210
+      ],
+      [
+        40,
+        130,
+        240
+      ],
+      [
+        80,
+        165,
+        245
+      ],
+      [
+        150,
+        210,
+        250
+      ],
+      [
+        225,
+        255,
+        255
+      ],
+      [
+        255,
+        255,
+        255
+      ],
+      [
+        255,
+        250,
+        170
+      ],
+      [
+        255,
+        192,
+        60
+      ],
+      [
+        255,
+        96,
+        0
+      ],
+      [
+        225,
+        20,
+        0
+      ],
+      [
+        165,
+        0,
+        0
+      ],
+      [
+        230,
+        112,
+        112
+      ]
+    ],
+    "palette_lower": [
+      null,
+      -8.0,
+      -6.0,
+      -4.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "palette_upper": [
+      -8.0,
+      -6.0,
+      -4.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0,
+      null
+    ]
+  },
+  "layers": {
+    "0-50": {
+      "depth_from_m": 0,
+      "depth_to_m": 50,
+      "value": 5.571226902088023,
+      "estimate_kind": "lower_bound",
+      "lower_bound": 5.571226902088023,
+      "upper_bound": null,
+      "censored_low": false,
+      "censored_high": true,
+      "saturated_fraction": 0.39457659973451803,
+      "coverage_classified": 0.9656947524772624,
+      "bin_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.16497756052337723,
+        0.2790080276437496,
+        0.16143781209835434,
+        0.39457659973451803
+      ],
+      "coverage_requested": 0.765957103432694
+    },
+    "50-100": {
+      "depth_from_m": 50,
+      "depth_to_m": 100,
+      "value": 7.695618048509676,
+      "estimate_kind": "lower_bound",
+      "lower_bound": 7.695618048509676,
+      "upper_bound": null,
+      "censored_low": false,
+      "censored_high": true,
+      "saturated_fraction": 0.8478090242548385,
+      "coverage_classified": 0.9655102304862949,
+      "bin_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.15219097574516124,
+        0.8478090242548385
+      ],
+      "coverage_requested": 0.8430353598115007
+    },
+    "100-150": {
+      "depth_from_m": 100,
+      "depth_to_m": 150,
+      "value": 4.708809891808347,
+      "estimate_kind": "lower_bound",
+      "lower_bound": 4.708809891808347,
+      "upper_bound": null,
+      "censored_low": false,
+      "censored_high": true,
+      "saturated_fraction": 0.008771251931993825,
+      "coverage_classified": 0.9566937138421163,
+      "bin_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.007071097372488304,
+        0.6402241112828437,
+        0.3439335394126741,
+        0.008771251931993825
+      ],
+      "coverage_requested": 0.8353372173716574
+    },
+    "150-200": {
+      "depth_from_m": 150,
+      "depth_to_m": 200,
+      "value": 3.7055809982147028,
+      "estimate_kind": "midpoint",
+      "lower_bound": 2.7055809982147028,
+      "upper_bound": 4.705580998214703,
+      "censored_low": false,
+      "censored_high": false,
+      "saturated_fraction": 0.0,
+      "coverage_classified": 0.9524795297857793,
+      "bin_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6472095008926487,
+        0.35279049910735133,
+        0.0,
+        0.0
+      ],
+      "coverage_requested": 0.8316576021173928
+    },
+    "200-250": {
+      "depth_from_m": 200,
+      "depth_to_m": 250,
+      "value": 2.505580464525564,
+      "estimate_kind": "midpoint",
+      "lower_bound": 1.670386976350376,
+      "upper_bound": 3.340773952700752,
+      "censored_low": false,
+      "censored_high": false,
+      "saturated_fraction": 0.0,
+      "coverage_classified": 0.9605197493669486,
+      "bin_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.32961302364962397,
+        0.670386976350376,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "coverage_requested": 0.8386779206946083
+    },
+    "250-300": {
+      "depth_from_m": 250,
+      "depth_to_m": 300,
+      "value": 1.4367244916250075,
+      "estimate_kind": "midpoint",
+      "lower_bound": 0.957816327750005,
+      "upper_bound": 1.91563265550001,
+      "censored_low": false,
+      "censored_high": false,
+      "saturated_fraction": 0.0,
+      "coverage_classified": 0.9725714285714289,
+      "bin_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08436734449999007,
+        0.9156326555000099,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "coverage_requested": 0.8103061504446203
+    }
+  }
+}

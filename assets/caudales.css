@@ -1,0 +1,70 @@
+.caudales-view>.regional{display:none}
+/* The current river sheet intentionally shows all stations together. */
+.caudales-dashboard{grid-column:1/-1;width:100%;max-width:1180px;box-sizing:border-box;margin:0 auto;color:#294554;min-width:0}
+.caudales-sheet{display:grid;grid-template-columns:minmax(0,1fr) minmax(255px,30%);gap:22px;align-items:center}
+.caudales-river-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}
+.caudales-card{display:grid;grid-template-columns:94px minmax(0,1fr);gap:12px;align-items:center;min-width:0;padding:12px;border:1px solid #eadfe0;border-radius:16px;background:linear-gradient(130deg,#fff,#fffafa);box-shadow:0 3px 12px #54393a05;outline:none;box-sizing:border-box}
+.caudales-card[data-highlighted=true],.caudales-card:focus{border-color:#c87979;box-shadow:0 0 0 3px #d7868626}
+.caudales-card-info{min-width:0}.caudales-card h3{display:flex;align-items:center;gap:7px;margin:0 0 3px;font-size:15px;line-height:1.2;color:#294554;overflow-wrap:anywhere}
+.caudales-number{flex:0 0 20px;display:inline-grid;place-items:center;width:20px;height:20px;font-size:11px;background:#f4e4e4;border-radius:50%;color:#a56868}
+.caudales-location{margin:0 0 8px;font-size:11px;color:#7b8c94;line-height:1.3;overflow-wrap:anywhere;text-transform:none}
+.caudales-donut{position:relative;width:94px;height:94px;align-self:center;display:grid;place-items:center}.caudales-donut svg{width:100%;height:100%;grid-area:1/1}.caudales-ratio{grid-area:1/1;font-size:16px;font-weight:750;color:#af6060;text-align:center;line-height:1.15;max-width:78px;overflow-wrap:anywhere}.caudales-empty-label{position:absolute;left:0;right:0;top:61px;text-align:center;font-size:8px;line-height:1.1;color:#8a8f98;padding:0 16px}.caudales-donut:has(.caudales-empty-label) .caudales-ratio{font-size:12px;margin-top:-8px;color:#84909a}
+.caudales-metrics{display:grid;gap:5px}.caudales-metrics>div{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:11px;line-height:1.3}.caudales-metrics span{color:#7b8a93}.caudales-metrics strong{text-align:right;color:#314b5b;font-size:13px;white-space:nowrap}
+.caudales-time{font-size:10px;color:#72818c;margin:6px 0 0;line-height:1.4}.caudales-card-source{text-align:right;line-height:1;font-size:10px;margin-top:4px}.caudales-card-source a{color:#8e6c70;text-decoration:none}.caudales-card-source a:hover{text-decoration:underline}.caudales-over-limit{display:inline-block;font-size:9px;font-weight:700;border-radius:9px;padding:3px 6px;margin-top:4px;color:#a24a4a;background:#f7dddd}
+.caudales-map{margin:0;min-width:0;text-align:center;align-self:stretch;display:flex;flex-direction:column;justify-content:center}.caudales-map figcaption{font-size:15px;font-weight:700;margin-bottom:12px}.caudales-map svg{width:100%;max-height:480px}.caudales-map [role=button]{cursor:pointer;outline:none}.caudales-map [role=button]:focus circle,.caudales-map [role=button]:hover circle{stroke:#5b3743;stroke-width:3}.caudales-note{font-size:11px;line-height:1.5;color:#71828d;margin:7px 0;overflow-wrap:anywhere}.caudales-map .caudales-note{font-size:10px;max-width:280px;margin:8px auto 0}.caudales-footer{margin-top:12px;border-top:1px solid #eee4e4;padding-top:6px}.caudales-footer .caudales-note{font-size:10px;margin:4px 0}
+/* Geographic station selector and a single current observation panel. */
+.caudales-sheet{grid-template-columns:minmax(0,1.4fr) minmax(290px,1fr);gap:24px;align-items:center}
+.caudales-map{position:static;align-self:center;border:1px solid #dce8ec;border-radius:22px;padding:14px;background:#f7fafb;box-sizing:border-box;overflow:hidden}
+.caudales-map figcaption{margin:0 0 8px}.caudales-map>svg{display:block;max-height:465px;aspect-ratio:620/470;width:100%}
+.caudales-map [role=button][aria-pressed=true]>circle:last-of-type{fill:#a95858;stroke:#fff;stroke-width:3}
+.caudales-selection-panel{min-width:0}.caudales-select-hint{font-size:12px;color:#81929b;margin:0 0 10px;text-align:center}
+.caudales-detail{min-height:225px;display:flex;align-items:center}.caudales-card{grid-template-columns:118px minmax(0,1fr);width:100%;padding:22px 18px;gap:18px;min-height:225px}
+.caudales-card h3{font-size:20px}.caudales-donut{width:118px;height:118px}.caudales-ratio{font-size:22px;max-width:100px}.caudales-empty-label{top:76px;font-size:9px}.caudales-location{font-size:12px;margin-bottom:18px}.caudales-metrics{gap:12px}.caudales-metrics>div{display:grid;gap:3px;font-size:12px}.caudales-metrics strong{text-align:left;font-size:21px}.caudales-time{font-size:11px;margin-top:13px}
+.caudales-card-source{text-align:left;margin-top:12px}.caudales-card-source a{display:inline-flex;padding:9px 14px;border-radius:9px;border:1px solid #bfced8;background:#e7f0f5;color:#30596d;font-size:11px;font-weight:750;letter-spacing:.03em;text-decoration:none;box-shadow:0 2px 4px #385d7010}.caudales-card-source a:hover{background:#d6e7ef;text-decoration:none}.caudales-card-source a:focus-visible{outline:2px solid #4d7991;outline-offset:3px}
+.caudales-station-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}.caudales-station-choice{border:1px solid #e3d8da;border-radius:20px;padding:7px 11px;background:#fff;color:#79656b;cursor:pointer;font-family:inherit;font-size:11px;font-weight:600;line-height:1.3;box-sizing:border-box}.caudales-station-choice[aria-pressed=true]{background:#f4e3e3;border-color:#ce9999;color:#9b5252}.caudales-station-choice:focus-visible{outline:2px solid #b57474;outline-offset:2px}
+@media(max-width:1050px){.caudales-sheet{grid-template-columns:minmax(0,1.2fr) minmax(270px,1fr);gap:15px}.caudales-card{grid-template-columns:85px minmax(0,1fr);padding:16px 12px;gap:12px}.caudales-donut{width:85px;height:85px}.caudales-ratio{font-size:17px;max-width:76px}.caudales-card h3{font-size:16px}.caudales-metrics strong{font-size:19px}.caudales-empty-label{top:56px;font-size:8px}}
+@media(max-width:700px){.caudales-sheet{grid-template-columns:minmax(0,1fr);gap:15px}.caudales-map{grid-row:1;width:100%;max-width:none;padding:10px;border-radius:16px}.caudales-map>svg{max-height:none}.caudales-map figcaption{font-size:14px}.caudales-detail{min-height:225px}.caudales-card{grid-template-columns:95px minmax(0,1fr);padding:18px 13px;gap:12px;min-height:225px}.caudales-donut{width:95px;height:95px}.caudales-ratio{font-size:18px;max-width:84px}.caudales-empty-label{top:64px}.caudales-card h3{font-size:18px}.caudales-metrics strong{font-size:20px}.caudales-footer .caudales-note{font-size:10px}.caudales-station-choice{min-height:36px}}
+@media print{
+ @page caudales-current{size:A4 landscape;margin:10mm}
+ body:has(.caudales-dashboard){page:caudales-current;background:#fff!important}
+ body:has(.caudales-dashboard) .sidebar,body:has(.caudales-dashboard) .sidebar-backdrop,body:has(.caudales-dashboard) .topbar,body:has(.caudales-dashboard) .section-heading,body:has(.caudales-dashboard) .content>.footer,body:has(.caudales-dashboard) .chart-actions{display:none!important}
+ body:has(.caudales-dashboard) .app,body:has(.caudales-dashboard) .main,body:has(.caudales-dashboard) .content{display:block!important;position:static!important;width:100%!important;max-width:none!important;min-height:0!important;height:auto!important;margin:0!important;padding:0!important;overflow:visible!important}
+ body:has(.caudales-dashboard) #panelGrid,body:has(.caudales-dashboard) #charts{display:block!important;margin:0!important;padding:0!important}
+ .caudales-dashboard{break-inside:avoid;max-width:none!important}.caudales-sheet{grid-template-columns:1.3fr 1fr!important}.caudales-map>svg{max-height:430px!important}.caudales-card,.caudales-map{print-color-adjust:exact}
+}
+/* Cartographic coast-wide view: authentic outlines and rivers, without satellite tiles. */
+.caudales-map{padding:12px 14px;background:#fafcfc}
+.caudales-map-views{display:flex;justify-content:center;gap:5px;margin:2px 0 7px}
+.caudales-map-view{border:1px solid #d9e3e5;border-radius:16px;padding:5px 13px;background:#fff;color:#73858d;font-family:inherit;font-weight:600;font-size:11px;cursor:pointer}
+.caudales-map-view[aria-pressed=true]{background:#e3edef;border-color:#adcad1;color:#355f70}
+.caudales-map-view:focus-visible{outline:2px solid #759aa9;outline-offset:2px}
+.caudales-map-canvas{width:100%;min-width:0;overflow:hidden;border-radius:14px}
+.caudales-map-canvas>svg{display:block;width:100%;height:auto;max-height:485px;aspect-ratio:620/510}
+.caudales-station-list{max-height:176px;overflow-y:auto;overscroll-behavior:contain;padding:2px 4px 2px 1px;align-content:flex-start}
+.caudales-station-choice{padding:6px 9px;font-size:10px}
+.caudales-map .caudales-note{max-width:480px;font-size:9px;margin-top:5px}
+@media(max-width:700px){.caudales-map-canvas>svg{max-height:none}.caudales-map-view{padding:7px 15px}.caudales-station-list{max-height:none;overflow:visible}.caudales-station-choice{font-size:11px;min-height:36px}}
+@media print{.caudales-map-canvas>svg{max-height:420px!important}.caudales-station-list{max-height:none;overflow:visible}.caudales-map-view{padding:3px 9px}}
+
+.caudales-river-path[data-selected=true]{stroke:#277fa7;stroke-width:3.2}
+
+.caudales-card-source a.caudales-overflow-source{display:inline-block;margin-left:7px;padding:5px 0;border:none;background:none;box-shadow:none;color:#81919b;font-size:9px;letter-spacing:0;font-weight:500;text-decoration:underline}
+.caudales-map-views{align-items:center;gap:9px;margin:2px 0 9px}
+.caudales-map-views label{font-size:11px;font-weight:700;color:#6c828c}
+.caudales-map-views select{width:auto;min-width:160px;max-width:220px;padding:7px 30px 7px 12px;border:1px solid #cadce1;border-radius:10px;background:#fff;color:#3c6678;font-family:inherit;font-size:12px;cursor:pointer}
+.caudales-station-choice[hidden]{display:none}
+.caudales-map-departments{font-weight:600;color:#6f8188}
+.caudales-department-name{pointer-events:none}
+@media(max-width:700px){.caudales-department-name{font-size:18px;stroke-width:5px}}
+
+.caudales-map-canvas>svg{max-height:510px}.caudales-peru-inset{pointer-events:none}.caudales-station-point{stroke:#fff;stroke-width:.7}
+.caudales-map-canvas{position:relative}
+.caudales-unlocated-stations{position:absolute;right:12px;top:12px;display:grid;gap:5px;max-width:175px}
+.caudales-unlocated-choice{display:grid;gap:4px;text-align:left;padding:9px 11px;border:1px solid #dec6c6;border-radius:11px;background:#ffffffed;color:#a36d6d;box-shadow:0 2px 8px #52687209;font-family:inherit;cursor:pointer}
+.caudales-unlocated-choice strong{font-size:11px}.caudales-unlocated-choice span{font-size:9px;color:#8b969c}
+.caudales-unlocated-choice[aria-pressed=true]{background:#fceeee;border-color:#c68b8b}
+.caudales-unlocated-choice:focus-visible{outline:2px solid #b67575;outline-offset:2px}
+@media(max-width:700px){.caudales-unlocated-stations{right:8px;top:8px;max-width:142px}.caudales-unlocated-choice{padding:7px 9px}.caudales-unlocated-choice strong{font-size:10px}.caudales-unlocated-choice span{font-size:8px}}
+@media(max-width:700px){.caudales-continuation-name{font-size:14px;stroke-width:3px}}
+
+.caudales-metrics strong.caudales-no-information{white-space:normal;overflow-wrap:break-word;font-size:15px;line-height:1.3}

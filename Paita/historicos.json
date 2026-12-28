@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "source": {
+    "file": "Temperatura Paita.xlsx",
+    "sha256": "6cdf21a29f517f28d0e0904c2750401fa85437b3831e2629129c708f8000fd1d",
+    "worksheet": "Hoja1",
+    "columns": {
+      "fecha": 1,
+      "anomalia": 2,
+      "temperatura": 3
+    },
+    "extracted_at": "2026-10-23T01:06:15.079672-04:00",
+    "note": "Históricos 1982/83 y 1997/98 tomados del Excel de Paita (anomalías y nivel).",
+    "method": "Read-only cached numeric Excel cells; no rounding or interpolation.",
+    "rows": {
+      "1982/83": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "1997/98": [
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274
+      ]
+    }
+  },
+  "events": {
+    "1982/83": [
+      {
+        "month": "1982-01",
+        "value": 1.0,
+        "sst_value": 21.1,
+        "source_row": 74
+      },
+      {
+        "month": "1982-02",
+        "value": -2.2799999999999976,
+        "sst_value": 20.12,
+        "source_row": 75
+      },
+      {
+        "month": "1982-03",
+        "value": -2.1000000000000014,
+        "sst_value": 20.2,
+        "source_row": 76
+      },
+      {
+        "month": "1982-04",
+        "value": -1.370000000000001,
+        "sst_value": 18.63,
+        "source_row": 77
+      },
+      {
+        "month": "1982-05",
+        "value": 0.11000000000000298,
+        "sst_value": 19.01,
+        "source_row": 78
+      },
+      {
+        "month": "1982-06",
+        "value": 1.5899999999999999,
+        "sst_value": 19.59,
+        "source_row": 79
+      },
+      {
+        "month": "1982-07",
+        "value": 3.6000000000000014,
+        "sst_value": 20.8,
+        "source_row": 80
+      },
+      {
+        "month": "1982-08",
+        "value": 0.6499999999999986,
+        "sst_value": 17.25,
+        "source_row": 81
+      },
+      {
+        "month": "1982-09",
+        "value": 1.2699999999999996,
+        "sst_value": 17.87,
+        "source_row": 82
+      },
+      {
+        "month": "1982-10",
+        "value": 4.100000000000001,
+        "sst_value": 21.0,
+        "source_row": 83
+      },
+      {
+        "month": "1982-11",
+        "value": 5.489999999999998,
+        "sst_value": 22.99,
+        "source_row": 84
+      },
+      {
+        "month": "1982-12",
+        "value": 6.009999999999998,
+        "sst_value": 24.61,
+        "source_row": 85
+      },
+      {
+        "month": "1983-01",
+        "value": 6.489999999999998,
+        "sst_value": 26.59,
+        "source_row": 86
+      },
+      {
+        "month": "1983-02",
+        "value": 5.140000000000001,
+        "sst_value": 27.54,
+        "source_row": 87
+      },
+      {
+        "month": "1983-03",
+        "value": 5.919999999999998,
+        "sst_value": 28.22,
+        "source_row": 88
+      },
+      {
+        "month": "1983-04",
+        "value": 9.41,
+        "sst_value": 29.41,
+        "source_row": 89
+      },
+      {
+        "month": "1983-05",
+        "value": 10.510000000000002,
+        "sst_value": 29.41,
+        "source_row": 90
+      },
+      {
+        "month": "1983-06",
+        "value": 10.719999999999999,
+        "sst_value": 28.72,
+        "source_row": 91
+      },
+      {
+        "month": "1983-07",
+        "value": 6.199999999999999,
+        "sst_value": 23.4,
+        "source_row": 92
+      },
+      {
+        "month": "1983-08",
+        "value": 2.379999999999999,
+        "sst_value": 18.98,
+        "source_row": 93
+      },
+      {
+        "month": "1983-09",
+        "value": 1.75,
+        "sst_value": 18.35,
+        "source_row": 94
+      }
+    ],
+    "1997/98": [
+      {
+        "month": "1997-01",
+        "value": -1.620000000000001,
+        "sst_value": 18.48,
+        "source_row": 254
+      },
+      {
+        "month": "1997-02",
+        "value": -0.11999999999999744,
+        "sst_value": 22.28,
+        "source_row": 255
+      },
+      {
+        "month": "1997-03",
+        "value": 1.8200000000000003,
+        "sst_value": 24.12,
+        "source_row": 256
+      },
+      {
+        "month": "1997-04",
+        "value": 1.9100000000000001,
+        "sst_value": 21.91,
+        "source_row": 257
+      },
+      {
+        "month": "1997-05",
+        "value": 4.700000000000003,
+        "sst_value": 23.6,
+        "source_row": 258
+      },
+      {
+        "month": "1997-06",
+        "value": 5.32,
+        "sst_value": 23.32,
+        "source_row": 259
+      },
+      {
+        "month": "1997-07",
+        "value": 5.48,
+        "sst_value": 22.68,
+        "source_row": 260
+      },
+      {
+        "month": "1997-08",
+        "value": 5.25,
+        "sst_value": 21.85,
+        "source_row": 261
+      },
+      {
+        "month": "1997-09",
+        "value": 4.43,
+        "sst_value": 21.03,
+        "source_row": 262
+      },
+      {
+        "month": "1997-10",
+        "value": 4.59,
+        "sst_value": 21.49,
+        "source_row": 263
+      },
+      {
+        "month": "1997-11",
+        "value": 7.039999999999999,
+        "sst_value": 24.54,
+        "source_row": 264
+      },
+      {
+        "month": "1997-12",
+        "value": 7.91,
+        "sst_value": 26.51,
+        "source_row": 265
+      },
+      {
+        "month": "1998-01",
+        "value": 8.0,
+        "sst_value": 28.1,
+        "source_row": 266
+      },
+      {
+        "month": "1998-02",
+        "value": 6.940000000000001,
+        "sst_value": 29.34,
+        "source_row": 267
+      },
+      {
+        "month": "1998-03",
+        "value": 6.960000000000001,
+        "sst_value": 29.26,
+        "source_row": 268
+      },
+      {
+        "month": "1998-04",
+        "value": 6.149999999999999,
+        "sst_value": 26.15,
+        "source_row": 269
+      },
+      {
+        "month": "1998-05",
+        "value": 6.280000000000001,
+        "sst_value": 25.18,
+        "source_row": 270
+      },
+      {
+        "month": "1998-06",
+        "value": 1.2199999999999989,
+        "sst_value": 19.22,
+        "source_row": 271
+      },
+      {
+        "month": "1998-07",
+        "value": 0.6400000000000006,
+        "sst_value": 17.84,
+        "source_row": 272
+      },
+      {
+        "month": "1998-08",
+        "value": -0.19000000000000128,
+        "sst_value": 16.41,
+        "source_row": 273
+      },
+      {
+        "month": "1998-09",
+        "value": -0.5,
+        "sst_value": 16.1,
+        "source_row": 274
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "department_regions": {
+    "AMAZONAS": "6",
+    "ANCASH": "2",
+    "APURIMAC": "5",
+    "AREQUIPA": "3",
+    "AYACUCHO": "5",
+    "CAJAMARCA": "4",
+    "CUSCO": "5",
+    "HUANCAVELICA": "5",
+    "HUANUCO": "4",
+    "ICA": "2",
+    "JUNIN": "5",
+    "LA LIBERTAD": "1",
+    "LAMBAYEQUE": "1",
+    "LIMA": "2",
+    "LORETO": "6",
+    "MADRE DE DIOS": "6",
+    "MOQUEGUA": "3",
+    "PASCO": "4",
+    "PIURA": "1",
+    "PUNO": "5",
+    "SAN MARTIN": "6",
+    "TACNA": "3",
+    "TUMBES": "1",
+    "UCAYALI": "6"
+  },
+  "regions": [
+    {
+      "id": "1",
+      "name": "Costa norte"
+    },
+    {
+      "id": "2",
+      "name": "Costa centro"
+    },
+    {
+      "id": "3",
+      "name": "Costa sur"
+    },
+    {
+      "id": "4",
+      "name": "Sierra norte"
+    },
+    {
+      "id": "5",
+      "name": "Sierra centro-sur"
+    },
+    {
+      "id": "6",
+      "name": "Selva"
+    }
+  ],
+  "default_source": "senamhi",
+  "default_start": "2026-01-01"
+}

@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Temperatura Superficial del Mar - IMARPE SIOFEN</title>
+	<link rel="icon" href="/favicon.ico" type="image/x-icon">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+	<link rel="stylesheet" href="/assets/css/main.css" media="screen">
+	<link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
+	<link rel="stylesheet" href="/assets/css/bootstrap-grid.css" />
+	<link rel="stylesheet" href="/assets/css/jquery.fancybox.css?v=2.1.5" />
+	<link rel="stylesheet" href="/assets/css/modal.css" />
+	<link rel="stylesheet" href="/assets/plugins/sweetalert/sweetalert2.min.css" />
+	<link rel="stylesheet" href="/css/site.css?v=49Clg3AYBSurkc7KYrW-Png2-nhqgAWpPdKjixz58f0" />
+	<link rel="stylesheet" href="/IMARPE.SIOFEN.WebApp.styles.css?v=E4ltZ8BwiQd7q4ryYzyc-016uq2Zem1W-mLYGnAh4eQ" />
+	<link rel="stylesheet" href="/assets/plugins/zoom/zoom.css?v=yXGq52TtoFI7jJ6GIvKWw139s87GWHPj7i23iGXjFJM" />
+
+	<!--Jquery-->
+	<script src="/lib/jquery/dist/jquery.min.js" type="text/javascript"></script>
+	<script src="/lib/jquery-validation/dist/jquery.validate.min.js" type="text/javascript"></script>
+	<script src="/lib/jquery-validation/dist/additional-methods.min.js" type="text/javascript"></script>
+</head>
+<body id="page-home">
+	<div b-87z407k6h1 id="loader"></div>
+	<div b-87z407k6h1 class="wrapper wrapper_interna">
+		<header b-87z407k6h1 id="header" class="headerEstatico">
+			<div b-87z407k6h1 class="white_bar">
+				<div b-87z407k6h1 class="container">
+					<div b-87z407k6h1 class="logo_sup logo-min row">
+						<a b-87z407k6h1 href="/" class="img__logo__imarpe"><img src="/assets/images/Logo-SIOFEN-a_h.png" class="img-fluid mr-3" alt="Logo Imarpe"></a>
+					</div>
+					<div b-87z407k6h1 class="logo_sup logo-imarpe">
+						
+<div class="redes">
+			<div class="ico">
+				<a href="https://www.instagram.com/institutodelmardelperu/?hl=es" target="_blank">
+					<img src="https://siofen-admin.imarpe.gob.pe/img/redSocial/Instagram_logo.png" class="img-fluid" alt="item.Titulo" 
+					title="Instagram" />
+				</a>
+			</div>
+			<div class="ico">
+				<a href="https://www.facebook.com/imarpe.pe/?locale=es_LA" target="_blank">
+					<img src="https://siofen-admin.imarpe.gob.pe/img/redSocial/icon-facebook.png" class="img-fluid" alt="item.Titulo" 
+					title="facebook" />
+				</a>
+			</div>
+			<div class="ico">
+				<a href="https://twitter.com/ImarpePeru?s=20" target="_blank">
+					<img src="https://siofen-admin.imarpe.gob.pe/img/redSocial/twitter_circle.png" class="img-fluid" alt="item.Titulo" 
+					title="twitter" />
+				</a>
+			</div>
+</div>
+					</div>
+				</div>
+			</div>
+			<div b-87z407k6h1 class="box_topper">
+				<div b-87z407k6h1 class="container">
+					<nav b-87z407k6h1>
+						<ul b-87z407k6h1 class="menu_principal" id="menu_principal">
+						</ul>
+						
+<ul class="menu">
+				<li class="menu_nosotros">
+					<a href="/pagina/nosotros" class="full"></a>
+					<span>Nosotros</span>
+				</li>
+				<li class="menu_nosotros">
+					<a href="https://www.imarpe.gob.pe/nino/" target="_blank" class="full"></a>
+					<span>El Ni&#xF1;o y La Ni&#xF1;a</span>
+				</li>
+				<li class="menu_nosotros">
+					<a href="/proyectos" class="full"></a>
+					<span>PROGRAMAS</span>
+				</li>
+				<li class="menu_nosotros">
+					<a href="/pagina/recursos-de-informacion" class="full"></a>
+					<span>Recursos de Informaci&#xF3;n</span>
+				</li>
+				<li class="menu_nosotros">
+					<a href="/pagina/repositorio" class="full"></a>
+					<span>PUBLICACIONES</span>
+				</li>
+				<li class="menu_nosotros">
+					<a href="/blog" class="full"></a>
+					<span>Blog</span>
+				</li>
+				<li class="menu_nosotros">
+					<a href="/contactenos" class="full"></a>
+					<span>Cont&#xE1;ctanos</span>
+				</li>
+				<li class="menu_nosotros">
+					<a href="https://sapo.ifop.cl/" target="_blank" class="full"></a>
+					<span>S.A.P.O.</span>
+				</li>
+				<li class="menu_nosotros">
+					<a href="https://siocc.imarpe.gob.pe/" target="_blank" class="full"></a>
+					<span>SIOCC</span>
+				</li>
+</ul>
+					</nav>
+				</div>
+			</div>
+		</header>
+		<div b-87z407k6h1 class="menu_mobile">
+			<div b-87z407k6h1 class="logo">
+				<a b-87z407k6h1 href="/">
+					<img src="/assets/images/logo-isotipo-white.svg" alt="Imarpe">
+				</a>
+			</div>
+			<div b-87z407k6h1 class="sanguche">
+				<div b-87z407k6h1 class="lines"></div>
+				<div b-87z407k6h1 class="lines"></div>
+				<div b-87z407k6h1 class="lines"></div>
+			</div>
+			<div b-87z407k6h1 class="mobile_tools">
+				<div b-87z407k6h1 class="btn_close">
+					<img src="/assets/images/btn_close_menu.svg" alt="Imarpe">
+				</div>
+			</div>
+		</div>
+		<section b-87z407k6h1 class="seccion_principal ">
+			
+<style>
+    .tab-pane img {
+        max-width: 100% !important;
+    }
+
+    .nav-item {
+        cursor: pointer !important;
+    }
+
+    .nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+        background-color: #182944 !important;
+        color: #FFF !important;
+        text-align: center;
+        cursor: pointer !important;
+    }
+
+    .nav-link {
+        color: #182944 !important;
+        background-color: #e0dede !important;
+        text-align: center;
+    }
+
+
+    .nav-pills-nivel5 .nav-link.active, .nav-pills-nivel5 .show > .nav-link {
+        background-color: #606060 !important;
+        color: #FFF !important;
+    }
+
+    .nav-pills-nivel5 > .nav-item > .nav-link {
+        color: #606060 !important;
+        border: 1px solid #606060 !important;
+        background-color: white !important;
+    }
+
+        .nav-pills-nivel5 > .nav-item > .nav-link.active {
+            background-color: #606060 !important;
+            color: white !important;
+        }
+
+    .nav-pills .nav-link {
+        border-radius: 0px !important;
+        border: 1px solid #182944 !important;
+    }
+
+    .enlaces_relacionados {
+        background-color: #e0dede !important;
+    }
+
+    .information_footer {
+        background-color: #f5f5f5;
+    }
+</style>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        $("a.nav-menu4").click(function () {
+            //alert("Test");
+            $("#navNivel4 div.tab-pane-menu4").each(function () {
+                var id = $(this).attr('id');
+                //console.log(id);
+                $("#" + id).removeClass('active');
+            });
+        });
+
+        function unactiveOther(source) {
+            // Source element
+            var $sourceTabLink = $(source),
+                $sourceTab = $sourceTabLink.parent('li');
+
+            // wrapper element
+            var activeNav = $sourceTab.closest('.multipleTabNav')
+                // find all active
+                .find('[role=tab].active');
+
+            activeNav.each(function () {
+
+                // Get current active nav
+                var curActiveNav = $(this),
+                    curActiveNavLink = curActiveNav.find('a');
+
+                // inactive unmatched nav
+                if (curActiveNavLink.attr('data-target') !== $sourceTabLink.attr('data-target')) {
+                    curActiveNav.removeClass('active');
+                }
+
+            })
+        }
+    });
+
+</script>
+
+        <div class="banner_page_interna" style="background-image: url(https://siofen-admin.imarpe.gob.pe/img/menuNivel3/banner_3.png);"></div>
+        <div class="caja_principal">
+            <div class="breadcrumb">
+                <div class="container">
+                    <a href="/">Home</a> / <a href="/principal/monitoreo">MONITOREO</a>  / <a href="/nivel1/condiciones-oceanograficas-y-meteorologicas">Condiciones oceanogr&#xE1;ficas y meteorol&#xF3;gicas</a> / <a href="/nivel2/estaciones-costeras">Estaciones Costeras</a> / Temperatura Superficial del Mar
+                </div>
+            </div>
+            <div class="superior">
+                <div class="container">
+                    <div class="titulo">
+                        Temperatura Superficial del Mar
+                    </div>
+                    <div class="texto container__html">
+                        <p style="text-align:justify">El monitoreo a nivel de microescala considera el registro de datos de la Temperatura Superficial del Mar (TSM, &deg;C) en 12&nbsp;puntos geogr&aacute;ficos localizados en Tumbes, Paita, San Jos&eacute;, Chicama, Huanchaco, Chimbote, Huacho, Callao, Pisco, Chala, Matarani e Ilo. Las mediciones se registran diariamente a las 08 am, 12 pm y 04 pm con un term&oacute;metro de inmersi&oacute;n en la mayor&iacute;a de estaciones. Estas mediciones se promedian a escala diaria y mensual, y a continuaci&oacute;n se disponen sus respectivas series de tiempo con sus anomal&iacute;as t&eacute;rmicas. Las anomal&iacute;as t&eacute;rmicas fueron estimadas en base al periodo climatol&oacute;gico 1991-2020.</p>
+
+<table class="table table-not-bordered" style="height:400px; width:1400px">
+	<tbody>
+		<tr>
+			<td style="text-align:center"><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel3/SIOFEN_MON_COM_EC_TSM_2.png" style="height:439px; width:380px" /><br />
+			<span style="font-size:14px">Red de estaciones costeras de medici&oacute;n de la TSM&nbsp;del IMARPE.</span></td>
+			<td style="text-align:center">
+			<table align="center" class="table table-bordered" style="height:320px; width:500px">
+				<thead>
+					<tr>
+						<th scope="col" style="text-align:center">Estaci&oacute;n</th>
+						<th scope="col" style="text-align:center">Climatolog&iacute;a</th>
+						<th scope="col" style="text-align:center">Latitud, &deg;S</th>
+						<th scope="col" style="text-align:center">Longitud, &deg;W</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<th scope="row">Tumbes</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">3&deg;38&#39;17.7&quot;</td>
+						<td style="text-align:center">80&deg;36&#39;24.8&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">Paita</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">5&deg;4&#39;37.98&quot;</td>
+						<td style="text-align:center">81&deg;7&#39;13.98&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">San Jos&eacute;</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">6&deg;46&#39;15&quot;</td>
+						<td style="text-align:center">79&deg;58&#39;0&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">Chicama</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">7&deg;41&#39;40&quot;</td>
+						<td style="text-align:center">79&deg;26&#39;19.3&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">Huanchaco</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">8&deg;4&#39;41.2&quot;</td>
+						<td style="text-align:center">79&deg;7&#39;19.3</td>
+					</tr>
+					<tr>
+						<th scope="row">Chimbote</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">9&deg;27&#39;19.8&quot;</td>
+						<td style="text-align:center">78&deg;23&#39;0.2&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">Huacho</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">11&deg;7&#39;18.83&quot;</td>
+						<td style="text-align:center">77&deg;36&#39;58.53&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">Callao</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">12&deg;4&#39;12.0&quot;</td>
+						<td style="text-align:center">77&deg;9&#39;36.0&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">Pisco</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">13&deg;42&#39;33.4&quot;</td>
+						<td style="text-align:center">76&deg;13&#39;18.5&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">Chala</th>
+						<td style="text-align:center">(1)</td>
+						<td style="text-align:center">15&deg;51&#39;54&quot;</td>
+						<td style="text-align:center">74&deg;14&#39;58&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">Matarani</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">17&deg;0&#39;57.74&quot;</td>
+						<td style="text-align:center">72&deg;6&#39;32.34&quot;</td>
+					</tr>
+					<tr>
+						<th scope="row">Ilo</th>
+						<td style="text-align:center">1991-2020</td>
+						<td style="text-align:center">17&deg;38&#39;38.4&quot;</td>
+						<td style="text-align:center">71&deg;20&#39;45.6&quot;</td>
+					</tr>
+				</tbody>
+			</table>
+
+			<p><span style="font-size:11px">&nbsp;</span><span style="font-size:14px">Tabla de localizaci&oacute;n de las estaciones costeras de medici&oacute;n de la TSM del IMARPE.</span></p>
+
+			<p><span style="font-size:14px">(1) La estaci&oacute;n costera de Chala, viene registrando informaci&oacute;n desde 2023, por lo cual a&uacute;n no dispone de Climatolog&iacute;a.&nbsp;</span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+                    </div>
+                </div>
+            </div>
+
+
+                    <div class="caja_lista_standar">
+                        <div class="container">
+                            <!-- nav -->
+                            <ul class="nav nav-pills justify-content-center" role="tablist">
+                                    <li class="nav-item col-lg" style="padding:0px">
+                                            <a class="nav-menu4 nav-link active" role="tab" data-toggle="tab" data-target="#Temperaturadelmaryanomal&#xED;asdiarias-0">Temperatura del mar y anomal&#xED;as diarias</a>
+                                    </li>
+                                    <li class="nav-item col-lg" style="padding:0px">
+                                            <a class="nav-menu4 nav-link " role="tab" data-toggle="tab" data-target="#Temperaturadelmaryanomal&#xED;asmensuales-1">Temperatura del mar y anomal&#xED;as mensuales</a>
+                                    </li>
+                            </ul>
+
+                            <!-- Tab panes -->
+                            <div class="tab-content mt-2 mb-2" id="navNivel4">
+                                    <div class="tab-pane-menu4 tab-pane container__html active" id="Temperaturadelmaryanomal&#xED;asdiarias-0">
+                                        
+
+                                        <!-- Tab panes Nivel 5 -->
+                                                <div class="mt-3 mb-5">
+                                                    <!-- nav -->
+                                                    <ul class="nav nav-pills-nivel5 justify-content-center" role="tablist">
+
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link active" role="tab" data-toggle="tab" data-target="#Tumbes-Temperaturadelmaryanomal&#xED;asdiarias-0">Tumbes</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Paita-Temperaturadelmaryanomal&#xED;asdiarias-1">Paita</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#SanJose-Temperaturadelmaryanomal&#xED;asdiarias-2">San Jose</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Chicama-Temperaturadelmaryanomal&#xED;asdiarias-3">Chicama</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Huanchaco-Temperaturadelmaryanomal&#xED;asdiarias-4">Huanchaco</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Chimbote-Temperaturadelmaryanomal&#xED;asdiarias-5">Chimbote</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Huacho-Temperaturadelmaryanomal&#xED;asdiarias-6">Huacho</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Callao-Temperaturadelmaryanomal&#xED;asdiarias-7">Callao</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Pisco-Temperaturadelmaryanomal&#xED;asdiarias-8">Pisco</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Ilo-Temperaturadelmaryanomal&#xED;asdiarias-9">Ilo</a>
+                                                            </li>
+                                                    </ul>
+                                                    <!-- Tab panes Nivel 5 -->
+                                                    <div class="tab-content mt-2 mb-2" id="navNivel5">
+                                                            <div class="tab-pane container__html active" id="Tumbes-Temperaturadelmaryanomal&#xED;asdiarias-0">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_1.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_1.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_1.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_1.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Paita-Temperaturadelmaryanomal&#xED;asdiarias-1">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_2.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_2.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_2.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_2.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="SanJose-Temperaturadelmaryanomal&#xED;asdiarias-2">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_3.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_3.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_3.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_3.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Chicama-Temperaturadelmaryanomal&#xED;asdiarias-3">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_4.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_4.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_4.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_4.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Huanchaco-Temperaturadelmaryanomal&#xED;asdiarias-4">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_5.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_5.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Chimbote-Temperaturadelmaryanomal&#xED;asdiarias-5">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_6.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_6.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_5.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_5.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Huacho-Temperaturadelmaryanomal&#xED;asdiarias-6">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_7.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_7.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_6.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_6.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Callao-Temperaturadelmaryanomal&#xED;asdiarias-7">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_8.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_8.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_7.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_7.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Pisco-Temperaturadelmaryanomal&#xED;asdiarias-8">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_9.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_9.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_8.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_8.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Ilo-Temperaturadelmaryanomal&#xED;asdiarias-9">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_10.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_D_10.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_9.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_D_9.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                    </div>
+                                                </div>
+                                    </div>
+                                    <div class="tab-pane-menu4 tab-pane container__html " id="Temperaturadelmaryanomal&#xED;asmensuales-1">
+                                        
+
+                                        <!-- Tab panes Nivel 5 -->
+                                                <div class="mt-3 mb-5">
+                                                    <!-- nav -->
+                                                    <ul class="nav nav-pills-nivel5 justify-content-center" role="tablist">
+
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link active" role="tab" data-toggle="tab" data-target="#Tumbes-Temperaturadelmaryanomal&#xED;asmensuales-0">Tumbes</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Paita-Temperaturadelmaryanomal&#xED;asmensuales-1">Paita</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#SanJose-Temperaturadelmaryanomal&#xED;asmensuales-2">San Jose</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Chicama-Temperaturadelmaryanomal&#xED;asmensuales-3">Chicama</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Huanchaco-Temperaturadelmaryanomal&#xED;asmensuales-4">Huanchaco</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Chimbote-Temperaturadelmaryanomal&#xED;asmensuales-5">Chimbote</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Huacho-Temperaturadelmaryanomal&#xED;asmensuales-6">Huacho</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Callao-Temperaturadelmaryanomal&#xED;asmensuales-7">Callao</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Pisco-Temperaturadelmaryanomal&#xED;asmensuales-8">Pisco</a>
+                                                            </li>
+                                                            <li class="nav-item col-lg" style="padding:0px">
+                                                                <a class="nav-link " role="tab" data-toggle="tab" data-target="#Ilo-Temperaturadelmaryanomal&#xED;asmensuales-9">Ilo</a>
+                                                            </li>
+                                                    </ul>
+                                                    <!-- Tab panes Nivel 5 -->
+                                                    <div class="tab-content mt-2 mb-2" id="navNivel5">
+                                                            <div class="tab-pane container__html active" id="Tumbes-Temperaturadelmaryanomal&#xED;asmensuales-0">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_1.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_1.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_1.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_1.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Paita-Temperaturadelmaryanomal&#xED;asmensuales-1">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_2.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_2.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_2.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_2.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="SanJose-Temperaturadelmaryanomal&#xED;asmensuales-2">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_3.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_3.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_3.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_3.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Chicama-Temperaturadelmaryanomal&#xED;asmensuales-3">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_4.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_4.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_4.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_4.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Huanchaco-Temperaturadelmaryanomal&#xED;asmensuales-4">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_5.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_5.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Chimbote-Temperaturadelmaryanomal&#xED;asmensuales-5">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_6.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_6.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_5.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_5.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Huacho-Temperaturadelmaryanomal&#xED;asmensuales-6">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_7.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_7.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_6.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_6.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Callao-Temperaturadelmaryanomal&#xED;asmensuales-7">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_8.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_8.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_7.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_7.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Pisco-Temperaturadelmaryanomal&#xED;asmensuales-8">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_9.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_9.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_8.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_8.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                            <div class="tab-pane container__html " id="Ilo-Temperaturadelmaryanomal&#xED;asmensuales-9">
+                                                                <p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_10.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_10.txt">DESCARGAR DATOS</a></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p><img alt="" src="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_9.png" style="height:360px; width:800px" /></p>
+
+<p style="text-align:center"><a href="https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_9.txt">DESCARGAR DATOS</a></p>
+
+                                                            </div>
+                                                    </div>
+                                                </div>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+        </div>
+            <div class="enlaces_relacionados py-5">
+                <div class="container">
+                    <p>Tambi&eacute;n puede consultar la informaci&oacute;n de&nbsp;<a class="link_footer" href="https://siofen.imarpe.gob.pe/nivel2/indice-laboratorios-costeros-labcos" target="_blank">&Iacute;ndice Laboratorios Costeros (LABCOS)</a></p>
+
+                </div>
+            </div>
+            <div class="information_footer py-5">
+                <div class="container">
+                    <p><strong>RECONOCIMIENTOS</strong></p>
+
+<p>Los datos presentados en esta secci&oacute;n representan una acci&oacute;n del Programa Presupuesto Por Resultados - PPR 068 El Ni&ntilde;o &quot;Reducci&oacute;n de Vulnerabilidad y Atenci&oacute;n de Emergencias por Desastres&rdquo; y su producto &ldquo;Entidades Informadas en forma permanente y con pron&oacute;sticos frente al Fen&oacute;meno El Ni&ntilde;o&quot;.</p>
+
+<p>El acceso y uso de los datos disponibles en esta secci&oacute;n est&aacute;n sujetos a la aceptaci&oacute;n de los&nbsp;<a class="link_footer" href="https://siofen-admin.imarpe.gob.pe/img/menuNivel3/info_footer/TUD-SIOFEN.pdf" target="_blank">T&eacute;rminos de Uso de los Datos</a>.</p>
+
+<p>&nbsp;</p>
+
+<p><strong>REFERENCIAS BIBLIOGR&Aacute;FICAS</strong></p>
+
+<p>Quispe, J. y L. V&aacute;squez, 2015. &Iacute;ndice &ldquo;LABCOS&rdquo; para la caracterizaci&oacute;n de evento El Ni&ntilde;o y La Ni&ntilde;a frente a la costa del Per&uacute;, 1976-2015. En: Bolet&iacute;n Trimestral Oceanogr&aacute;fico, Volumen 1, N&uacute;meros 1-4, pp.: 14-18.</p>
+
+<p>K. V&aacute;squez et al. 2026. Climatolog&iacute;a de la temperatura superficial del mar en el litoral peruano, 1991-2020. (En preparaci&oacute;n).</p>
+
+                </div>
+            </div>
+
+		</section>
+		<footer b-87z407k6h1>
+			<div b-87z407k6h1 class="section_blue">
+				<div b-87z407k6h1 class="container">
+					<div b-87z407k6h1 class="row">
+						<div b-87z407k6h1 class="col-md-3">
+							<div b-87z407k6h1 class="logo">
+								<img b-87z407k6h1 src="/assets/images/logo-siofen_white.svg"  alt="logo_principal" />
+							</div>
+						</div>
+						<div b-87z407k6h1 class="col-md-9">
+							<div b-87z407k6h1 class="row" id="menu_principalfooter">
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div b-87z407k6h1 class="section_turqueza">
+				<div b-87z407k6h1 class="container">
+					<div b-87z407k6h1 class="row">
+						
+<div class="logos">
+			<a href="#" target="_blank">
+				<img src="https://siofen-admin.imarpe.gob.pe/img/footerImagen/logo-premio-ciudadanosaldia-1-removebg-preview.png" alt="Logo Premio 2018" title="Logo Premio 2018" />
+			</a>
+			<a href="https://enfen.imarpe.gob.pe/" target="_blank">
+				<img src="https://siofen-admin.imarpe.gob.pe/img/footerImagen/LOGO-ENFEN.png" alt="ENFEN" title="ENFEN" />
+			</a>
+			<a href="https://cpps-int.org/index.php" target="_blank">
+				<img src="https://siofen-admin.imarpe.gob.pe/img/footerImagen/logo-CPPS.png" alt="CPPS" title="CPPS" />
+			</a>
+			<a href="https://origin.cpc.ncep.noaa.gov/products/precip/CWlink/MJO/enso.shtml" target="_blank">
+				<img src="https://siofen-admin.imarpe.gob.pe/img/footerImagen/logo-NOAA.svg" alt="NOAA" title="NOAA" />
+			</a>
+			<a href="https://data.marine.copernicus.eu/products" target="_blank">
+				<img src="https://siofen-admin.imarpe.gob.pe/img/footerImagen/logo-COPERNICUS.png" alt="COPERNICUS" title="COPERNICUS" />
+			</a>
+			<a href="https://sapo.ifop.cl/" target="_blank">
+				<img src="https://siofen-admin.imarpe.gob.pe/img/footerImagen/logo_sapo.gif" alt="SAPO" title="SAPO" />
+			</a>
+</div>
+						<div b-87z407k6h1 class="col-12">
+							<div b-87z407k6h1 class="line"></div>
+						</div>
+						<div b-87z407k6h1 class="col-md-10">
+							<div b-87z407k6h1 class="copy">
+								Copyright 2026 © IMARPE | Todos los derechos reservados
+							</div>
+						</div>
+						<div b-87z407k6h1 class="col-md-2">
+							<img b-87z407k6h1 src="/assets/images/logo-ministerio.png" class="img-fluid" alt="Logo Ministerio">
+							<div b-87z407k6h1 class="clear"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+	<script src="/assets/js/jquery-1.11.3.min.js"></script>
+	<script src="/assets/js/jquery.matchHeight.js"></script>
+	<script src="/assets/js/popper.min.js"></script>
+	<script src="/assets/js/bootstrap.min.js"></script>
+	<script src="/assets/js/Pxloader.js"></script>
+	<script src="/assets/js/PxloaderImage.js"></script>
+	<script src="/assets/js/TweenMax.min.js"></script>
+	<script src="/assets/js/owl.carousel.min.js"></script>
+	<script src="/assets/js/jquery.stellar.min.js"></script>
+	<script src="/assets/js/jquery.superscrollorama.js"></script>
+	<script src="/assets/js/funciones.js"></script>
+	<script src="/assets/js/jquery.jqtransform.js"></script>
+	<script src="/assets/js/jquery.bxslider.min.js"></script>
+	<script src="/assets/js/jquery.fancybox.pack.js?v=2.1.5"></script>
+	<script src="/assets/plugins/sweetalert/sweetalert2.min.js"></script>
+	<script src="/assets/plugins/zoom/zoom.min.js"></script>
+	<script src="/assets/plugins/moment/moment.js"></script>
+	<script src="/assets/plugins/moment/es.js"></script>
+	<script src="/assets/plugins/select2/select2.min.js" type="text/javascript"></script>
+	<script src="/js/site.js?v=omkkSn3RuirGg6T3OPGRfJLkChz03gBnwnRR6PjZJsw"></script>
+	<script src="/js/master.js?v=9C6RK6N5nqkZMp_48Kk3_uQGrrD4qd3HGm_iPBAa9dQ"></script>
+	
+</body>
+</html>

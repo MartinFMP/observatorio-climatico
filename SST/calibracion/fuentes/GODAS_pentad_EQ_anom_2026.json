@@ -1,0 +1,8 @@
+{
+  "source_url": "https://ftp.cpc.ncep.noaa.gov/godas/pentad_PacEQ/GODAS_pentad_EQ_anom_2026.nc",
+  "retrieved_at": "2026-10-21T19:17:58.590345+00:00",
+  "last_modified": "Tue, 20 Oct 2026 17:03:15 GMT",
+  "bytes": 21166412,
+  "sha256": "f2a9adf599d864e26c22e0673262a967531dc0556fef0410878770fad056149d",
+  "transport": "21 validated HTTP Range requests concatenated in byte order; Content-Range total 21166412"
+}

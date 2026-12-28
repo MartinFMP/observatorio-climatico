@@ -1,0 +1,139 @@
+{
+  "source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+  "retrieved_at": "2026-10-22T20:36:19.679720+00:00",
+  "method": "Transcription of the official station location table verified through indexed primary page on 2026-10-22; coordinates converted DMS to decimal degrees. Chala lacks a climatology.",
+  "stations": [
+    {
+      "id": "tumbes",
+      "name": "Tumbes",
+      "latitude": -3.6382499999999998,
+      "longitude": -80.60688888888889,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "paita",
+      "name": "Paita",
+      "latitude": -5.077216666666667,
+      "longitude": -81.12055,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "san_jose",
+      "name": "San José",
+      "latitude": -6.770833333333333,
+      "longitude": -79.96666666666667,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "chicama",
+      "name": "Chicama",
+      "latitude": -7.694444444444445,
+      "longitude": -79.43869444444445,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "huanchaco",
+      "name": "Huanchaco",
+      "latitude": -8.078111111111111,
+      "longitude": -79.12202777777777,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "chimbote",
+      "name": "Chimbote",
+      "latitude": -9.455499999999999,
+      "longitude": -78.3833888888889,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "huacho",
+      "name": "Huacho",
+      "latitude": -11.121897222222223,
+      "longitude": -77.61625833333333,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "callao",
+      "name": "Callao",
+      "latitude": -12.07,
+      "longitude": -77.16000000000001,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "pisco",
+      "name": "Pisco",
+      "latitude": -13.709277777777777,
+      "longitude": -76.22180555555556,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "chala",
+      "name": "Chala",
+      "latitude": -15.865,
+      "longitude": -74.24944444444445,
+      "baseline": null,
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "matarani",
+      "name": "Matarani",
+      "latitude": -17.01603888888889,
+      "longitude": -72.10898333333333,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    },
+    {
+      "id": "ilo",
+      "name": "Ilo",
+      "latitude": -17.644,
+      "longitude": -71.34599999999999,
+      "baseline": "1991-2020",
+      "coordinates_source_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "coordinates_note": "Published monitoring-network location table; source headers can describe older measurement locations.",
+      "anomaly_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar",
+      "temperature_url": "https://siofen.imarpe.gob.pe/nivel3/temperatura-superficial-del-mar"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "created_at": "2026-10-21T19:20:50.045439+00:00",
+  "source_url": "https://ftp.cpc.ncep.noaa.gov/godas/pentad_PacEQ/GODAS_pentad_EQ_anom_2026.nc",
+  "reference_ppt_sha256": "497e7acf30502aa4463a23a20b1e9fe25d2f3a76ca551ac0f96b1c5382f9163d",
+  "source_sha256": "f2a9adf599d864e26c22e0673262a967531dc0556fef0410878770fad056149d",
+  "raster_sha256": "d86bb66c7388a08f077371d810a25a10cbcef228ba575ec95a8061d4048460c5",
+  "numeric_first_date": "2026-01-03",
+  "numeric_last_date": "2026-09-20",
+  "source_attributes": {
+    "lon": {
+      "units": "degrees_east",
+      "long_name": "Longitude"
+    },
+    "lat": {
+      "units": "degrees_north",
+      "long_name": "Latitude"
+    },
+    "lev": {
+      "units": "millibar",
+      "long_name": "Level"
+    },
+    "time": {
+      "units": "minutes since 2026-01-03 00:00",
+      "calendar": "noleap"
+    },
+    "tempanom": {
+      "fill_value": "-9999.0"
+    }
+  },
+  "metrics": {
+    "equator_0deg_conditional_training": {
+      "point_count": 4,
+      "censored_count": 2,
+      "mae": 0.15099499061559424,
+      "rmse": 0.17066261076104952,
+      "bias_estimate_minus_reference": 0.10824209776717558,
+      "interval_coverage": 1.0,
+      "mean_interval_distance": 0.0
+    },
+    "equator_0deg_conditional_held_out": {
+      "point_count": 4,
+      "censored_count": 2,
+      "mae": 0.13916780696436243,
+      "rmse": 0.14411977922818836,
+      "bias_estimate_minus_reference": 0.06466860393315738,
+      "interval_coverage": 1.0,
+      "mean_interval_distance": 0.0
+    },
+    "equator_0deg_conditional_offset_candidate": {
+      "offset_to_add": -0.10824209776717558,
+      "held_out_mae": 0.0954166736219399,
+      "held_out_rmse": 0.13596739239619696,
+      "adopted": false,
+      "reason": "Latitude and anomaly-reference metadata of numeric file do not independently establish identity with PPT. Two dates are insufficient for robust calibration; retain unadjusted color intervals and saturation bounds."
+    },
+    "5S_5N_sensitivity_training": {
+      "point_count": 4,
+      "censored_count": 2,
+      "mae": 0.6989486845714978,
+      "rmse": 0.753169548384902,
+      "bias_estimate_minus_reference": 0.6989486845714978,
+      "interval_coverage": 0.6666666666666666,
+      "mean_interval_distance": 0.0638628764605604
+    },
+    "5S_5N_sensitivity_held_out": {
+      "point_count": 4,
+      "censored_count": 2,
+      "mae": 0.5952468210961465,
+      "rmse": 0.6367312904670523,
+      "bias_estimate_minus_reference": 0.5952468210961465,
+      "interval_coverage": 0.8333333333333334,
+      "mean_interval_distance": 0.06882028732281216
+    },
+    "5S_5N_sensitivity_offset_candidate": {
+      "offset_to_add": -0.6989486845714978,
+      "held_out_mae": 0.14360035981266622,
+      "held_out_rmse": 0.24872079672401795,
+      "adopted": false,
+      "reason": "Latitude and anomaly-reference metadata of numeric file do not independently establish identity with PPT. Two dates are insufficient for robust calibration; retain unadjusted color intervals and saturation bounds."
+    },
+    "equator_0deg_conditional_matched_training": {
+      "point_count": 4,
+      "censored_count": 2,
+      "mae": 0.17629639656882068,
+      "rmse": 0.19669924546388995,
+      "bias_estimate_minus_reference": 0.12333322750320375,
+      "interval_coverage": 1.0,
+      "mean_interval_distance": 0.0
+    },
+    "equator_0deg_conditional_matched_held_out": {
+      "point_count": 4,
+      "censored_count": 2,
+      "mae": 0.13179662503229056,
+      "rmse": 0.13856599045769646,
+      "bias_estimate_minus_reference": 0.08547441410437989,
+      "interval_coverage": 1.0,
+      "mean_interval_distance": 0.0
+    },
+    "equator_0deg_conditional_matched_offset_candidate": {
+      "offset_to_add": -0.12333322750320375,
+      "held_out_mae": 0.07814238070263774,
+      "held_out_rmse": 0.11544673229244029,
+      "adopted": false,
+      "reason": "Conditional metadata and only two dates; no production correction."
+    },
+    "5S_5N_sensitivity_matched_training": {
+      "point_count": 4,
+      "censored_count": 2,
+      "mae": 0.7362641108288946,
+      "rmse": 0.790767806352315,
+      "bias_estimate_minus_reference": 0.7362641108288946,
+      "interval_coverage": 0.5,
+      "mean_interval_distance": 0.040119221050130736
+    },
+    "5S_5N_sensitivity_matched_held_out": {
+      "point_count": 4,
+      "censored_count": 2,
+      "mae": 0.6278686753633315,
+      "rmse": 0.6715751050861711,
+      "bias_estimate_minus_reference": 0.6278686753633315,
+      "interval_coverage": 0.8333333333333334,
+      "mean_interval_distance": 0.03355262224577619
+    },
+    "5S_5N_sensitivity_matched_offset_candidate": {
+      "offset_to_add": -0.7362641108288946,
+      "held_out_mae": 0.15183297028147485,
+      "held_out_rmse": 0.2618083625455197,
+      "adopted": false,
+      "reason": "Conditional metadata and only two dates; no production correction."
+    }
+  },
+  "correction_applied": false,
+  "limitations": [
+    "PPT is a section, not regional Nino1+2.",
+    "Numeric file has no anomaly units or climatology attribute. Level says millibar although nodes match GODAS depth grid; treated as depth meters conditionally.",
+    "ENSO diagnostic figure4 documents 1991-2020 pentad reference; this does not independently certify the unlabelled NetCDF.",
+    "Equator and 5S-5N compared separately, never selected by goodness of fit.",
+    "Colors give interval bounds of classified support, not full-region confidence intervals.",
+    "Saturated colors excluded from bias/MAE/RMSE; interval coverage is diagnostic only.",
+    "Triple-pentad means are not monthly means. No October numeric value inferred from September data."
+  ]
+}

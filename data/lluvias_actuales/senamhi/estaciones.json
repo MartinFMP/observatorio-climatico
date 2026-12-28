@@ -1,0 +1,3292 @@
+[
+  {
+    "station_id": "100007",
+    "station_name": "BOCATOMA",
+    "department": "TACNA",
+    "latitude": -17.5802,
+    "longitude": -69.62672,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100015",
+    "station_name": "BAMBAMARCA",
+    "department": "CAJAMARCA",
+    "latitude": -6.67655,
+    "longitude": -78.51834,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100020",
+    "station_name": "CANCHAN",
+    "department": "HUANUCO",
+    "latitude": -9.92095,
+    "longitude": -76.30962,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100021",
+    "station_name": "CAPACHICA",
+    "department": "PUNO",
+    "latitude": -15.61344,
+    "longitude": -69.84222,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100024",
+    "station_name": "CHALLABAMBA",
+    "department": "CUSCO",
+    "latitude": -13.21754,
+    "longitude": -71.64938,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100026",
+    "station_name": "CHAPARRA",
+    "department": "AREQUIPA",
+    "latitude": -15.74765,
+    "longitude": -73.87089,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100028",
+    "station_name": "CHERREPE",
+    "department": "LA LIBERTAD",
+    "latitude": -7.11887,
+    "longitude": -79.56118,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100037",
+    "station_name": "COSPAN",
+    "department": "CAJAMARCA",
+    "latitude": -7.42857,
+    "longitude": -78.54106,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100043",
+    "station_name": "FONAGRO (CHINCHA)",
+    "department": "ICA",
+    "latitude": -13.45935,
+    "longitude": -76.15243,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100044",
+    "station_name": "GRANJA KAYRA",
+    "department": "CUSCO",
+    "latitude": -13.55675,
+    "longitude": -71.87517,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100046",
+    "station_name": "HACIENDA BERNALES",
+    "department": "ICA",
+    "latitude": -13.74114,
+    "longitude": -75.96641,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100072",
+    "station_name": "LA CRUZ",
+    "department": "TUMBES",
+    "latitude": -3.62829,
+    "longitude": -80.56927,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100081",
+    "station_name": "LAMPA",
+    "department": "PUNO",
+    "latitude": -15.36109,
+    "longitude": -70.37415,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100088",
+    "station_name": "LOS UROS",
+    "department": "PUNO",
+    "latitude": -15.82039,
+    "longitude": -69.97413,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100092",
+    "station_name": "NIEPOS",
+    "department": "CAJAMARCA",
+    "latitude": -6.92511,
+    "longitude": -79.12902,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100100",
+    "station_name": "PAUCARTAMBO",
+    "department": "CUSCO",
+    "latitude": -13.30347,
+    "longitude": -71.59668,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100101",
+    "station_name": "PISAC",
+    "department": "CUSCO",
+    "latitude": -13.41951,
+    "longitude": -71.85087,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100104",
+    "station_name": "PONGO DE CAYNARACHI",
+    "department": "SAN MARTIN",
+    "latitude": -6.33047,
+    "longitude": -76.28175,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100109",
+    "station_name": "PUERTO MALDONADO",
+    "department": "MADRE DE DIOS",
+    "latitude": -12.5873,
+    "longitude": -69.2088,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100110",
+    "station_name": "PUNO",
+    "department": "PUNO",
+    "latitude": -15.82625,
+    "longitude": -70.01208,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100114",
+    "station_name": "QUINCEMIL",
+    "department": "CUSCO",
+    "latitude": -13.22893,
+    "longitude": -70.7544,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100119",
+    "station_name": "RUNATULLO",
+    "department": "JUNIN",
+    "latitude": -11.61812,
+    "longitude": -75.01224,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100120",
+    "station_name": "SALCABAMBA",
+    "department": "HUANCAVELICA",
+    "latitude": -12.204,
+    "longitude": -74.7794,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100121",
+    "station_name": "SAN ALEJANDRO",
+    "department": "UCAYALI",
+    "latitude": -8.83444,
+    "longitude": -75.21639,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100126",
+    "station_name": "SAN PEDRO",
+    "department": "PIURA",
+    "latitude": -5.07954,
+    "longitude": -80.01621,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100127",
+    "station_name": "SAN PEDRO DE CACHI",
+    "department": "AYACUCHO",
+    "latitude": -13.08742,
+    "longitude": -74.39067,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100128",
+    "station_name": "SAN RAMON",
+    "department": "LORETO",
+    "latitude": -5.93559,
+    "longitude": -76.11813,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100131",
+    "station_name": "SANTO DOMINGO",
+    "department": "PIURA",
+    "latitude": -5.03825,
+    "longitude": -79.87049,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100137",
+    "station_name": "TANANTA",
+    "department": "SAN MARTIN",
+    "latitude": -8.11524,
+    "longitude": -76.58049,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100138",
+    "station_name": "TARAPOTO",
+    "department": "SAN MARTIN",
+    "latitude": -6.47597,
+    "longitude": -76.37039,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100142",
+    "station_name": "UBINAS",
+    "department": "MOQUEGUA",
+    "latitude": -16.3888,
+    "longitude": -70.8541,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "100150",
+    "station_name": "YACANGO",
+    "department": "MOQUEGUA",
+    "latitude": -17.09078,
+    "longitude": -70.86699,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103015",
+    "station_name": "PUNCHANA",
+    "department": "LORETO",
+    "latitude": -3.6903,
+    "longitude": -73.2556,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103016",
+    "station_name": "EL TIGRE",
+    "department": "TUMBES",
+    "latitude": -3.80233,
+    "longitude": -80.45667,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103024",
+    "station_name": "FRANCISCO ORELLANA",
+    "department": "LORETO",
+    "latitude": -3.42333,
+    "longitude": -72.76667,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103031",
+    "station_name": "CABALLOCOCHA",
+    "department": "LORETO",
+    "latitude": -3.9112,
+    "longitude": -70.5119,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103036",
+    "station_name": "RICA PLAYA",
+    "department": "TUMBES",
+    "latitude": -3.8119,
+    "longitude": -80.50546,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103038",
+    "station_name": "PUERTO PIZARRO",
+    "department": "TUMBES",
+    "latitude": -3.50396,
+    "longitude": -80.39538,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103040",
+    "station_name": "PAPAYAL",
+    "department": "TUMBES",
+    "latitude": -3.56732,
+    "longitude": -80.23324,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103041",
+    "station_name": "EL SALTO",
+    "department": "TUMBES",
+    "latitude": -3.45171,
+    "longitude": -80.2802,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103042",
+    "station_name": "CAÑAVERAL",
+    "department": "TUMBES",
+    "latitude": -3.9391,
+    "longitude": -80.65058,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103044",
+    "station_name": "MAZAN",
+    "department": "LORETO",
+    "latitude": -3.48817,
+    "longitude": -73.08182,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103046",
+    "station_name": "PUERTO ALMENDRA",
+    "department": "LORETO",
+    "latitude": -3.8286,
+    "longitude": -73.377,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103049",
+    "station_name": "TAMSHIYACU",
+    "department": "LORETO",
+    "latitude": -4.00356,
+    "longitude": -73.16112,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "103054",
+    "station_name": "PEBAS",
+    "department": "LORETO",
+    "latitude": -3.3188,
+    "longitude": -71.8588,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104016",
+    "station_name": "LANCONES",
+    "department": "PIURA",
+    "latitude": -4.64288,
+    "longitude": -80.54717,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104019",
+    "station_name": "SAPILLICA",
+    "department": "PIURA",
+    "latitude": -4.77817,
+    "longitude": -79.98178,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104056",
+    "station_name": "NAUTA",
+    "department": "LORETO",
+    "latitude": -4.51336,
+    "longitude": -73.58375,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104057",
+    "station_name": "SAN LORENZO",
+    "department": "LORETO",
+    "latitude": -4.82954,
+    "longitude": -76.55477,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104058",
+    "station_name": "AYABACA",
+    "department": "PIURA",
+    "latitude": -4.63776,
+    "longitude": -79.71077,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104059",
+    "station_name": "SAUSAL DE CULUCAN",
+    "department": "PIURA",
+    "latitude": -4.75238,
+    "longitude": -79.75792,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104060",
+    "station_name": "SANTA MARIA DE NIEVA",
+    "department": "AMAZONAS",
+    "latitude": -4.83039,
+    "longitude": -77.93928,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104071",
+    "station_name": "GENARO HERRERA",
+    "department": "LORETO",
+    "latitude": -4.91003,
+    "longitude": -73.66944,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104079",
+    "station_name": "MALLARES",
+    "department": "PIURA",
+    "latitude": -4.85574,
+    "longitude": -80.73556,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104080",
+    "station_name": "EL ALTO",
+    "department": "PIURA",
+    "latitude": -4.26198,
+    "longitude": -81.21815,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104084",
+    "station_name": "PARTIDOR",
+    "department": "PIURA",
+    "latitude": -4.73197,
+    "longitude": -80.27982,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104090",
+    "station_name": "LA ESPERANZA",
+    "department": "PIURA",
+    "latitude": -4.92114,
+    "longitude": -81.05969,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "104097",
+    "station_name": "ALTO DE POCLUS",
+    "department": "PIURA",
+    "latitude": -4.9169,
+    "longitude": -79.89047,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105012",
+    "station_name": "BERNAL",
+    "department": "PIURA",
+    "latitude": -5.4545,
+    "longitude": -80.74262,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105013",
+    "station_name": "EL VIRREY",
+    "department": "LAMBAYEQUE",
+    "latitude": -5.5337,
+    "longitude": -79.98233,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105016",
+    "station_name": "CHALACO",
+    "department": "PIURA",
+    "latitude": -5.03865,
+    "longitude": -79.79168,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105022",
+    "station_name": "SONDORILLO",
+    "department": "PIURA",
+    "latitude": -5.3398,
+    "longitude": -79.43137,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105042",
+    "station_name": "JAMALCA",
+    "department": "AMAZONAS",
+    "latitude": -5.8927,
+    "longitude": -78.2339,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105053",
+    "station_name": "SALLIQUE",
+    "department": "CAJAMARCA",
+    "latitude": -5.65886,
+    "longitude": -79.31264,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105055",
+    "station_name": "HUANCABAMBA",
+    "department": "PIURA",
+    "latitude": -5.24681,
+    "longitude": -79.45399,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105056",
+    "station_name": "TABACONAS",
+    "department": "CAJAMARCA",
+    "latitude": -5.31515,
+    "longitude": -79.28488,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105058",
+    "station_name": "SAN IGNACIO",
+    "department": "CAJAMARCA",
+    "latitude": -5.14708,
+    "longitude": -78.99512,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105062",
+    "station_name": "LA CASCARILLA",
+    "department": "CAJAMARCA",
+    "latitude": -5.67175,
+    "longitude": -78.89767,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105063",
+    "station_name": "SAN MIGUEL",
+    "department": "PIURA",
+    "latitude": -5.2462,
+    "longitude": -80.68436,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105064",
+    "station_name": "HUARMACA",
+    "department": "PIURA",
+    "latitude": -5.56479,
+    "longitude": -79.51975,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105065",
+    "station_name": "CHONTALI",
+    "department": "CAJAMARCA",
+    "latitude": -5.64389,
+    "longitude": -79.09,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105067",
+    "station_name": "JAEN",
+    "department": "CAJAMARCA",
+    "latitude": -5.67664,
+    "longitude": -78.77416,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105068",
+    "station_name": "BAGUA CHICA",
+    "department": "AMAZONAS",
+    "latitude": -5.66148,
+    "longitude": -78.53396,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105070",
+    "station_name": "CHULUCANAS",
+    "department": "PIURA",
+    "latitude": -5.10843,
+    "longitude": -80.16956,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105074",
+    "station_name": "CHIRINOS",
+    "department": "CAJAMARCA",
+    "latitude": -5.3085,
+    "longitude": -78.89759,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105075",
+    "station_name": "ARAMANGO",
+    "department": "AMAZONAS",
+    "latitude": -5.41994,
+    "longitude": -78.43553,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105076",
+    "station_name": "PASABAR",
+    "department": "LAMBAYEQUE",
+    "latitude": -5.83722,
+    "longitude": -79.81908,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105079",
+    "station_name": "JAZAN",
+    "department": "AMAZONAS",
+    "latitude": -5.94485,
+    "longitude": -77.97569,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105096",
+    "station_name": "SALALA",
+    "department": "PIURA",
+    "latitude": -5.11153,
+    "longitude": -79.46349,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105105",
+    "station_name": "CHUSIS",
+    "department": "PIURA",
+    "latitude": -5.52756,
+    "longitude": -80.81275,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105106",
+    "station_name": "MORROPON",
+    "department": "PIURA",
+    "latitude": -5.19465,
+    "longitude": -79.97107,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "105107",
+    "station_name": "NAMBALLE",
+    "department": "CAJAMARCA",
+    "latitude": -4.99953,
+    "longitude": -79.08862,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106010",
+    "station_name": "CELENDIN",
+    "department": "CAJAMARCA",
+    "latitude": -6.85292,
+    "longitude": -78.14485,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106011",
+    "station_name": "CHACHAPOYAS",
+    "department": "AMAZONAS",
+    "latitude": -6.2083,
+    "longitude": -77.86712,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106013",
+    "station_name": "RIOJA",
+    "department": "SAN MARTIN",
+    "latitude": -6.04728,
+    "longitude": -77.17197,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106014",
+    "station_name": "MOYOBAMBA",
+    "department": "SAN MARTIN",
+    "latitude": -6.04481,
+    "longitude": -76.96822,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106016",
+    "station_name": "LAMAS",
+    "department": "SAN MARTIN",
+    "latitude": -6.41874,
+    "longitude": -76.52794,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106017",
+    "station_name": "SAUCE",
+    "department": "SAN MARTIN",
+    "latitude": -6.69432,
+    "longitude": -76.20099,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106019",
+    "station_name": "LLAPA",
+    "department": "CAJAMARCA",
+    "latitude": -6.97833,
+    "longitude": -78.81119,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106032",
+    "station_name": "SAPOSOA",
+    "department": "SAN MARTIN",
+    "latitude": -6.94313,
+    "longitude": -76.76823,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106034",
+    "station_name": "CHOTA",
+    "department": "CAJAMARCA",
+    "latitude": -6.54713,
+    "longitude": -78.64863,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106036",
+    "station_name": "SIPAN",
+    "department": "LAMBAYEQUE",
+    "latitude": -6.80141,
+    "longitude": -79.60002,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106038",
+    "station_name": "SAN MIGUEL",
+    "department": "CAJAMARCA",
+    "latitude": -6.99684,
+    "longitude": -78.85308,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106039",
+    "station_name": "QUILCATE",
+    "department": "CAJAMARCA",
+    "latitude": -6.82275,
+    "longitude": -78.744,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106040",
+    "station_name": "EL PORVENIR",
+    "department": "SAN MARTIN",
+    "latitude": -6.58903,
+    "longitude": -76.31825,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106042",
+    "station_name": "CAYALTI",
+    "department": "LAMBAYEQUE",
+    "latitude": -6.8808,
+    "longitude": -79.547,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106043",
+    "station_name": "TABALOSOS",
+    "department": "SAN MARTIN",
+    "latitude": -6.39533,
+    "longitude": -76.62533,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106046",
+    "station_name": "REQUE",
+    "department": "LAMBAYEQUE",
+    "latitude": -6.88613,
+    "longitude": -79.8355,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106047",
+    "station_name": "JAYANCA",
+    "department": "LAMBAYEQUE",
+    "latitude": -6.33159,
+    "longitude": -79.76869,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106053",
+    "station_name": "LLAMA",
+    "department": "CAJAMARCA",
+    "latitude": -6.51443,
+    "longitude": -79.12262,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106054",
+    "station_name": "HUAMBOS",
+    "department": "CAJAMARCA",
+    "latitude": -6.45368,
+    "longitude": -78.96315,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106056",
+    "station_name": "SANTA CRUZ",
+    "department": "CAJAMARCA",
+    "latitude": -6.61657,
+    "longitude": -78.94761,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106057",
+    "station_name": "CUTERVO",
+    "department": "CAJAMARCA",
+    "latitude": -6.37964,
+    "longitude": -78.80512,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106058",
+    "station_name": "COCHABAMBA",
+    "department": "CAJAMARCA",
+    "latitude": -6.46009,
+    "longitude": -78.8886,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106061",
+    "station_name": "TOCMOCHE",
+    "department": "CAJAMARCA",
+    "latitude": -6.4101,
+    "longitude": -79.3557,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106068",
+    "station_name": "UDIMA",
+    "department": "CAJAMARCA",
+    "latitude": -6.81474,
+    "longitude": -79.09377,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106083",
+    "station_name": "SORITOR",
+    "department": "SAN MARTIN",
+    "latitude": -6.142,
+    "longitude": -77.09179,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106088",
+    "station_name": "JEPELACIO",
+    "department": "SAN MARTIN",
+    "latitude": -6.11275,
+    "longitude": -76.90761,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106091",
+    "station_name": "SAN PABLO",
+    "department": "SAN MARTIN",
+    "latitude": -6.80956,
+    "longitude": -76.57625,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106092",
+    "station_name": "ALAO",
+    "department": "SAN MARTIN",
+    "latitude": -6.517,
+    "longitude": -76.73806,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106098",
+    "station_name": "PILLUANA",
+    "department": "SAN MARTIN",
+    "latitude": -6.77631,
+    "longitude": -76.29056,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106101",
+    "station_name": "CHAZUTA",
+    "department": "SAN MARTIN",
+    "latitude": -6.57119,
+    "longitude": -76.1315,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106108",
+    "station_name": "LAMBAYEQUE",
+    "department": "LAMBAYEQUE",
+    "latitude": -6.73438,
+    "longitude": -79.90894,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106109",
+    "station_name": "OYOTUN",
+    "department": "LAMBAYEQUE",
+    "latitude": -6.86394,
+    "longitude": -79.32062,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "106119",
+    "station_name": "TINGO DE PONAZA",
+    "department": "SAN MARTIN",
+    "latitude": -6.93722,
+    "longitude": -76.25267,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107002",
+    "station_name": "GRANJA PORCON",
+    "department": "CAJAMARCA",
+    "latitude": -7.03753,
+    "longitude": -78.6334,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107005",
+    "station_name": "SAN JUAN",
+    "department": "CAJAMARCA",
+    "latitude": -7.29756,
+    "longitude": -78.49106,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107006",
+    "station_name": "SAN MARCOS",
+    "department": "CAJAMARCA",
+    "latitude": -7.32249,
+    "longitude": -78.1727,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107008",
+    "station_name": "CAJABAMBA",
+    "department": "CAJAMARCA",
+    "latitude": -7.62166,
+    "longitude": -78.05131,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107009",
+    "station_name": "HUAMACHUCO",
+    "department": "LA LIBERTAD",
+    "latitude": -7.81916,
+    "longitude": -78.04013,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107010",
+    "station_name": "PACHIZA",
+    "department": "SAN MARTIN",
+    "latitude": -7.29322,
+    "longitude": -76.77092,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107012",
+    "station_name": "BELLAVISTA",
+    "department": "SAN MARTIN",
+    "latitude": -7.05517,
+    "longitude": -76.55836,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107016",
+    "station_name": "JESUS",
+    "department": "CAJAMARCA",
+    "latitude": -7.2457,
+    "longitude": -78.38841,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107017",
+    "station_name": "MAGDALENA",
+    "department": "CAJAMARCA",
+    "latitude": -7.25346,
+    "longitude": -78.65261,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107018",
+    "station_name": "ASUNCION",
+    "department": "CAJAMARCA",
+    "latitude": -7.32604,
+    "longitude": -78.51582,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107028",
+    "station_name": "AUGUSTO WEBERBAUER",
+    "department": "CAJAMARCA",
+    "latitude": -7.1675,
+    "longitude": -78.49309,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107036",
+    "station_name": "SAN PABLO",
+    "department": "CAJAMARCA",
+    "latitude": -7.11775,
+    "longitude": -78.83083,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107037",
+    "station_name": "NAMORA",
+    "department": "CAJAMARCA",
+    "latitude": -7.2006,
+    "longitude": -78.32782,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107038",
+    "station_name": "SONDOR-MATARA",
+    "department": "CAJAMARCA",
+    "latitude": -7.23687,
+    "longitude": -78.21262,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107052",
+    "station_name": "CONTUMAZA",
+    "department": "CAJAMARCA",
+    "latitude": -7.36521,
+    "longitude": -78.82273,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107054",
+    "station_name": "CALLANCAS",
+    "department": "LA LIBERTAD",
+    "latitude": -7.76747,
+    "longitude": -78.47727,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107057",
+    "station_name": "SAN BENITO",
+    "department": "CAJAMARCA",
+    "latitude": -7.42819,
+    "longitude": -78.92673,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107058",
+    "station_name": "CHILETE",
+    "department": "CAJAMARCA",
+    "latitude": -7.21968,
+    "longitude": -78.83799,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107068",
+    "station_name": "CACHACHI",
+    "department": "CAJAMARCA",
+    "latitude": -7.45106,
+    "longitude": -78.26855,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107091",
+    "station_name": "SHAMBOYACU",
+    "department": "SAN MARTIN",
+    "latitude": -7.0223,
+    "longitude": -76.12911,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "107093",
+    "station_name": "LA ENCAÑADA",
+    "department": "CAJAMARCA",
+    "latitude": -7.12327,
+    "longitude": -78.33314,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108001",
+    "station_name": "SALPO",
+    "department": "LA LIBERTAD",
+    "latitude": -8.00535,
+    "longitude": -78.6071,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108007",
+    "station_name": "MALACASI",
+    "department": "PIURA",
+    "latitude": -5.33977,
+    "longitude": -79.85794,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108017",
+    "station_name": "POMABAMBA",
+    "department": "ANCASH",
+    "latitude": -8.8217,
+    "longitude": -77.45733,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108025",
+    "station_name": "LA DIVISORIA",
+    "department": "HUANUCO",
+    "latitude": -9.20091,
+    "longitude": -75.81393,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108026",
+    "station_name": "LAS PALMERAS DE UCAYALI",
+    "department": "UCAYALI",
+    "latitude": -8.58249,
+    "longitude": -74.86613,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108028",
+    "station_name": "AGUAYTIA",
+    "department": "UCAYALI",
+    "latitude": -9.04225,
+    "longitude": -75.50624,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108033",
+    "station_name": "AUCAYACU",
+    "department": "HUANUCO",
+    "latitude": -8.92987,
+    "longitude": -76.11171,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108034",
+    "station_name": "TOURNAVISTA",
+    "department": "HUANUCO",
+    "latitude": -8.92749,
+    "longitude": -74.70882,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108045",
+    "station_name": "CACHICADAN",
+    "department": "LA LIBERTAD",
+    "latitude": -8.09184,
+    "longitude": -78.14938,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108047",
+    "station_name": "SIHUAS",
+    "department": "ANCASH",
+    "latitude": -8.56667,
+    "longitude": -77.65,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108064",
+    "station_name": "CABANA",
+    "department": "ANCASH",
+    "latitude": -8.39058,
+    "longitude": -78.00461,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108068",
+    "station_name": "TRUJILLO",
+    "department": "LA LIBERTAD",
+    "latitude": -8.11203,
+    "longitude": -78.9851,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "108103",
+    "station_name": "PISCOBAMBA II",
+    "department": "ANCASH",
+    "latitude": -8.87045,
+    "longitude": -77.35072,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109003",
+    "station_name": "HUANUCO",
+    "department": "HUANUCO",
+    "latitude": -9.95201,
+    "longitude": -76.24856,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109016",
+    "station_name": "AIJA",
+    "department": "ANCASH",
+    "latitude": -9.78164,
+    "longitude": -77.60674,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109017",
+    "station_name": "RECUAY",
+    "department": "ANCASH",
+    "latitude": -9.72919,
+    "longitude": -77.45365,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109018",
+    "station_name": "YUNGAY",
+    "department": "ANCASH",
+    "latitude": -9.14189,
+    "longitude": -77.74998,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109019",
+    "station_name": "CHAVIN",
+    "department": "ANCASH",
+    "latitude": -9.58598,
+    "longitude": -77.17526,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109020",
+    "station_name": "CARPISH",
+    "department": "HUANUCO",
+    "latitude": -9.70568,
+    "longitude": -76.09424,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109021",
+    "station_name": "CHAGLLA",
+    "department": "HUANUCO",
+    "latitude": -9.85008,
+    "longitude": -75.90706,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109022",
+    "station_name": "JACAS CHICO",
+    "department": "HUANUCO",
+    "latitude": -9.88474,
+    "longitude": -76.50094,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109027",
+    "station_name": "TINGO MARIA",
+    "department": "HUANUCO",
+    "latitude": -9.31016,
+    "longitude": -76.00049,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109028",
+    "station_name": "TULUMAYO",
+    "department": "HUANUCO",
+    "latitude": -9.14706,
+    "longitude": -76.00944,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109032",
+    "station_name": "PUERTO INCA",
+    "department": "HUANUCO",
+    "latitude": -9.3851,
+    "longitude": -74.96376,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109038",
+    "station_name": "MALVAS",
+    "department": "ANCASH",
+    "latitude": -9.92723,
+    "longitude": -77.65519,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109040",
+    "station_name": "PARIACOTO",
+    "department": "ANCASH",
+    "latitude": -9.55239,
+    "longitude": -77.88761,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109046",
+    "station_name": "CAJAMARQUILLA",
+    "department": "ANCASH",
+    "latitude": -9.63204,
+    "longitude": -77.74136,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "109077",
+    "station_name": "DOS DE MAYO",
+    "department": "HUANUCO",
+    "latitude": -9.7171,
+    "longitude": -76.77374,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110007",
+    "station_name": "YANAHUANCA",
+    "department": "PASCO",
+    "latitude": -10.4896,
+    "longitude": -76.5129,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110008",
+    "station_name": "PICHANAKI",
+    "department": "JUNIN",
+    "latitude": -10.93352,
+    "longitude": -74.86681,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110015",
+    "station_name": "PARAMONGA",
+    "department": "LIMA",
+    "latitude": -10.67398,
+    "longitude": -77.82178,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110016",
+    "station_name": "HUARMEY",
+    "department": "ANCASH",
+    "latitude": -10.06812,
+    "longitude": -78.16232,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110017",
+    "station_name": "CAMAY",
+    "department": "LIMA",
+    "latitude": -10.91294,
+    "longitude": -77.6489,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110018",
+    "station_name": "CHIQUIAN",
+    "department": "ANCASH",
+    "latitude": -10.14763,
+    "longitude": -77.15949,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110019",
+    "station_name": "CAJATAMBO",
+    "department": "LIMA",
+    "latitude": -10.47788,
+    "longitude": -76.98971,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110021",
+    "station_name": "PICOY",
+    "department": "LIMA",
+    "latitude": -10.92162,
+    "longitude": -76.73701,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110025",
+    "station_name": "SAN RAFAEL",
+    "department": "HUANUCO",
+    "latitude": -10.32926,
+    "longitude": -76.17658,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110027",
+    "station_name": "POZUZO",
+    "department": "PASCO",
+    "latitude": -10.0868,
+    "longitude": -75.5462,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110028",
+    "station_name": "OXAPAMPA",
+    "department": "PASCO",
+    "latitude": -10.5642,
+    "longitude": -75.4184,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110037",
+    "station_name": "CERRO DE PASCO",
+    "department": "PASCO",
+    "latitude": -10.69341,
+    "longitude": -76.26421,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110039",
+    "station_name": "CHAMANA",
+    "department": "ANCASH",
+    "latitude": -10.20739,
+    "longitude": -77.55872,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "110129",
+    "station_name": "IÑAPARI",
+    "department": "MADRE DE DIOS",
+    "latitude": -10.95589,
+    "longitude": -69.578,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111004",
+    "station_name": "ALCANTARILLA",
+    "department": "LIMA",
+    "latitude": -11.06068,
+    "longitude": -77.55011,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111005",
+    "station_name": "JAUJA",
+    "department": "JUNIN",
+    "latitude": -11.78663,
+    "longitude": -75.48687,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111018",
+    "station_name": "LOMAS DE LACHAY",
+    "department": "LIMA",
+    "latitude": -11.36014,
+    "longitude": -77.36839,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111022",
+    "station_name": "HUAYAN",
+    "department": "LIMA",
+    "latitude": -11.45281,
+    "longitude": -77.122,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111023",
+    "station_name": "ÑAÑA",
+    "department": "LIMA",
+    "latitude": -11.98744,
+    "longitude": -76.84194,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111026",
+    "station_name": "CANTA",
+    "department": "LIMA",
+    "latitude": -11.47121,
+    "longitude": -76.62569,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111027",
+    "station_name": "MATUCANA",
+    "department": "LIMA",
+    "latitude": -11.83913,
+    "longitude": -76.37792,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111028",
+    "station_name": "MARCAPOMACOCHA",
+    "department": "JUNIN",
+    "latitude": -11.4044,
+    "longitude": -76.32487,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111029",
+    "station_name": "TARMA",
+    "department": "JUNIN",
+    "latitude": -11.3967,
+    "longitude": -75.6899,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111030",
+    "station_name": "HUASAHUASI",
+    "department": "JUNIN",
+    "latitude": -11.2677,
+    "longitude": -75.6391,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111031",
+    "station_name": "COMAS",
+    "department": "JUNIN",
+    "latitude": -11.74794,
+    "longitude": -75.13012,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111038",
+    "station_name": "SATIPO",
+    "department": "JUNIN",
+    "latitude": -11.2247,
+    "longitude": -74.6087,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111046",
+    "station_name": "LA OROYA",
+    "department": "JUNIN",
+    "latitude": -11.57177,
+    "longitude": -75.95762,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111058",
+    "station_name": "CANCHACALLA",
+    "department": "LIMA",
+    "latitude": -11.84481,
+    "longitude": -76.53136,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111060",
+    "station_name": "CHOSICA",
+    "department": "LIMA",
+    "latitude": -11.92986,
+    "longitude": -76.68975,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111076",
+    "station_name": "YANTAC",
+    "department": "JUNIN",
+    "latitude": -11.34583,
+    "longitude": -76.40453,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111086",
+    "station_name": "SANTA EULALIA",
+    "department": "LIMA",
+    "latitude": -11.92,
+    "longitude": -76.66664,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111095",
+    "station_name": "RICRAN",
+    "department": "JUNIN",
+    "latitude": -11.54,
+    "longitude": -75.5273,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111097",
+    "station_name": "INGENIO",
+    "department": "JUNIN",
+    "latitude": -11.87521,
+    "longitude": -75.29665,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111163",
+    "station_name": "UNJF SANCHEZ CARRION - HUACHO",
+    "department": "LIMA",
+    "latitude": -11.12386,
+    "longitude": -77.60603,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111175",
+    "station_name": "SAN MATEO DE HUANCHOR",
+    "department": "LIMA",
+    "latitude": -11.76017,
+    "longitude": -76.301,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "111583",
+    "station_name": "JUNIN",
+    "department": "JUNIN",
+    "latitude": -11.14328,
+    "longitude": -75.98878,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112012",
+    "station_name": "PAMPAS",
+    "department": "HUANCAVELICA",
+    "latitude": -12.40203,
+    "longitude": -74.88414,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112028",
+    "station_name": "SAN JUAN DE JARPA",
+    "department": "JUNIN",
+    "latitude": -12.12454,
+    "longitude": -75.43178,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112036",
+    "station_name": "QUILLABAMBA",
+    "department": "CUSCO",
+    "latitude": -12.85645,
+    "longitude": -72.69174,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112037",
+    "station_name": "VIQUES",
+    "department": "JUNIN",
+    "latitude": -12.15603,
+    "longitude": -75.2283,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112051",
+    "station_name": "ACOSTAMBO",
+    "department": "HUANCAVELICA",
+    "latitude": -12.36079,
+    "longitude": -75.05725,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112055",
+    "station_name": "HUAROCHIRI",
+    "department": "LIMA",
+    "latitude": -12.13886,
+    "longitude": -76.23429,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112056",
+    "station_name": "HUAYAO",
+    "department": "JUNIN",
+    "latitude": -12.0402,
+    "longitude": -75.32049,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112057",
+    "station_name": "YAUYOS",
+    "department": "LIMA",
+    "latitude": -12.49173,
+    "longitude": -75.91039,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112058",
+    "station_name": "PACARAN",
+    "department": "LIMA",
+    "latitude": -12.86689,
+    "longitude": -76.05793,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112059",
+    "station_name": "LAIVE",
+    "department": "JUNIN",
+    "latitude": -12.25229,
+    "longitude": -75.36053,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112060",
+    "station_name": "PILCHACA",
+    "department": "HUANCAVELICA",
+    "latitude": -12.39939,
+    "longitude": -75.08412,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112061",
+    "station_name": "HUANCAVELICA",
+    "department": "HUANCAVELICA",
+    "latitude": -12.7715,
+    "longitude": -75.0124,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112065",
+    "station_name": "LIRCAY",
+    "department": "HUANCAVELICA",
+    "latitude": -12.9815,
+    "longitude": -74.7181,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112067",
+    "station_name": "ACOBAMBA",
+    "department": "HUANCAVELICA",
+    "latitude": -12.84361,
+    "longitude": -74.5616,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112069",
+    "station_name": "WAYLLAPAMPA",
+    "department": "AYACUCHO",
+    "latitude": -13.0765,
+    "longitude": -74.21651,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112083",
+    "station_name": "SANTA ANA",
+    "department": "JUNIN",
+    "latitude": -12.00955,
+    "longitude": -75.22158,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112126",
+    "station_name": "SAN LAZARO DE ESCOMARCA",
+    "department": "LIMA",
+    "latitude": -12.18088,
+    "longitude": -76.35207,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112134",
+    "station_name": "HUANGASCAR",
+    "department": "LIMA",
+    "latitude": -12.89858,
+    "longitude": -75.83365,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112154",
+    "station_name": "QUEBRADA YANATILE",
+    "department": "CUSCO",
+    "latitude": -12.6788,
+    "longitude": -72.2785,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112163",
+    "station_name": "COLCABAMBA",
+    "department": "HUANCAVELICA",
+    "latitude": -12.415,
+    "longitude": -74.6835,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "112171",
+    "station_name": "CAMPO DE MARTE",
+    "department": "LIMA",
+    "latitude": -12.07053,
+    "longitude": -77.04317,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113010",
+    "station_name": "HUAMANI",
+    "department": "ICA",
+    "latitude": -13.843,
+    "longitude": -75.60704,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113021",
+    "station_name": "LA QUINUA",
+    "department": "AYACUCHO",
+    "latitude": -13.05548,
+    "longitude": -74.14159,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113022",
+    "station_name": "HUANCAPI",
+    "department": "AYACUCHO",
+    "latitude": -13.749,
+    "longitude": -74.0681,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113025",
+    "station_name": "ANDAHUAYLAS",
+    "department": "APURIMAC",
+    "latitude": -13.64863,
+    "longitude": -73.36679,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113029",
+    "station_name": "CURAHUASI",
+    "department": "APURIMAC",
+    "latitude": -13.55253,
+    "longitude": -72.73487,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113031",
+    "station_name": "MACHU PICCHU",
+    "department": "CUSCO",
+    "latitude": -13.16655,
+    "longitude": -72.54585,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113034",
+    "station_name": "URUBAMBA",
+    "department": "CUSCO",
+    "latitude": -13.30517,
+    "longitude": -72.12455,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113035",
+    "station_name": "ANTA ANCACHURO",
+    "department": "CUSCO",
+    "latitude": -13.47242,
+    "longitude": -72.21876,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113037",
+    "station_name": "PARURO",
+    "department": "CUSCO",
+    "latitude": -13.76698,
+    "longitude": -71.8447,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113038",
+    "station_name": "ACOMAYO",
+    "department": "CUSCO",
+    "latitude": -13.92161,
+    "longitude": -71.68388,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113041",
+    "station_name": "CCATCCA",
+    "department": "CUSCO",
+    "latitude": -13.60988,
+    "longitude": -71.5601,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113058",
+    "station_name": "LAS VIÑAS (TACAMA)",
+    "department": "ICA",
+    "latitude": -13.99978,
+    "longitude": -75.72052,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113059",
+    "station_name": "TAMBOBAMBA",
+    "department": "APURIMAC",
+    "latitude": -13.94492,
+    "longitude": -72.17522,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113061",
+    "station_name": "SAN PEDRO DE HUACARPANA",
+    "department": "ICA",
+    "latitude": -13.0479,
+    "longitude": -75.6464,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113081",
+    "station_name": "SAN JUAN DE YANAC",
+    "department": "ICA",
+    "latitude": -13.21058,
+    "longitude": -75.78697,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113100",
+    "station_name": "VILCASHUAMAN",
+    "department": "AYACUCHO",
+    "latitude": -13.66882,
+    "longitude": -73.95238,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113116",
+    "station_name": "COLQUEPATA",
+    "department": "CUSCO",
+    "latitude": -13.36313,
+    "longitude": -71.67336,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113119",
+    "station_name": "SAN GABAN",
+    "department": "PUNO",
+    "latitude": -13.4609,
+    "longitude": -70.41,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113122",
+    "station_name": "CAICAY",
+    "department": "CUSCO",
+    "latitude": -13.59999,
+    "longitude": -71.69581,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113138",
+    "station_name": "PAMPAS",
+    "department": "APURIMAC",
+    "latitude": -13.43488,
+    "longitude": -73.82427,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113140",
+    "station_name": "SOCSI CAÑETE",
+    "department": "LIMA",
+    "latitude": -13.03051,
+    "longitude": -76.20027,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "113225",
+    "station_name": "GRANJA SAN ANTONIO",
+    "department": "APURIMAC",
+    "latitude": -13.6049,
+    "longitude": -72.8569,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114006",
+    "station_name": "RIO GRANDE",
+    "department": "ICA",
+    "latitude": -14.52648,
+    "longitude": -75.21306,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114008",
+    "station_name": "SAN CAMILO",
+    "department": "ICA",
+    "latitude": -14.07331,
+    "longitude": -75.71101,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114018",
+    "station_name": "COPARA",
+    "department": "ICA",
+    "latitude": -14.97501,
+    "longitude": -74.89082,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114020",
+    "station_name": "OCUCAJE",
+    "department": "ICA",
+    "latitude": -14.37844,
+    "longitude": -75.68208,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114021",
+    "station_name": "PALPA",
+    "department": "ICA",
+    "latitude": -14.54939,
+    "longitude": -75.18926,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114023",
+    "station_name": "PUQUIO",
+    "department": "AYACUCHO",
+    "latitude": -14.69928,
+    "longitude": -74.1316,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114030",
+    "station_name": "SANTO TOMAS",
+    "department": "CUSCO",
+    "latitude": -14.39878,
+    "longitude": -72.08774,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114033",
+    "station_name": "SICUANI",
+    "department": "CUSCO",
+    "latitude": -14.23736,
+    "longitude": -71.2367,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114034",
+    "station_name": "LLALLY",
+    "department": "PUNO",
+    "latitude": -14.95286,
+    "longitude": -70.88052,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114038",
+    "station_name": "AYAVIRI",
+    "department": "PUNO",
+    "latitude": -14.8688,
+    "longitude": -70.5916,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114039",
+    "station_name": "MACUSANI",
+    "department": "PUNO",
+    "latitude": -14.06674,
+    "longitude": -70.42205,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114041",
+    "station_name": "AZANGARO",
+    "department": "PUNO",
+    "latitude": -14.9172,
+    "longitude": -70.19046,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114042",
+    "station_name": "MUÑANI",
+    "department": "PUNO",
+    "latitude": -14.76694,
+    "longitude": -69.95181,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114044",
+    "station_name": "PAUCARAY",
+    "department": "AYACUCHO",
+    "latitude": -14.0439,
+    "longitude": -73.6386,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114046",
+    "station_name": "POMACANCHI",
+    "department": "CUSCO",
+    "latitude": -14.02781,
+    "longitude": -71.57258,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114050",
+    "station_name": "ANANEA",
+    "department": "PUNO",
+    "latitude": -14.6763,
+    "longitude": -69.5339,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114055",
+    "station_name": "HUAC-HUAS",
+    "department": "AYACUCHO",
+    "latitude": -14.1324,
+    "longitude": -74.941,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114058",
+    "station_name": "CRUCERO",
+    "department": "PUNO",
+    "latitude": -14.36419,
+    "longitude": -70.02592,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114066",
+    "station_name": "PAMPA BLANCA",
+    "department": "ICA",
+    "latitude": -14.23731,
+    "longitude": -75.10407,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114093",
+    "station_name": "PUTINA",
+    "department": "PUNO",
+    "latitude": -14.921,
+    "longitude": -69.8757,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114108",
+    "station_name": "CURPAHUASI",
+    "department": "APURIMAC",
+    "latitude": -14.0628,
+    "longitude": -72.6669,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "114117",
+    "station_name": "AYMARAES",
+    "department": "APURIMAC",
+    "latitude": -14.29056,
+    "longitude": -73.25168,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115015",
+    "station_name": "CORACORA",
+    "department": "AYACUCHO",
+    "latitude": -15.01194,
+    "longitude": -73.77945,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115017",
+    "station_name": "PAUZA",
+    "department": "AYACUCHO",
+    "latitude": -15.2753,
+    "longitude": -73.3411,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115018",
+    "station_name": "CARAVELI",
+    "department": "AREQUIPA",
+    "latitude": -15.77568,
+    "longitude": -73.36259,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115019",
+    "station_name": "COTAHUASI",
+    "department": "AREQUIPA",
+    "latitude": -15.21134,
+    "longitude": -72.89325,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115020",
+    "station_name": "CHUQUIBAMBA",
+    "department": "AREQUIPA",
+    "latitude": -15.84602,
+    "longitude": -72.65065,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115021",
+    "station_name": "PAMPACOLCA",
+    "department": "AREQUIPA",
+    "latitude": -15.7167,
+    "longitude": -72.5683,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115022",
+    "station_name": "CAYLLOMA",
+    "department": "AREQUIPA",
+    "latitude": -15.18882,
+    "longitude": -71.77019,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115024",
+    "station_name": "SIBAYO",
+    "department": "AREQUIPA",
+    "latitude": -15.4892,
+    "longitude": -71.45696,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115025",
+    "station_name": "CHIVAY",
+    "department": "AREQUIPA",
+    "latitude": -15.64163,
+    "longitude": -71.60169,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115027",
+    "station_name": "PAMPAHUTA",
+    "department": "PUNO",
+    "latitude": -15.4837,
+    "longitude": -70.676,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115029",
+    "station_name": "IMATA",
+    "department": "AREQUIPA",
+    "latitude": -15.84266,
+    "longitude": -71.09062,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115033",
+    "station_name": "CABANILLAS",
+    "department": "PUNO",
+    "latitude": -15.63911,
+    "longitude": -70.34661,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115035",
+    "station_name": "ARAPA",
+    "department": "PUNO",
+    "latitude": -15.17857,
+    "longitude": -70.10904,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115037",
+    "station_name": "HUANCANE",
+    "department": "PUNO",
+    "latitude": -15.20687,
+    "longitude": -69.7583,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115038",
+    "station_name": "HUARAYA MOHO",
+    "department": "PUNO",
+    "latitude": -15.3881,
+    "longitude": -69.4842,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115041",
+    "station_name": "CABANACONDE",
+    "department": "AREQUIPA",
+    "latitude": -15.6226,
+    "longitude": -71.97409,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115043",
+    "station_name": "SALAMANCA",
+    "department": "AREQUIPA",
+    "latitude": -15.50294,
+    "longitude": -72.83202,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115044",
+    "station_name": "CRUCERO ALTO",
+    "department": "PUNO",
+    "latitude": -15.7643,
+    "longitude": -70.9113,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115046",
+    "station_name": "PUCARA",
+    "department": "PUNO",
+    "latitude": -15.04567,
+    "longitude": -70.36663,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115049",
+    "station_name": "ISLA TAQUILE",
+    "department": "PUNO",
+    "latitude": -15.77019,
+    "longitude": -69.69107,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115051",
+    "station_name": "MAÑAZO",
+    "department": "PUNO",
+    "latitude": -15.79944,
+    "longitude": -70.33949,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115052",
+    "station_name": "RINCON DE LA CRUZ",
+    "department": "PUNO",
+    "latitude": -15.99017,
+    "longitude": -69.80961,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115060",
+    "station_name": "JULIACA",
+    "department": "PUNO",
+    "latitude": -15.44417,
+    "longitude": -70.20783,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115085",
+    "station_name": "ANDAGUA",
+    "department": "AREQUIPA",
+    "latitude": -15.5009,
+    "longitude": -72.3551,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115086",
+    "station_name": "ORCOPAMPA",
+    "department": "AREQUIPA",
+    "latitude": -15.2639,
+    "longitude": -72.341,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115089",
+    "station_name": "CHOCO",
+    "department": "AREQUIPA",
+    "latitude": -15.5771,
+    "longitude": -72.1296,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115090",
+    "station_name": "HUAMBO",
+    "department": "AREQUIPA",
+    "latitude": -15.73201,
+    "longitude": -72.10693,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115129",
+    "station_name": "MACHAHUAY",
+    "department": "AREQUIPA",
+    "latitude": -15.65321,
+    "longitude": -72.50322,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115133",
+    "station_name": "LOMAS",
+    "department": "AREQUIPA",
+    "latitude": -15.57119,
+    "longitude": -74.8503,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "115134",
+    "station_name": "AYO",
+    "department": "AREQUIPA",
+    "latitude": -15.68328,
+    "longitude": -72.27047,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116003",
+    "station_name": "HUASACACHE",
+    "department": "AREQUIPA",
+    "latitude": -16.45774,
+    "longitude": -71.56635,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116005",
+    "station_name": "LA JOYA",
+    "department": "AREQUIPA",
+    "latitude": -16.58359,
+    "longitude": -71.92464,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116006",
+    "station_name": "PAMPA DE MAJES",
+    "department": "AREQUIPA",
+    "latitude": -16.3357,
+    "longitude": -72.1525,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116011",
+    "station_name": "PUNTA ATICO",
+    "department": "AREQUIPA",
+    "latitude": -16.23174,
+    "longitude": -73.69638,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116013",
+    "station_name": "CAMANA",
+    "department": "AREQUIPA",
+    "latitude": -16.64395,
+    "longitude": -72.70432,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116014",
+    "station_name": "APLAO",
+    "department": "AREQUIPA",
+    "latitude": -16.07288,
+    "longitude": -72.49226,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116017",
+    "station_name": "LA PAMPILLA",
+    "department": "AREQUIPA",
+    "latitude": -16.4138,
+    "longitude": -71.53453,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116020",
+    "station_name": "CHIGUATA",
+    "department": "AREQUIPA",
+    "latitude": -16.40644,
+    "longitude": -71.40913,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116021",
+    "station_name": "PUQUINA",
+    "department": "MOQUEGUA",
+    "latitude": -16.62978,
+    "longitude": -71.18476,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116023",
+    "station_name": "OMATE",
+    "department": "MOQUEGUA",
+    "latitude": -16.67531,
+    "longitude": -70.97925,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116025",
+    "station_name": "CARUMAS",
+    "department": "MOQUEGUA",
+    "latitude": -16.8115,
+    "longitude": -70.6954,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116026",
+    "station_name": "MAZO CRUZ",
+    "department": "PUNO",
+    "latitude": -16.73888,
+    "longitude": -69.71544,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116027",
+    "station_name": "ILAVE",
+    "department": "PUNO",
+    "latitude": -16.05994,
+    "longitude": -69.64039,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116029",
+    "station_name": "PIZACOMA",
+    "department": "PUNO",
+    "latitude": -16.9043,
+    "longitude": -69.3695,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116033",
+    "station_name": "LARAQUERI",
+    "department": "PUNO",
+    "latitude": -16.13599,
+    "longitude": -70.04587,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116049",
+    "station_name": "QUINISTAQUILLAS",
+    "department": "MOQUEGUA",
+    "latitude": -16.74971,
+    "longitude": -70.87858,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116051",
+    "station_name": "CALACOA",
+    "department": "MOQUEGUA",
+    "latitude": -16.73988,
+    "longitude": -70.68765,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116058",
+    "station_name": "HUANCA",
+    "department": "AREQUIPA",
+    "latitude": -16.03458,
+    "longitude": -71.88108,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "116061",
+    "station_name": "JULI",
+    "department": "PUNO",
+    "latitude": -16.20378,
+    "longitude": -69.45992,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117002",
+    "station_name": "MOQUEGUA",
+    "department": "MOQUEGUA",
+    "latitude": -17.17875,
+    "longitude": -70.93269,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117003",
+    "station_name": "CALANA",
+    "department": "TACNA",
+    "latitude": -17.97458,
+    "longitude": -70.1932,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117005",
+    "station_name": "PAMPA BLANCA",
+    "department": "AREQUIPA",
+    "latitude": -17.0716,
+    "longitude": -71.7245,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117007",
+    "station_name": "ILO",
+    "department": "MOQUEGUA",
+    "latitude": -17.62381,
+    "longitude": -71.27188,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117008",
+    "station_name": "PUNTA COLES",
+    "department": "MOQUEGUA",
+    "latitude": -17.69862,
+    "longitude": -71.37331,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117012",
+    "station_name": "ITE",
+    "department": "TACNA",
+    "latitude": -17.86008,
+    "longitude": -70.95169,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117015",
+    "station_name": "CALIENTES",
+    "department": "TACNA",
+    "latitude": -17.884,
+    "longitude": -70.1425,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117016",
+    "station_name": "ILABAYA",
+    "department": "TACNA",
+    "latitude": -17.41783,
+    "longitude": -70.51281,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117018",
+    "station_name": "SAMA GRANDE",
+    "department": "TACNA",
+    "latitude": -17.78758,
+    "longitude": -70.48962,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117019",
+    "station_name": "CANDARAVE",
+    "department": "TACNA",
+    "latitude": -17.26776,
+    "longitude": -70.25537,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117020",
+    "station_name": "TARATA",
+    "department": "TACNA",
+    "latitude": -17.47935,
+    "longitude": -70.03663,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117033",
+    "station_name": "SUSAPAYA",
+    "department": "TACNA",
+    "latitude": -17.34771,
+    "longitude": -70.13472,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "117037",
+    "station_name": "PALCA",
+    "department": "TACNA",
+    "latitude": -17.77795,
+    "longitude": -69.95864,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "118002",
+    "station_name": "LA YARADA",
+    "department": "TACNA",
+    "latitude": -18.2107,
+    "longitude": -70.5259,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  },
+  {
+    "station_id": "118004",
+    "station_name": "JORGE BASADRE",
+    "department": "TACNA",
+    "latitude": -18.02689,
+    "longitude": -70.25153,
+    "reception_type": 1,
+    "subtype": "C",
+    "source": "senamhi"
+  }
+]

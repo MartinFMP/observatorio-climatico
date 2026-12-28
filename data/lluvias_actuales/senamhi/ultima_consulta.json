@@ -1,0 +1,1131 @@
+{
+  "source": "senamhi",
+  "start": "2026-01-01",
+  "end": "2026-12-27",
+  "selected_stations": 329,
+  "daily_records": 107449,
+  "failures": [
+    {
+      "station_id": "100007",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100007",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "100128",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "104059",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "103016",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "105105",
+      "period": "202612",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "106068",
+      "period": "202611",
+      "error": "The read operation timed out",
+      "error_type": "TimeoutError"
+    },
+    {
+      "station_id": "107005",
+      "period": "202612",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "108026",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110015",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "110027",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "109017",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111028",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111058",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "111583",
+      "period": "202612",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202610",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "112036",
+      "period": "202609",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "112051",
+      "period": "202612",
+      "error": "<urlopen error _ssl.c:1015: The handshake operation timed out>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "112055",
+      "period": "202611",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "112056",
+      "period": "202611",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "112055",
+      "period": "202612",
+      "error": "<urlopen error _ssl.c:1015: The handshake operation timed out>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "112056",
+      "period": "202612",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "112057",
+      "period": "202611",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113038",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "113021",
+      "period": "202612",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "113041",
+      "period": "202611",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "113022",
+      "period": "202611",
+      "error": "<urlopen error _ssl.c:1015: The handshake operation timed out>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "113116",
+      "period": "202612",
+      "error": "<urlopen error _ssl.c:1015: The handshake operation timed out>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "113119",
+      "period": "202611",
+      "error": "<urlopen error _ssl.c:1015: The handshake operation timed out>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "113122",
+      "period": "202611",
+      "error": "<urlopen error _ssl.c:1015: The handshake operation timed out>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "113119",
+      "period": "202612",
+      "error": "<urlopen error _ssl.c:1015: The handshake operation timed out>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "113122",
+      "period": "202612",
+      "error": "<urlopen error _ssl.c:1015: The handshake operation timed out>",
+      "error_type": "URLError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202601",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202603",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202604",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202606",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202607",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202608",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202609",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202610",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202611",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115134",
+      "period": "202612",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202602",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "115060",
+      "period": "202605",
+      "error": "SENAMHI HTTP 422: La estación está desactivada y no publica datos",
+      "error_type": "ValueError"
+    },
+    {
+      "station_id": "118004",
+      "period": "202611",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+      "error_type": "URLError"
+    }
+  ]
+}

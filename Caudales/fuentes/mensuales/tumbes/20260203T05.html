@@ -1,0 +1,176 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="icon" href="../../../favicon.ico">
+
+    <title>Estacions</title>
+
+    <!-- Fonst awesome core CSS -->
+    <link href="../../../public/lib/fontawesome-free-5.15.1-web/css/all.css" rel="stylesheet">
+
+    <!-- Bootstrap core CSS -->
+    <link href="../../../public/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tempusdominus Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="../../../public/lib/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css">
+
+
+    <link href="../../../public/lib/dataTable/css/dataTables.bootstrap4.min.css" rel="stylesheet">
+
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="../../../public/lib/jquery/jquery-3.2.1.min.js"></script>
+    <script src="../../../public/lib/bootstrap/js/bootstrap.min.js"></script>
+
+    <script src="../../../public/lib/dataTable/js/jquery.dataTables.js"></script>
+    <script src="../../../public/lib/dataTable/js/dataTables.bootstrap4.min.js"></script>
+
+    <!-- moment plugin -->
+    <script src="../../../public/lib/moment/moment.min.js"></script>
+    <!-- moment locale es -->
+    <script src="../../../public/lib/moment/locale/es.js"></script>
+
+    <!-- Tempusdominus Bootstrap 4 JS-->
+    <script src="../../../public/lib/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!--Highchart library-->
+
+    <!--<script src="../js/modernizr-custom.js"></script>-->
+
+
+    <!--VERSION 10.33 FUNCIONABA OKA HASTA ABRIL 2023-->
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/highstock.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/data.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/exporting.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/offline-exporting.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/export-data.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/accessibility.js"></script>
+
+
+    <!--FUNCIONANDO OK HASTA ABRIL 2023 - AHORA CARGA LA VERSION 11 ESTILOS DIFERENTES-->
+    <!--<script src="https://code.highcharts.com/stock/highstock.js"></script>
+    <script src="https://code.highcharts.com/stock/modules/data.js"></script>
+    <script src="https://code.highcharts.com/stock/modules/exporting.js"></script>
+    <script src="https://code.highcharts.com/modules/offline-exporting.js"></script>
+    <script src="https://code.highcharts.com/stock/modules/export-data.js"></script>
+    <script src="https://code.highcharts.com/modules/accessibility.js"></script>-->
+
+    <!--ANTIGUO-->
+    <!--<script src="https://code.highcharts.com/highcharts.js"></script>
+    <script src="https://code.highcharts.com/modules/data.js"></script>
+    <script src="https://code.highcharts.com/modules/exporting.js"></script>
+    <script src="https://code.highcharts.com/modules/export-data.js"></script>-->
+
+
+
+    <link rel="stylesheet" href="../css/mnt-grafica-new.css"/>
+
+</head>
+<body>
+
+<div class="container-fluid m-0 p-0">
+    <div>
+        <form id="frmDatos" method="post" action="/mapas/mapa-monitoreohidro/include/mnt-grafica-new.php">
+
+            <div class="row justify-content-center align-items-center">
+
+                <!--CHECK DE TIPO DE VARIABLE NIVEL O CAUDAL-->
+
+                <div class="form-check form-check-inline">
+                    <div class="form-check pl-1">
+                        <input class="form-check-input" type="radio" name="rbtVariable" id="rbtVariableN" value="NIVEL"   disabled>
+                        <label class="form-check-label" for="rbtVariableN">
+                            <small>Nivel</small>
+                        </label>
+                    </div>
+                    <div class="form-check pl-3">
+                        <input class="form-check-input" type="radio" name="rbtVariable" id="rbtVariableC" value="CAUDAL"  checked >
+                        <label class="form-check-label" for="rbtVariableC">
+                            <small>Caudal</small>
+                        </label>
+                    </div>
+                </div>
+
+                <!--CHECK DE TIPO DIARIO U HORARIO-->
+
+                <button id="btnHorario" type="button" class="btnEnviar pt-0 pb-0 btn-sm btn  btn-primary" value="H">
+                    Horario
+                </button>
+                <button id="btnDiario" type="button" class="btnEnviar pt-0 pb-0 btn-sm btn  btn-light" value="D">
+                    Diario
+                </button>
+
+                <!--FECHA-->
+
+                <div class="form-group pb-0 mb-0 ml-2">
+                    <label class="col-form-label lblFecha">
+                        <small>Fecha:</small>
+                    </label>
+                    <span id="dtpFecha"><small>2026-02-03 00:00:00</small></span>
+                    <input type="hidden" name="fecha_hora" value="2026-02-03 00:00:00">
+                    <input id="btnTipo" type="hidden" name="btnTipo" value="H">
+                    <input id="variable_opcion" type="hidden" name="variable_opcion" value="C">
+                </div>
+
+
+                <!--BUSCADOR POR FECHA-->
+
+            </div>
+
+            <figure class="highcharts-figure">
+                <div id="container"></div>
+            </figure>
+
+            <!-- <input type="hidden" name="fecha" value="">-->
+            <input type="hidden" name="id" value="4724A3F6">
+
+        </form>
+    </div>
+
+    <!--SIN DATO-->
+
+    
+</div>
+
+<script src="../js/fun_pflores.js"></script>
+<script src="../js/mnt-grafica-new.js"></script>
+
+<script>
+                            var data = {"codEstacion":"4724A3F6","nomEstacion":"EL TIGRE","nomRio":"R\u00cdO TUMBES","variable":"CAUDAL","unidad":"m3\/s","fechaHora":[1769839200000,1769842800000,1769846400000,1769850000000,1769853600000,1769857200000,1769860800000,1769864400000,1769868000000,1769871600000,1769875200000,1769878800000,1769882400000,1769886000000,1769889600000,1769893200000,1769896800000,1769900400000,1769904000000,1769907600000,1769911200000,1769914800000,1769918400000,1769922000000,1769925600000,1769929200000,1769932800000,1769936400000,1769940000000,1769943600000,1769947200000,1769950800000,1769954400000,1769958000000,1769961600000,1769965200000,1769968800000,1769972400000,1769976000000,1769979600000,1769983200000,1769986800000,1769990400000,1769994000000,1769997600000,1770001200000,1770004800000,1770008400000,1770012000000,1770015600000,1770019200000,1770022800000,1770026400000,1770030000000,1770033600000,1770037200000,1770040800000,1770044400000,1770048000000,1770051600000,1770055200000,1770058800000,1770062400000,1770066000000,1770069600000,1770073200000,1770076800000],"dato":[[1769839200000,137.0359],[1769842800000,137.0359],[1769846400000,134.99590000000001],[1769850000000,134.99590000000001],[1769853600000,132.97569999999999],[1769857200000,134.99590000000001],[1769860800000,134.99590000000001],[1769864400000,134.99590000000001],[1769868000000,137.0359],[1769871600000,137.0359],[1769875200000,137.0359],[1769878800000,137.0359],[1769882400000,134.99590000000001],[1769886000000,132.97569999999999],[1769889600000,130.97499999999999],[1769893200000,130.97499999999999],[1769896800000,128.994],[1769900400000,127.0324],[1769904000000,128.01079999999999],[1769907600000,126.05889999999999],[1769911200000,126.05889999999999],[1769914800000,124.1263],[1769918400000,124.1263],[1769922000000,122.21299999999999],[1769925600000,122.21299999999999],[1769929200000,120.3189],[1769932800000,120.3189],[1769936400000,120.3189],[1769940000000,120.3189],[1769943600000,120.3189],[1769947200000,120.3189],[1769950800000,122.21299999999999],[1769954400000,122.21299999999999],[1769958000000,122.21299999999999],[1769961600000,120.3189],[1769965200000,118.4439],[1769968800000,116.5878],[1769972400000,116.5878],[1769976000000,116.5878],[1769979600000,114.75069999999999],[1769983200000,114.75069999999999],[1769986800000,114.75069999999999],[1769990400000,112.9323],[1769994000000,112.9323],[1769997600000,112.9323],[1770001200000,111.1327],[1770004800000,112.9323],[1770008400000,112.9323],[1770012000000,112.9323],[1770015600000,112.9323],[1770019200000,112.9323],[1770022800000,126.05889999999999],[1770026400000,140.13310000000001],[1770030000000,146.4624],[1770033600000,146.4624],[1770037200000,144.33250000000001],[1770040800000,142.22280000000001],[1770044400000,140.13310000000001],[1770048000000,136.01339999999999],[1770051600000,131.97290000000001],[1770055200000,131.97290000000001],[1770058800000,129.9821],[1770062400000,128.01079999999999],[1770066000000,128.01079999999999],[1770069600000,128.01079999999999],[1770073200000,129.9821],[1770076800000,128.994]],"rojo":[[1769839200000,1000],[1769842800000,1000],[1769846400000,1000],[1769850000000,1000],[1769853600000,1000],[1769857200000,1000],[1769860800000,1000],[1769864400000,1000],[1769868000000,1000],[1769871600000,1000],[1769875200000,1000],[1769878800000,1000],[1769882400000,1000],[1769886000000,1000],[1769889600000,1000],[1769893200000,1000],[1769896800000,1000],[1769900400000,1000],[1769904000000,1000],[1769907600000,1000],[1769911200000,1000],[1769914800000,1000],[1769918400000,1000],[1769922000000,1000],[1769925600000,1000],[1769929200000,1000],[1769932800000,1000],[1769936400000,1000],[1769940000000,1000],[1769943600000,1000],[1769947200000,1000],[1769950800000,1000],[1769954400000,1000],[1769958000000,1000],[1769961600000,1000],[1769965200000,1000],[1769968800000,1000],[1769972400000,1000],[1769976000000,1000],[1769979600000,1000],[1769983200000,1000],[1769986800000,1000],[1769990400000,1000],[1769994000000,1000],[1769997600000,1000],[1770001200000,1000],[1770004800000,1000],[1770008400000,1000],[1770012000000,1000],[1770015600000,1000],[1770019200000,1000],[1770022800000,1000],[1770026400000,1000],[1770030000000,1000],[1770033600000,1000],[1770037200000,1000],[1770040800000,1000],[1770044400000,1000],[1770048000000,1000],[1770051600000,1000],[1770055200000,1000],[1770058800000,1000],[1770062400000,1000],[1770066000000,1000],[1770069600000,1000],[1770073200000,1000],[1770076800000,1000]],"naranja":[[1769839200000,800],[1769842800000,800],[1769846400000,800],[1769850000000,800],[1769853600000,800],[1769857200000,800],[1769860800000,800],[1769864400000,800],[1769868000000,800],[1769871600000,800],[1769875200000,800],[1769878800000,800],[1769882400000,800],[1769886000000,800],[1769889600000,800],[1769893200000,800],[1769896800000,800],[1769900400000,800],[1769904000000,800],[1769907600000,800],[1769911200000,800],[1769914800000,800],[1769918400000,800],[1769922000000,800],[1769925600000,800],[1769929200000,800],[1769932800000,800],[1769936400000,800],[1769940000000,800],[1769943600000,800],[1769947200000,800],[1769950800000,800],[1769954400000,800],[1769958000000,800],[1769961600000,800],[1769965200000,800],[1769968800000,800],[1769972400000,800],[1769976000000,800],[1769979600000,800],[1769983200000,800],[1769986800000,800],[1769990400000,800],[1769994000000,800],[1769997600000,800],[1770001200000,800],[1770004800000,800],[1770008400000,800],[1770012000000,800],[1770015600000,800],[1770019200000,800],[1770022800000,800],[1770026400000,800],[1770030000000,800],[1770033600000,800],[1770037200000,800],[1770040800000,800],[1770044400000,800],[1770048000000,800],[1770051600000,800],[1770055200000,800],[1770058800000,800],[1770062400000,800],[1770066000000,800],[1770069600000,800],[1770073200000,800],[1770076800000,800]],"amarillo":[[1769839200000,600],[1769842800000,600],[1769846400000,600],[1769850000000,600],[1769853600000,600],[1769857200000,600],[1769860800000,600],[1769864400000,600],[1769868000000,600],[1769871600000,600],[1769875200000,600],[1769878800000,600],[1769882400000,600],[1769886000000,600],[1769889600000,600],[1769893200000,600],[1769896800000,600],[1769900400000,600],[1769904000000,600],[1769907600000,600],[1769911200000,600],[1769914800000,600],[1769918400000,600],[1769922000000,600],[1769925600000,600],[1769929200000,600],[1769932800000,600],[1769936400000,600],[1769940000000,600],[1769943600000,600],[1769947200000,600],[1769950800000,600],[1769954400000,600],[1769958000000,600],[1769961600000,600],[1769965200000,600],[1769968800000,600],[1769972400000,600],[1769976000000,600],[1769979600000,600],[1769983200000,600],[1769986800000,600],[1769990400000,600],[1769994000000,600],[1769997600000,600],[1770001200000,600],[1770004800000,600],[1770008400000,600],[1770012000000,600],[1770015600000,600],[1770019200000,600],[1770022800000,600],[1770026400000,600],[1770030000000,600],[1770033600000,600],[1770037200000,600],[1770040800000,600],[1770044400000,600],[1770048000000,600],[1770051600000,600],[1770055200000,600],[1770058800000,600],[1770062400000,600],[1770066000000,600],[1770069600000,600],[1770073200000,600],[1770076800000,600]],"ejeYMin":111.1327,"ejeYMax":1000}
+                            var dataCSV = [{"fechaHora":"fechaHora","rojo":"Rojo","naranja":"Naranja","amarillo":"Amarillo","dato":"Dato"},{"fechaHora":"2026-01-31 06:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":137.0359},{"fechaHora":"2026-01-31 07:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":137.0359},{"fechaHora":"2026-01-31 08:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":134.99590000000001},{"fechaHora":"2026-01-31 09:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":134.99590000000001},{"fechaHora":"2026-01-31 10:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":132.97569999999999},{"fechaHora":"2026-01-31 11:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":134.99590000000001},{"fechaHora":"2026-01-31 12:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":134.99590000000001},{"fechaHora":"2026-01-31 13:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":134.99590000000001},{"fechaHora":"2026-01-31 14:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":137.0359},{"fechaHora":"2026-01-31 15:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":137.0359},{"fechaHora":"2026-01-31 16:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":137.0359},{"fechaHora":"2026-01-31 17:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":137.0359},{"fechaHora":"2026-01-31 18:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":134.99590000000001},{"fechaHora":"2026-01-31 19:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":132.97569999999999},{"fechaHora":"2026-01-31 20:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":130.97499999999999},{"fechaHora":"2026-01-31 21:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":130.97499999999999},{"fechaHora":"2026-01-31 22:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":128.994},{"fechaHora":"2026-01-31 23:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":127.0324},{"fechaHora":"2026-02-01 00:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":128.01079999999999},{"fechaHora":"2026-02-01 01:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":126.05889999999999},{"fechaHora":"2026-02-01 02:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":126.05889999999999},{"fechaHora":"2026-02-01 03:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":124.1263},{"fechaHora":"2026-02-01 04:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":124.1263},{"fechaHora":"2026-02-01 05:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":122.21299999999999},{"fechaHora":"2026-02-01 06:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":122.21299999999999},{"fechaHora":"2026-02-01 07:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":120.3189},{"fechaHora":"2026-02-01 08:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":120.3189},{"fechaHora":"2026-02-01 09:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":120.3189},{"fechaHora":"2026-02-01 10:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":120.3189},{"fechaHora":"2026-02-01 11:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":120.3189},{"fechaHora":"2026-02-01 12:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":120.3189},{"fechaHora":"2026-02-01 13:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":122.21299999999999},{"fechaHora":"2026-02-01 14:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":122.21299999999999},{"fechaHora":"2026-02-01 15:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":122.21299999999999},{"fechaHora":"2026-02-01 16:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":120.3189},{"fechaHora":"2026-02-01 17:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":118.4439},{"fechaHora":"2026-02-01 18:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":116.5878},{"fechaHora":"2026-02-01 19:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":116.5878},{"fechaHora":"2026-02-01 20:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":116.5878},{"fechaHora":"2026-02-01 21:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":114.75069999999999},{"fechaHora":"2026-02-01 22:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":114.75069999999999},{"fechaHora":"2026-02-01 23:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":114.75069999999999},{"fechaHora":"2026-02-02 00:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":112.9323},{"fechaHora":"2026-02-02 01:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":112.9323},{"fechaHora":"2026-02-02 02:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":112.9323},{"fechaHora":"2026-02-02 03:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":111.1327},{"fechaHora":"2026-02-02 04:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":112.9323},{"fechaHora":"2026-02-02 05:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":112.9323},{"fechaHora":"2026-02-02 06:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":112.9323},{"fechaHora":"2026-02-02 07:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":112.9323},{"fechaHora":"2026-02-02 08:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":112.9323},{"fechaHora":"2026-02-02 09:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":126.05889999999999},{"fechaHora":"2026-02-02 10:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":140.13310000000001},{"fechaHora":"2026-02-02 11:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":146.4624},{"fechaHora":"2026-02-02 12:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":146.4624},{"fechaHora":"2026-02-02 13:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":144.33250000000001},{"fechaHora":"2026-02-02 14:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":142.22280000000001},{"fechaHora":"2026-02-02 15:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":140.13310000000001},{"fechaHora":"2026-02-02 16:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":136.01339999999999},{"fechaHora":"2026-02-02 17:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":131.97290000000001},{"fechaHora":"2026-02-02 18:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":131.97290000000001},{"fechaHora":"2026-02-02 19:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":129.9821},{"fechaHora":"2026-02-02 20:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":128.01079999999999},{"fechaHora":"2026-02-02 21:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":128.01079999999999},{"fechaHora":"2026-02-02 22:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":128.01079999999999},{"fechaHora":"2026-02-02 23:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":129.9821},{"fechaHora":"2026-02-03 00:00:00 GMT","rojo":1000,"naranja":800,"amarillo":600,"dato":128.994},{"fechaHora":"Datos en tiempo real sin control de calidad","rojo":"","naranja":"","amarillo":"","dato":""}]
+                            var dataTest = null
+                            graficaHorario(data);
+                            //console.log(data)
+                    </script>
+<script>
+
+    $(document).ready(function () {
+
+        if ($('#dtpFecha').val() == "") {
+            $('#dtpFecha').val(moment().format("YYYY-MM-DD"))
+        }
+
+        $('#dtpFecha').datetimepicker({
+            format: 'YYYY-MM-DD HH[:00]',
+            //format: 'YYYY-MM-DD HH',
+            widgetPositioning: {
+                horizontal: 'auto',
+                //vertical: 'bottom'
+            },
+            //date: $(this).val($(this).data('fecha'))
+        });
+
+        //console.log($('#dtpFecha').data('fecha'))
+
+        $('#dtpFecha').val($('#dtpFecha').data('fecha'))
+    });
+
+</script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+name: Actualizar Observatorio Climatico
+
+on:
+  schedule:
+    - cron: '17 8 * * *'
+      timezone: America/New_York
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: observatorio-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Preparar Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+
+      - name: Instalar dependencias
+        run: python -m pip install -r requirements.txt -r SST/global_requirements.txt
+
+      - name: Preparar lectura de fechas del mapa NOAA
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+
+      - name: Preparar navegador para las fuentes costeras
+        run: python -m playwright install --with-deps chromium
+
+      - name: Recuperar mapas y estaciones oceanicas
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            SST/global
+            SST/costa_imarpe
+          key: sst-global-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: sst-global-v2-
+
+      - name: Recuperar respuestas anteriores de SENAMHI
+        uses: actions/cache/restore@v4
+        with:
+          path: data/lluvias_actuales/senamhi/raw
+          key: senamhi-raw-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: senamhi-raw-v1-
+
+      - name: Recuperar ultima consulta de caudales
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            Caudales/datos.json
+            Caudales/mensuales.json
+            Caudales/fuentes
+          key: caudales-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: caudales-v1-
+
+      - name: Consultar NOAA
+        run: python data/atsm/preparar_monitoreo_atsm.py
+
+      - name: Consultar imagen global NOAA y conservar referencias historicas fijas
+        run: python -m SST.global_sst --keep-cache-on-error
+
+      - name: Consultar estaciones costeras IMARPE
+        run: python -m SST.costa_imarpe --keep-cache-on-error
+
+      - name: Consultar SENAMHI
+        run: python scraping_lluvias_senamhi.py
+
+      - name: Consultar caudales de SENAMHI
+        run: python -m Caudales.actualizar --keep-cache-on-error
+
+      - name: Validar datos y generar pagina
+        env:
+          DASHBOARD_CHAT_ENDPOINT: ${{ vars.DASHBOARD_CHAT_ENDPOINT }}
+        run: python Dashboard.py --output _site/index.html
+
+      - name: Conservar respuestas para la siguiente corrida
+        uses: actions/cache/save@v4
+        with:
+          path: data/lluvias_actuales/senamhi/raw
+          key: senamhi-raw-v1-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Conservar consulta de caudales
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            Caudales/datos.json
+            Caudales/mensuales.json
+            Caudales/fuentes
+          key: caudales-v1-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Conservar mapas y estaciones oceanicas
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            SST/global
+            SST/costa_imarpe
+          key: sst-global-v2-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Conservar videos existentes
+        run: |
+          mkdir -p _site
+          for page in video.html video-short.html; do
+            if [ -f "$page" ]; then cp "$page" _site/; fi
+          done
+          if [ -d assets/video ]; then
+            mkdir -p _site/assets
+            cp -R assets/video _site/assets/
+          fi
+      - name: Preparar pagina para publicacion
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4

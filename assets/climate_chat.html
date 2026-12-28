@@ -1,0 +1,19 @@
+<button id="climateChatToggle" class="climate-chat-toggle" type="button" aria-controls="climateChatPanel" aria-expanded="false" aria-label="Abrir MM-Bot">
+  <span class="mm-bot-symbol" aria-hidden="true">__MM_BOT_AVATAR_TOGGLE__</span>
+  <span>MM-Bot</span><span class="mm-bot-toggle-dot" aria-hidden="true"></span>
+</button>
+<section id="climateChatPanel" class="climate-chat-panel" role="dialog" aria-modal="false" aria-labelledby="climateChatTitle" hidden>
+  <header class="climate-chat-header">
+    <h2 id="climateChatTitle">Observatorio Climático</h2>
+    <button id="climateChatClose" class="climate-chat-close" type="button" aria-label="Minimizar chat" title="Minimizar chat">−</button>
+  </header>
+  <div id="climateChatMessages" class="climate-chat-messages" role="log" aria-live="polite" aria-relevant="additions text">
+    <div class="climate-chat-welcome"><p>¿Qué quieres saber?</p></div>
+  </div>
+  <p id="climateChatStatus" class="climate-chat-status" role="status">Conectando…</p>
+  <form id="climateChatForm" class="climate-chat-form">
+    <label class="climate-chat-sr-only" for="climateChatInput">Tu pregunta</label>
+    <textarea id="climateChatInput" rows="1" maxlength="2000" placeholder="Pregunta a MM-Bot…" disabled></textarea>
+    <button id="climateChatSend" type="submit" aria-label="Enviar pregunta" disabled><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </form>
+</section>

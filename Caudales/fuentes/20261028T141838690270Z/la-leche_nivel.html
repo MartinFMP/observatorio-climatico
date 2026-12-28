@@ -1,0 +1,176 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="icon" href="../../../favicon.ico">
+
+    <title>Estacions</title>
+
+    <!-- Fonst awesome core CSS -->
+    <link href="../../../public/lib/fontawesome-free-5.15.1-web/css/all.css" rel="stylesheet">
+
+    <!-- Bootstrap core CSS -->
+    <link href="../../../public/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tempusdominus Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="../../../public/lib/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css">
+
+
+    <link href="../../../public/lib/dataTable/css/dataTables.bootstrap4.min.css" rel="stylesheet">
+
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="../../../public/lib/jquery/jquery-3.2.1.min.js"></script>
+    <script src="../../../public/lib/bootstrap/js/bootstrap.min.js"></script>
+
+    <script src="../../../public/lib/dataTable/js/jquery.dataTables.js"></script>
+    <script src="../../../public/lib/dataTable/js/dataTables.bootstrap4.min.js"></script>
+
+    <!-- moment plugin -->
+    <script src="../../../public/lib/moment/moment.min.js"></script>
+    <!-- moment locale es -->
+    <script src="../../../public/lib/moment/locale/es.js"></script>
+
+    <!-- Tempusdominus Bootstrap 4 JS-->
+    <script src="../../../public/lib/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!--Highchart library-->
+
+    <!--<script src="../js/modernizr-custom.js"></script>-->
+
+
+    <!--VERSION 10.33 FUNCIONABA OKA HASTA ABRIL 2023-->
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/highstock.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/data.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/exporting.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/offline-exporting.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/export-data.js"></script>
+    <script src="../../../public/lib/highcharts/Highcharts-10.3.3/code/es5/modules/accessibility.js"></script>
+
+
+    <!--FUNCIONANDO OK HASTA ABRIL 2023 - AHORA CARGA LA VERSION 11 ESTILOS DIFERENTES-->
+    <!--<script src="https://code.highcharts.com/stock/highstock.js"></script>
+    <script src="https://code.highcharts.com/stock/modules/data.js"></script>
+    <script src="https://code.highcharts.com/stock/modules/exporting.js"></script>
+    <script src="https://code.highcharts.com/modules/offline-exporting.js"></script>
+    <script src="https://code.highcharts.com/stock/modules/export-data.js"></script>
+    <script src="https://code.highcharts.com/modules/accessibility.js"></script>-->
+
+    <!--ANTIGUO-->
+    <!--<script src="https://code.highcharts.com/highcharts.js"></script>
+    <script src="https://code.highcharts.com/modules/data.js"></script>
+    <script src="https://code.highcharts.com/modules/exporting.js"></script>
+    <script src="https://code.highcharts.com/modules/export-data.js"></script>-->
+
+
+
+    <link rel="stylesheet" href="../css/mnt-grafica-new.css"/>
+
+</head>
+<body>
+
+<div class="container-fluid m-0 p-0">
+    <div>
+        <form id="frmDatos" method="post" action="/mapas/mapa-monitoreohidro/include/mnt-grafica-new.php">
+
+            <div class="row justify-content-center align-items-center">
+
+                <!--CHECK DE TIPO DE VARIABLE NIVEL O CAUDAL-->
+
+                <div class="form-check form-check-inline">
+                    <div class="form-check pl-1">
+                        <input class="form-check-input" type="radio" name="rbtVariable" id="rbtVariableN" value="NIVEL"  checked >
+                        <label class="form-check-label" for="rbtVariableN">
+                            <small>Nivel</small>
+                        </label>
+                    </div>
+                    <div class="form-check pl-3">
+                        <input class="form-check-input" type="radio" name="rbtVariable" id="rbtVariableC" value="CAUDAL"   disabled>
+                        <label class="form-check-label" for="rbtVariableC">
+                            <small>Caudal</small>
+                        </label>
+                    </div>
+                </div>
+
+                <!--CHECK DE TIPO DIARIO U HORARIO-->
+
+                <button id="btnHorario" type="button" class="btnEnviar pt-0 pb-0 btn-sm btn  btn-primary" value="H">
+                    Horario
+                </button>
+                <button id="btnDiario" type="button" class="btnEnviar pt-0 pb-0 btn-sm btn  btn-light" value="D">
+                    Diario
+                </button>
+
+                <!--FECHA-->
+
+                <div class="form-group pb-0 mb-0 ml-2">
+                    <label class="col-form-label lblFecha">
+                        <small>Fecha:</small>
+                    </label>
+                    <span id="dtpFecha"><small>2026-10-28 09:00:00</small></span>
+                    <input type="hidden" name="fecha_hora" value="2026-10-28 09:00:00">
+                    <input id="btnTipo" type="hidden" name="btnTipo" value="H">
+                    <input id="variable_opcion" type="hidden" name="variable_opcion" value="N">
+                </div>
+
+
+                <!--BUSCADOR POR FECHA-->
+
+            </div>
+
+            <figure class="highcharts-figure">
+                <div id="container"></div>
+            </figure>
+
+            <!-- <input type="hidden" name="fecha" value="">-->
+            <input type="hidden" name="id" value="106138">
+
+        </form>
+    </div>
+
+    <!--SIN DATO-->
+
+    
+</div>
+
+<script src="../js/fun_pflores.js"></script>
+<script src="../js/mnt-grafica-new.js"></script>
+
+<script>
+                            var data = {"codEstacion":"106138","nomEstacion":"PUCHACA","nomRio":"R\u00cdO LA LECHE","variable":"NIVEL","unidad":"m","fechaHora":[1792908000000,1792922400000,1792936800000,1792951200000,1792994400000,1793008800000,1793023200000,1793037600000,1793080800000,1793095200000,1793109600000,1793124000000,1793167200000],"dato":[[1792908000000,2.52],[1792922400000,2.5],[1792936800000,2.5],[1792951200000,2.4700000000000002],[1792994400000,2.46],[1793008800000,2.4399999999999999],[1793023200000,2.4100000000000001],[1793037600000,2.3999999999999999],[1793080800000,2.3799999999999999],[1793095200000,2.3799999999999999],[1793109600000,2.3599999999999999],[1793124000000,2.3599999999999999],[1793167200000,2.46]],"rojo":[[1792908000000,3.7000000000000002],[1792922400000,3.7000000000000002],[1792936800000,3.7000000000000002],[1792951200000,3.7000000000000002],[1792994400000,3.7000000000000002],[1793008800000,3.7000000000000002],[1793023200000,3.7000000000000002],[1793037600000,3.7000000000000002],[1793080800000,3.7000000000000002],[1793095200000,3.7000000000000002],[1793109600000,3.7000000000000002],[1793124000000,3.7000000000000002],[1793167200000,3.7000000000000002]],"naranja":[[1792908000000,3.2999999999999998],[1792922400000,3.2999999999999998],[1792936800000,3.2999999999999998],[1792951200000,3.2999999999999998],[1792994400000,3.2999999999999998],[1793008800000,3.2999999999999998],[1793023200000,3.2999999999999998],[1793037600000,3.2999999999999998],[1793080800000,3.2999999999999998],[1793095200000,3.2999999999999998],[1793109600000,3.2999999999999998],[1793124000000,3.2999999999999998],[1793167200000,3.2999999999999998]],"amarillo":[[1792908000000,2.7200000000000002],[1792922400000,2.7200000000000002],[1792936800000,2.7200000000000002],[1792951200000,2.7200000000000002],[1792994400000,2.7200000000000002],[1793008800000,2.7200000000000002],[1793023200000,2.7200000000000002],[1793037600000,2.7200000000000002],[1793080800000,2.7200000000000002],[1793095200000,2.7200000000000002],[1793109600000,2.7200000000000002],[1793124000000,2.7200000000000002],[1793167200000,2.7200000000000002]],"ejeYMin":2.3599999999999999,"ejeYMax":3.7000000000000002}
+                            var dataCSV = [{"fechaHora":"fechaHora","rojo":"Rojo","naranja":"Naranja","amarillo":"Amarillo","dato":"Dato"},{"fechaHora":"2026-10-25 06:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.52},{"fechaHora":"2026-10-25 10:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.5},{"fechaHora":"2026-10-25 14:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.5},{"fechaHora":"2026-10-25 18:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.4700000000000002},{"fechaHora":"2026-10-26 06:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.46},{"fechaHora":"2026-10-26 10:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.4399999999999999},{"fechaHora":"2026-10-26 14:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.4100000000000001},{"fechaHora":"2026-10-26 18:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.3999999999999999},{"fechaHora":"2026-10-27 06:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.3799999999999999},{"fechaHora":"2026-10-27 10:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.3799999999999999},{"fechaHora":"2026-10-27 14:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.3599999999999999},{"fechaHora":"2026-10-27 18:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.3599999999999999},{"fechaHora":"2026-10-28 06:00:00 GMT","rojo":3.7000000000000002,"naranja":3.2999999999999998,"amarillo":2.7200000000000002,"dato":2.46},{"fechaHora":"Datos en tiempo real sin control de calidad","rojo":"","naranja":"","amarillo":"","dato":""}]
+                            var dataTest = null
+                            graficaHorario(data);
+                            //console.log(data)
+                    </script>
+<script>
+
+    $(document).ready(function () {
+
+        if ($('#dtpFecha').val() == "") {
+            $('#dtpFecha').val(moment().format("YYYY-MM-DD"))
+        }
+
+        $('#dtpFecha').datetimepicker({
+            format: 'YYYY-MM-DD HH[:00]',
+            //format: 'YYYY-MM-DD HH',
+            widgetPositioning: {
+                horizontal: 'auto',
+                //vertical: 'bottom'
+            },
+            //date: $(this).val($(this).data('fecha'))
+        });
+
+        //console.log($('#dtpFecha').data('fecha'))
+
+        $('#dtpFecha').val($('#dtpFecha').data('fecha'))
+    });
+
+</script>
+</body>
+</html>

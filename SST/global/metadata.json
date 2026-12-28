@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-28T13:47:21.223063+00:00",
+  "current": {
+    "season": "2026/27",
+    "image_file": "current.png",
+    "image_sha256": "8461528419e9a3e1da95cd54b3ce25aae706ac211ee3f911ff0060379e367e3a",
+    "period_start": "2026-11-29",
+    "period_end": "2026-12-26",
+    "source_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.ppt",
+    "report_date": "2026-12-28",
+    "slide_number": 7,
+    "method": "original_noaa_ppt",
+    "reference_period": null,
+    "crop_box": [
+      0,
+      0,
+      618,
+      332
+    ]
+  },
+  "historical": [
+    {
+      "period_start": "1997-11-03",
+      "period_end": "1997-11-30",
+      "peak_index_name": "Niño 1+2",
+      "peak_index_month": "1997-11",
+      "peak_index_anomaly": 4.47,
+      "peak_index_reference_period": "1991-2020",
+      "peak_index_source_url": "https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii",
+      "selection_criterion": "Maximum monthly Nino 1+2 ERSSTv5 anomaly (1991-2020), July-June event; 28 days ending on the last day of the selected month; earliest month wins ties",
+      "method_note": "Máxima Intensidad del Episodio Según Niño 1+2: 1997-11 (+4.47 °C).",
+      "season": "1997/98",
+      "image_file": "historical_1997.png",
+      "image_sha256": "ffe81c085b844485a02dafdc5fe6ffa9b2e4880f6dd994c3ab95cbd109be17eb",
+      "source_url": "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html",
+      "reference_period": "1991-2020",
+      "method": "noaa_oisst_daily_mean",
+      "sampling": "1 degree sample of 0.25 degree NOAA grid",
+      "data_urls": [
+        "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.1997.nc",
+        "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.ltm.1991-2020.nc"
+      ],
+      "proof_file": "oisst_subset_1997.npz",
+      "static_event_reference": true
+    },
+    {
+      "period_start": "1983-06-03",
+      "period_end": "1983-06-30",
+      "peak_index_name": "Niño 1+2",
+      "peak_index_month": "1983-06",
+      "peak_index_anomaly": 4.24,
+      "peak_index_reference_period": "1991-2020",
+      "peak_index_source_url": "https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii",
+      "selection_criterion": "Maximum monthly Nino 1+2 ERSSTv5 anomaly (1991-2020), July-June event; 28 days ending on the last day of the selected month; earliest month wins ties",
+      "method_note": "Máxima Intensidad del Episodio Según Niño 1+2: 1983-06 (+4.24 °C).",
+      "season": "1982/83",
+      "image_file": "historical_1982.png",
+      "image_sha256": "6abf735bc4c28224e8f92b6d4220a4e4f036a10768f1806d5b0147fb44e69201",
+      "source_url": "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html",
+      "reference_period": "1991-2020",
+      "method": "noaa_oisst_daily_mean",
+      "sampling": "1 degree sample of 0.25 degree NOAA grid",
+      "data_urls": [
+        "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.1983.nc",
+        "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.ltm.1991-2020.nc"
+      ],
+      "proof_file": "oisst_subset_1982.npz",
+      "static_event_reference": true
+    }
+  ],
+  "sources": [
+    {
+      "file": "weekly_enso.ppt",
+      "sha256": "b059b11fdbf3e328213db4aa19710e90b6a11eb496191e9778dcc969b2808a5d",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.ppt"
+    },
+    {
+      "file": "current_original.png",
+      "sha256": "0d13591d302209b4170e4f9a2a202719da7ed0b0879b19c7732583e39e327c9d",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.ppt"
+    },
+    {
+      "file": "current.png",
+      "sha256": "8461528419e9a3e1da95cd54b3ce25aae706ac211ee3f911ff0060379e367e3a",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.ppt"
+    },
+    {
+      "file": "land_original.json",
+      "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson"
+    },
+    {
+      "file": "historical_1997.png",
+      "sha256": "ffe81c085b844485a02dafdc5fe6ffa9b2e4880f6dd994c3ab95cbd109be17eb",
+      "url": "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html"
+    },
+    {
+      "file": "oisst_subset_1997.npz",
+      "sha256": "d0545a7ef0f9635e03e3081c7fc29c2bbf5200bcfa5735939789bcb67b653135",
+      "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.1997.nc",
+      "data_urls": [
+        "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.1997.nc",
+        "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.ltm.1991-2020.nc"
+      ]
+    },
+    {
+      "file": "historical_1982.png",
+      "sha256": "6abf735bc4c28224e8f92b6d4220a4e4f036a10768f1806d5b0147fb44e69201",
+      "url": "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html"
+    },
+    {
+      "file": "oisst_subset_1982.npz",
+      "sha256": "80bb83fcf42cc0405c980ea4f142f9f75ffa163df97de0b68363e7bbb169e568",
+      "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.1983.nc",
+      "data_urls": [
+        "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.1983.nc",
+        "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.ltm.1991-2020.nc"
+      ]
+    },
+    {
+      "file": "ersst5_nino_mth_91_20.txt",
+      "sha256": "bedcd0683c07f7ccb2ae358a90cb39d57413dcc8881027e0c30a1811f6d58012",
+      "url": "https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii"
+    }
+  ],
+  "historical_period_alignment": "Fixed event snapshots at maximum monthly Nino 1+2 intensity, independent of current-map dates",
+  "historical_selection_criterion": "Maximum monthly Nino 1+2 ERSSTv5 anomaly (1991-2020), July-June event; 28 days ending on the last day of the selected month; earliest month wins ties",
+  "historical_images_static": true,
+  "comparability_note": "Históricos seleccionados por máxima anomalía mensual Niño 1+2 de NOAA."
+}

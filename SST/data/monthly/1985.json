@@ -1,0 +1,9 @@
+{
+  "source_url": "https://downloads.psl.noaa.gov/Datasets/godas/pottmp.1985.nc",
+  "source_sha256": "205ef913636f36c8eced3182ff57e511cbb243c1bedbc1b05f33f21f0645458d",
+  "transport": "annual NetCDF fallback; only regional volume retained",
+  "product": "GODAS monthly potential temperature",
+  "units": "degree_Celsius",
+  "retrieved_at": "2026-10-21T16:54:22.146058+00:00",
+  "sha256": "ac21c9490be158ec4f63d887e9d9806159e41f5b1761f90acb56e6ea2fdbcbb0"
+}

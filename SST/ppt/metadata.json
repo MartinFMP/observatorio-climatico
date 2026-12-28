@@ -1,0 +1,21 @@
+{
+  "slide_number": 12,
+  "report_date": "2026-12-28",
+  "sha256": "b059b11fdbf3e328213db4aa19710e90b6a11eb496191e9778dcc969b2808a5d",
+  "image_sha256": "8c3278d6641c8ec6ced2de45b7f1513462ad49c07790fc8785200d35504c6067",
+  "slide_text": [
+    "Sub-Surface Temperature Departures in the Equatorial Pacific",
+    "Most recent pentad analysis",
+    "In the last two months, above-average subsurface temperatures have weakened across the east-central Pacific and persisted in the eastern Pacific.",
+    "In the last two months, below-average subsurface temperatures have strengthened in the western Pacific Ocean and have expanded eastward at depth."
+  ],
+  "ppt_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.ppt",
+  "image_file": "subsuperficial_pentada.png",
+  "pentad_center": "2026-12-24",
+  "retrieved_at": "2026-12-28T13:47:21.483902+00:00",
+  "spatial_label": "Corte ecuatorial",
+  "date_verification_pending": false,
+  "numeric_index": false,
+  "display_width": 618,
+  "display_height": 250
+}

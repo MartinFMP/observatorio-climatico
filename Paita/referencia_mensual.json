@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "station": "Paita",
+  "climatology": "1991-2020",
+  "snapshot_as_of": "2026-10-23",
+  "method": "Latest closed monthly TSM minus monthly ATSM for each calendar month",
+  "monthly_values": {
+    "01": 20.74,
+    "02": 23.19,
+    "03": 22.9,
+    "04": 20.5,
+    "05": 19.28,
+    "06": 18.15,
+    "07": 17.53,
+    "08": 17.13,
+    "09": 16.85,
+    "10": 17.32,
+    "11": 18.12,
+    "12": 18.9
+  },
+  "months": {
+    "01": {
+      "value": 20.74,
+      "source_month": "2026-01",
+      "source_tsm": 20.57,
+      "source_anomaly": -0.17,
+      "paired_years": 27,
+      "historical_spread_c": 0.01
+    },
+    "02": {
+      "value": 23.19,
+      "source_month": "2026-02",
+      "source_tsm": 25.54,
+      "source_anomaly": 2.35,
+      "paired_years": 27,
+      "historical_spread_c": 0.01
+    },
+    "03": {
+      "value": 22.9,
+      "source_month": "2026-03",
+      "source_tsm": 23.91,
+      "source_anomaly": 1.01,
+      "paired_years": 27,
+      "historical_spread_c": 0.01
+    },
+    "04": {
+      "value": 20.5,
+      "source_month": "2026-04",
+      "source_tsm": 21.42,
+      "source_anomaly": 0.92,
+      "paired_years": 26,
+      "historical_spread_c": 0.01
+    },
+    "05": {
+      "value": 19.28,
+      "source_month": "2026-05",
+      "source_tsm": 22.2,
+      "source_anomaly": 2.92,
+      "paired_years": 27,
+      "historical_spread_c": 0.01
+    },
+    "06": {
+      "value": 18.15,
+      "source_month": "2026-06",
+      "source_tsm": 24.12,
+      "source_anomaly": 5.97,
+      "paired_years": 27,
+      "historical_spread_c": 0.01
+    },
+    "07": {
+      "value": 17.53,
+      "source_month": "2026-07",
+      "source_tsm": 21.82,
+      "source_anomaly": 4.29,
+      "paired_years": 27,
+      "historical_spread_c": 0.01
+    },
+    "08": {
+      "value": 17.13,
+      "source_month": "2026-08",
+      "source_tsm": 21.71,
+      "source_anomaly": 4.58,
+      "paired_years": 27,
+      "historical_spread_c": 0.01
+    },
+    "09": {
+      "value": 16.85,
+      "source_month": "2026-09",
+      "source_tsm": 24.08,
+      "source_anomaly": 7.23,
+      "paired_years": 27,
+      "historical_spread_c": 0.0
+    },
+    "10": {
+      "value": 17.32,
+      "source_month": "2025-10",
+      "source_tsm": 17.29,
+      "source_anomaly": -0.03,
+      "paired_years": 26,
+      "historical_spread_c": 0.0
+    },
+    "11": {
+      "value": 18.12,
+      "source_month": "2025-11",
+      "source_tsm": 17.01,
+      "source_anomaly": -1.11,
+      "paired_years": 26,
+      "historical_spread_c": 0.01
+    },
+    "12": {
+      "value": 18.9,
+      "source_month": "2025-12",
+      "source_tsm": 17.79,
+      "source_anomaly": -1.11,
+      "paired_years": 26,
+      "historical_spread_c": 0.01
+    }
+  },
+  "sources": [
+    {
+      "kind": "tsm",
+      "path": "referencia_mensual/TSM_M_2.txt",
+      "url": "https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_TSM_M_2.txt",
+      "sha256": "952eaea06b7d415698ed69b5c0815ddd49741a1efe2ed2b3472cdcaf6706b6d4",
+      "retrieved_on": "2026-10-20"
+    },
+    {
+      "kind": "anomaly",
+      "path": "referencia_mensual/ATSM_M_2.txt",
+      "url": "https://siofen-admin.imarpe.gob.pe/img/menuNivel5/SIOFEN_MON_COM_EC_ATSM_M_2.txt",
+      "sha256": "44803134b7db3c590706b4adceab5901ad06342972fc36d448946bf10cb5a253",
+      "retrieved_on": "2026-10-20"
+    }
+  ]
+}

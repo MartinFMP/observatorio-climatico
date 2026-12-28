@@ -1,0 +1,55 @@
+{
+  "source_url": "https://repositorio.unprg.edu.pe/bitstream/handle/20.500.12893/7998/BC-4373%20PRADO%20TRUJILLANO.pdf?isAllowed=y&sequence=1",
+  "retrieved_at": "2026-10-22T03:57:59.099579+00:00",
+  "sha256": "f8212863f2cdedd55e7f12731e2cc5553518ce72f9a7d75d3b24ce7d8063dee0",
+  "bytes": 9933323,
+  "title": "Control de la erosión fluvial utilizando geobolsas en el sector Oidor - margen izquierda del río Tumbes",
+  "author": "Osver Percy Prado Trujillano",
+  "publication_year": 2019,
+  "publisher": "Universidad Nacional Pedro Ruiz Gallo, Escuela de Postgrado",
+  "table_title": "Descargas máximas Instantáneas E.M El Tigre (1979-2018)",
+  "table_original_attribution": "Ministerio de Agricultura y Riego, Proyecto Especial Puyango Tumbes",
+  "source_kind": "secondary_reproduction_of_agency_table",
+  "pdf_page": 171,
+  "printed_page": 171,
+  "station_name": "El Tigre",
+  "historical_station_code": null,
+  "coordinates_from_source": {
+    "longitude": "80°27′ W",
+    "latitude": "3°46′ S",
+    "altitude_m": 40
+  },
+  "modern_station_identity": "Matched by river and station name only; continuity of instruments, datum and rating curve not established.",
+  "metric": "instantaneous_monthly_max",
+  "units": "m3/s",
+  "first_month": "1979-01",
+  "last_month": "2018-12",
+  "rows": 480,
+  "observed_months": 470,
+  "missing_months": [
+    "1995-11",
+    "1995-12",
+    "1997-01",
+    "1997-02",
+    "1997-03",
+    "1997-04",
+    "1997-05",
+    "1997-06",
+    "1997-07",
+    "1997-08"
+  ],
+  "extraction": "Native PDF text layer assigned to column centers at fixed row coordinates. No OCR or interpolation. Twelve monthly positions retained per year.",
+  "validation": "Each of 40 published annual maxima equals the maximum of the available monthly cells. The annual field does not establish completeness of missing months.",
+  "manual_review": "Rendered complete page 171 at 1.7x and visually reviewed column layout, missing cells and historical extrema.",
+  "limitations": [
+    "Agency original spreadsheet not recovered; values reproduced in a 2019 thesis.",
+    "No extraction fills 1995 November-December or 1997 January-August.",
+    "Annual completeness is unknown for 1995 and 1997.",
+    "Current red threshold is not included and must not be treated as a historical threshold."
+  ],
+  "response_metadata": {
+    "last_modified": "Tue, 03 Aug 2021 11:13:04 GMT",
+    "etag": null,
+    "content_type": "application/octet-stream;charset=ISO-8859-1"
+  }
+}

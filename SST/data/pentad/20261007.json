@@ -1,0 +1,15 @@
+{
+  "source_url": "https://ftp.cpc.ncep.noaa.gov/godas/pentad/2026/godas.P.20261007.grb",
+  "inventory_url": "https://ftp.cpc.ncep.noaa.gov/godas/pentad/2026/godas.P.20261007.grb.inv",
+  "byte_range": [
+    0,
+    5726683
+  ],
+  "source_sha256": "a8ae6437a39ba5bcf1229b67fbc15247db7c8e3415e2556b0a5d69f11ffadf6e",
+  "product": "GODAS pentad potential temperature",
+  "units": "degree_Celsius",
+  "period_start": "2026-10-03",
+  "period_end": "2026-10-07",
+  "retrieved_at": "2026-11-05T16:41:24.502026+00:00",
+  "sha256": "5003881fad60b8fef00aa0ff719afa376c8472df30be5f272c4fa221a76ef9c3"
+}

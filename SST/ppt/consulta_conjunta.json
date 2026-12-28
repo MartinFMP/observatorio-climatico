@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "consultation_at": "2026-12-28T14:07:46.546461+00:00",
+  "check_scope": "Published endpoint availability and HTTP metadata; data retrieval timestamps are unchanged.",
+  "database_sha256": "5c86a6043e3a2b21ec6613e33a1f600464f0a3053e4d6a0558e449b3aaf2993c",
+  "ppt_sha256": "b059b11fdbf3e328213db4aa19710e90b6a11eb496191e9778dcc969b2808a5d",
+  "sources": [
+    {
+      "status": 200,
+      "resolved_url": "https://www.cpc.ncep.noaa.gov/products/GODAS/ocean_briefing.shtml",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "role": "monthly_visual",
+      "url": "https://www.cpc.ncep.noaa.gov/products/GODAS/ocean_briefing.shtml",
+      "checked_at": "2026-12-28T14:07:25.142388+00:00",
+      "method": "HEAD"
+    },
+    {
+      "status": 200,
+      "resolved_url": "https://downloads.psl.noaa.gov/Datasets/godas/pottmp.2026.nc",
+      "last_modified": "Wed, 16 Dec 2026 18:34:14 GMT",
+      "etag": "\"55cbfd1-662c485938aae\"",
+      "content_length": "89964497",
+      "role": "monthly_numeric",
+      "url": "https://downloads.psl.noaa.gov/Datasets/godas/pottmp.2026.nc",
+      "checked_at": "2026-12-28T14:07:45.621603+00:00",
+      "method": "HEAD"
+    },
+    {
+      "status": 200,
+      "resolved_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.ppt",
+      "last_modified": "Mon, 28 Dec 2026 13:19:43 GMT",
+      "etag": null,
+      "content_length": "7008768",
+      "role": "ppt",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.ppt",
+      "checked_at": "2026-12-28T14:07:46.546444+00:00",
+      "method": "HEAD"
+    }
+  ]
+}

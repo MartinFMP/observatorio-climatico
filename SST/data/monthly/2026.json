@@ -1,0 +1,9 @@
+{
+  "source_url": "https://psl.noaa.gov/thredds/dodsC/Datasets/godas/pottmp.2026.nc.ascii?pottmp[0:1:10][0:1:25][194:1:223][270:1:279]",
+  "source_sha256": "94dc2f15f4b406e6b22c8ff0ca4b27087dc2da66183290ba53d9c6a2589293ed",
+  "product": "GODAS monthly potential temperature",
+  "units": "degree_Celsius",
+  "coordinate_precision_note": "ASCII coordinates aligned to verified historical grid only after differences below 0.000001 degrees/metres; original temperature values unchanged.",
+  "retrieved_at": "2026-12-21T20:04:52.011697+00:00",
+  "sha256": "c3fead46214358224b8981224c1fafca47859b740e92c5cdc8864c5910d00742"
+}
