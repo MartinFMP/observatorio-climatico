@@ -32,6 +32,7 @@ FILES = (
     '99_Dashboard_template_html.py', 'index.html',
     'actualizar_dashboard.py', 'actualizar_lluvias.py',
     'scraping_lluvias_senamhi.py', 'requirements.txt', 'README.md',
+    'assets/plotly-basic-3.5.0.min.js', 'assets/plotly-basic-LICENSE.txt',
     'assets/bcrp-logo.png', 'assets/jszip.min.js', 'assets/jszip-LICENSE.md', 'assets/export_excel.js', 'assets/ocean_tables.js', 'assets/subsurface.js', 'assets/subsurface_animation.css', 'assets/rain_tables.js', 'assets/table_fit.js', 'assets/caudales.js', 'assets/caudales.css',
     'assets/subsurface_globe.js', 'assets/world_land.json', 'assets/world_land.source.json',
     'assets/global_sst.js', 'assets/global_sst.css',

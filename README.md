@@ -80,8 +80,8 @@ Cada gráfico tiene un botón **Descarga**, junto al título. El `.xlsx` incluye
 con los valores de las líneas visibles y un gráfico nativo editable de Excel,
 vinculado a esas celdas, con colores, marcadores, estilos de línea y leyenda
 inferior. Los faltantes quedan vacíos. Una hoja adicional identifica fuente,
-fecha e indicador. La descarga funciona desde el HTML sin un servidor ni
-conexión; JSZip y el exportador están incorporados en el archivo.
+fecha e indicador. El HTML local incorpora JSZip y el exportador para funcionar
+sin conexión. En GitHub Pages se descargan cuando se solicita el primer Excel.
 
 ### Consultas sobre todos los registros publicados
 
@@ -94,6 +94,13 @@ el HTML publico omite esos registros exclusivos del chat para evitar retrasar
 la inicializacion de filtros y graficos. El HTML local conserva el bloque para
 el servidor local. Ambas salidas comparten la misma fecha de generacion; las
 formulas y los datos utilizados por los graficos se mantienen.
+
+En GitHub Pages, la primera vista carga los datos de lluvia y la edicion Basic
+de Plotly 3.5.0, que incluye los graficos de dispersion usados por el dashboard.
+Los datos de Subsuperficial, ATSM Global y Caudales se descargan al abrir esas
+vistas. Excel se carga al pedir la primera descarga. Los recursos se publican
+en dashboard-assets junto al HTML, con nombres que permiten reutilizar la cache
+cuando el contenido coincide. El HTML local mantiene su funcionamiento sin red.
 
 El servidor selecciona fechas, zonas y estaciones segun la pregunta antes de
 preparar el contexto. Puede comparar dias, recuperar el ultimo dia de cada zona,

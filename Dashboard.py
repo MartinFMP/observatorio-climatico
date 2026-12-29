@@ -176,6 +176,53 @@ def load_atsm(source: Path = ATSM_PATH) -> dict:
 JS = r"""
 const $ = id => document.getElementById(id);
 const data = window.DATA;
+const resourceRequests = new Map();
+function loadDashboardResource(name){
+  const url=data.dashboard_resources?.[name];
+  if(!url) return Promise.resolve();
+  if(!resourceRequests.has(name)){
+    const request=name==='excel' ? new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      script.src=url;
+      script.onload=resolve;
+      script.onerror=()=>{script.remove();reject(new Error('No se pudo cargar Excel.'));};
+      document.head.append(script);
+    }) : fetch(url).then(response=>{
+      if(!response.ok) throw new Error('Datos del indicador no disponibles.');
+      return response.json();
+    }).then(payload=>{
+      Object.assign(data,payload);
+      if(name==='caudales') initializeCaudalesFilters();
+    });
+    resourceRequests.set(name,request.catch(error=>{
+      resourceRequests.delete(name);
+      throw error;
+    }));
+  }
+  return resourceRequests.get(name);
+}
+let renderRequest=0;
+function showIndicatorLoad(message, retry){
+  document.querySelectorAll('#regionChart .js-plotly-plot,#charts .js-plotly-plot')
+    .forEach(plot=>Plotly.purge(plot));
+  $('charts').replaceChildren();
+  $('regionTitle').textContent='';
+  $('regionHeading').querySelectorAll('.chart-actions').forEach(node=>node.remove());
+  const status=document.createElement('p');
+  status.role='status';
+  status.textContent=message;
+  $('regionChart').replaceChildren(status);
+  if(retry){
+    const button=document.createElement('button');
+    button.type='button';
+    button.textContent='Reintentar';
+    button.addEventListener('click',render);
+    const hint=document.createElement('small');
+    hint.textContent='Si el problema persiste, vuelve a abrir la pagina.';
+    $('regionChart').append(button,hint);
+  }
+}
+
 const colors = ['#4776d0','#dc2626','#a8afb8','#55a69b'];
 const events = ['1982/83','1997/98','2023/24','2016/17'];
 const eventControls = ['event82','event97','event23','event17'];
@@ -254,10 +301,13 @@ function addExcelDownload(chart,title,labels,xValues,heading){
   button.addEventListener('click',async()=>{
     button.disabled=true;button.textContent='…';button.title='Preparando Excel';
     try{
-      await window.exportChartExcel(chart,title,{labels,xValues,as_of:data.generated_on,
+      const options={labels,xValues,as_of:data.generated_on,
         unit:['rain','drought'].includes($('indicator').value)?'mm/día':'°C',
         indicator:$('indicator').value,region:$('indicator').value==='subsurface'?('Niño 1+2 - '+selectedSubsurfaceMonitor().depth+' - '+data.subsurface.latitude+' / '+data.subsurface.longitude):$('region').selectedOptions?.[0]?.textContent,
-        source:$('indicator').value==='subsurface'?((selectedSubsurfaceMonitor().source_label||'NOAA GODAS')+' - referencia '+selectedSubsurfaceMonitor().baseline):$('indicator').value==='atsm'?(oceanMonitor().source_label || 'NOAA'):'PISCO V3 - SENAMHI'});
+        source:$('indicator').value==='subsurface'?((selectedSubsurfaceMonitor().source_label||'NOAA GODAS')+' - referencia '+selectedSubsurfaceMonitor().baseline):$('indicator').value==='atsm'?(oceanMonitor().source_label || 'NOAA'):'PISCO V3 - SENAMHI'};
+      await loadDashboardResource('excel');
+      if(!chart.isConnected) return;
+      await window.exportChartExcel(chart,title,options);
       button.title='Descargar Excel';
     }catch(error){
       button.title='Reintentar descarga: '+error.message;
@@ -551,6 +601,7 @@ function fillDepartments(){
   render();
 }
 function render(){
+  const request=++renderRequest;
   stopSubsurfaceAnimation();
   const atsm=$('indicator').value==='atsm';
   const subsurface=$('indicator').value==='subsurface';
@@ -582,6 +633,19 @@ function render(){
   $('panelGrid').classList.toggle('caudales-view',caudales);
   $('indicatorHeading').textContent=caudales?'Caudales de los Ríos':subsurface?'Temperatura Subsuperficial del Mar':atsm?'TEMPERATURA SUPERFICIAL DEL MAR':
     ($('indicator').value==='drought'?'Sequías - Promedio Diario por Región y Departamento':'Lluvias - Promedio Diario por Región y Departamento');
+  const required=caudales ? ['caudales'] : subsurface ? ['subsurface'] :
+    globalOcean ? ['global','caudales'] : [];
+  const pending=required.filter(name=>data.dashboard_resources?.[name] &&
+    !Object.hasOwn(data,name==='global'?'global_sst':name));
+  if(pending.length){
+    showIndicatorLoad('Cargando indicador...');
+    Promise.all(pending.map(loadDashboardResource)).then(()=>{
+      if(request===renderRequest) render();
+    }).catch(()=>{
+      if(request===renderRequest) showIndicatorLoad('No se pudo cargar el indicador.',true);
+    });
+    return;
+  }
   if(caudales){drawCaudales();return;}
   if(subsurface){drawSubsurface();return;}
   if(atsm){
@@ -887,14 +951,23 @@ def render_html(payload: dict) -> str:
     body += chat_markup.replace('__MM_BOT_AVATAR_TOGGLE__', avatar)
     chat_js = (HERE / 'assets' / 'climate_chat.js').read_text(encoding='utf-8')
     chat_endpoint = html_module.escape(os.environ.get('DASHBOARD_CHAT_ENDPOINT', ''), quote=True)
-    plotly_js = get_plotlyjs().replace(r'MINUS_SIGN:"\u2212"', 'MINUS_SIGN:"-"')
+    split_resources = bool(payload.get('dashboard_resources'))
+    if split_resources:
+        plotly_url = html_module.escape(payload['dashboard_resources']['plotly'], quote=True)
+        plotly_preload = f'<link rel="preload" as="script" href="{plotly_url}">'
+        plotly_script = f'<script src="{plotly_url}"></script>'
+        excel_scripts = ''
+    else:
+        plotly_preload = ''
+        plotly_js = get_plotlyjs().replace(r'MINUS_SIGN:"\u2212"', 'MINUS_SIGN:"-"')
+        plotly_script = f'<script>{plotly_js}</script>'
+        excel_scripts = ''.join(f'<script>{(HERE / "assets" / name).read_text(encoding="utf-8")}</script>'
+                                for name in ('jszip.min.js', 'export_excel.js'))
     return (f'<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<meta name="dashboard-chat-endpoint" content="{chat_endpoint}">'
             f'<title>Dashboard de lluvias Perú</title><style>{css}</style>'
-            f'<script>{plotly_js}</script>'
-            f'<script>{(HERE / "assets" / "jszip.min.js").read_text(encoding="utf-8")}</script>'
-            f'<script>{(HERE / "assets" / "export_excel.js").read_text(encoding="utf-8")}</script></head><body>{body}'
+            f'{plotly_preload}</head><body>{body}{plotly_script}{excel_scripts}'
             f'<script>window.DATA={serialized};\n{JS}\n{ocean_tables}\n{subsurface_globe}\n{subsurface}\n{rain_tables}\n{table_fit}\n{caudales_js}\n{global_sst_js}</script><script>{chat_js}</script></body></html>')
 
 
@@ -1011,6 +1084,46 @@ def write_publication(html: str, output: Path, snapshot_data: dict | None = None
             temporary.unlink(missing_ok=True)
     return output
 
+DEFERRED_DASHBOARD_DATA = {
+    'subsurface': ('subsurface', 'globe_geography'),
+    'caudales': ('caudales',),
+    'global': ('global_sst', 'coastal_imarpe'),
+}
+
+
+def write_dashboard_resource(output: Path, name: str, extension: str, content: bytes) -> str:
+    """Give each immutable resource its own URL for browser caching."""
+    fingerprint = hashlib.sha256(content).hexdigest()[:16]
+    relative = f'dashboard-assets/{name}-{fingerprint}.{extension}'
+    resource = output.parent / relative
+    resource.parent.mkdir(parents=True, exist_ok=True)
+    if not resource.is_file() or resource.read_bytes() != content:
+        resource.write_bytes(content)
+    return relative
+
+
+def publish_dashboard(payload: dict, output: Path) -> Path:
+    generated, _ = publication_timestamp(payload.get('generated_at'))
+    full = {**payload, **generated}
+    if not os.environ.get('DASHBOARD_CHAT_ENDPOINT', '').strip():
+        return write_publication(render_html(full), output, snapshot_data=full)
+    paths = {}
+    for name, keys in DEFERRED_DASHBOARD_DATA.items():
+        section = {key: full.get(key) for key in keys}
+        encoded = json.dumps(section, ensure_ascii=False, allow_nan=False, separators=(',', ':')).encode()
+        paths[name] = write_dashboard_resource(output, name, 'json', encoded)
+    excel = b'\n;\n'.join((HERE / 'assets' / name).read_bytes()
+                           for name in ('jszip.min.js', 'export_excel.js'))
+    paths['excel'] = write_dashboard_resource(output, 'excel', 'js', excel)
+    plotly = (HERE / 'assets' / 'plotly-basic-3.5.0.min.js').read_bytes()
+    plotly = plotly.replace(rb'MINUS_SIGN:"\u2212"', b'MINUS_SIGN:"-"')
+    paths['plotly'] = write_dashboard_resource(output, 'plotly-basic', 'js', plotly)
+    deferred = {key for keys in DEFERRED_DASHBOARD_DATA.values() for key in keys}
+    display = {key: value for key, value in full.items() if key not in deferred}
+    display['dashboard_resources'] = paths
+    return write_publication(render_html(display), output, snapshot_data=full)
+
+
 def build_dashboard(source: Path = DATA_PATH, output: Path = OUTPUT_PATH, as_of=None) -> Path:
     if not source.is_file():
         raise FileNotFoundError(f'Falta {source}. Ejecuta preparar_dashboard.py y preparar_indicadores_dashboard.py en la carpeta PISCO V3.')
@@ -1039,10 +1152,7 @@ def build_dashboard(source: Path = DATA_PATH, output: Path = OUTPUT_PATH, as_of=
         'globe_geography': load_globe_geography(),
         'global_sst': load_global_sst(as_of=as_of),
         'coastal_imarpe': load_coastal_input(as_of)}
-    generated, _ = publication_timestamp(payload.get('generated_at'))
-    publication = {**to_daily_rainfall(payload), **generated}
-    html = render_html(publication)
-    return write_publication(html, output, snapshot_data=publication)
+    return publish_dashboard(to_daily_rainfall(payload), Path(output))
 
 
 def main() -> None:

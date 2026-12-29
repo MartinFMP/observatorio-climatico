@@ -81,6 +81,34 @@ class ChatBuildTests(unittest.TestCase):
         local, _ = json.JSONDecoder().raw_decode(local_html.rsplit('<script>window.DATA=', 1)[1])
         self.assertTrue(local['rain_daily_observations'] == self.data['rain_daily_observations'])
 
+    def test_publication_defers_heavy_views_and_keeps_chat_generation(self):
+        import gzip
+        from Chatbot.context import Snapshot
+
+        with TemporaryDirectory() as directory:
+            output = Path(directory) / 'index.html'
+            with patch.dict('os.environ', {'DASHBOARD_CHAT_ENDPOINT': 'https://chat.example/api/chat'}):
+                Dashboard.publish_dashboard(self.data, output)
+            browser = Snapshot(output).load()
+            for group, keys in {
+                'subsurface': ('subsurface', 'globe_geography'),
+                'caudales': ('caudales',),
+                'global': ('global_sst', 'coastal_imarpe'),
+            }.items():
+                sidecar = json.loads((output.parent / browser['dashboard_resources'][group]).read_bytes())
+                for key in keys:
+                    self.assertNotIn(key, browser)
+                    self.assertEqual(sidecar[key], self.data[key])
+            self.assertTrue((output.parent / browser['dashboard_resources']['excel']).is_file())
+            self.assertNotIn('rain_daily_observations', browser)
+            plotly = output.parent / browser['dashboard_resources']['plotly']
+            startup_bytes = sum(len(gzip.compress(path.read_bytes())) for path in (output, plotly))
+            self.assertLess(startup_bytes, 700_000)
+            chat = json.loads(output.with_name('chat-data.json').read_bytes())
+            self.assertEqual(chat['generated_at'], browser['generated_at'])
+            self.assertEqual(len(chat['rain_daily_observations']['rows']),
+                             len(self.data['rain_daily_observations']['rows']))
+
     def test_mismatched_complete_snapshot_cannot_replace_publication(self):
         html = Dashboard.render_html(self.data)
         with TemporaryDirectory() as directory:
