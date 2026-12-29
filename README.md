@@ -83,6 +83,45 @@ inferior. Los faltantes quedan vacíos. Una hoja adicional identifica fuente,
 fecha e indicador. La descarga funciona desde el HTML sin un servidor ni
 conexión; JSZip y el exportador están incorporados en el archivo.
 
+### Consultas sobre todos los registros publicados
+
+MM-Bot consulta los datos numericos y la metodologia publicados del observatorio,
+aunque la pantalla muestre otro indicador. El generador incorpora tambien
+`rain_daily_observations`: todas las observaciones diarias SENAMHI disponibles,
+con estacion, fecha, cantidad y calidad. El mismo bloque se conserva en el HTML
+y en `chat-data.json`; los graficos y sus formulas no cambian.
+
+El servidor selecciona fechas, zonas y estaciones segun la pregunta antes de
+preparar el contexto. Puede comparar dias, recuperar el ultimo dia de cada zona,
+resolver seguimientos y calcular sumas observadas con su cobertura. Distingue
+precipitacion observada en mm, medias de estaciones y anomalias de los graficos
+en mm/dia. No suma estaciones para llamarlo total de una ciudad ni convierte
+trazas o faltantes en cero. Los acumulados completos se distinguen de las sumas
+parciales de dias observados. Las consultas extensas conservan resumenes y extremos,
+y explicitan cuando el detalle diario requiere acotar la consulta.
+
+Las explicaciones climaticas generales se distinguen de las mediciones del
+observatorio. El bot no consulta datos meteorologicos en vivo ni estima cifras
+leyendo colores de mapas. La informacion no publicada sigue identificandose
+como no disponible; no se inventa para completar una respuesta.
+
+Verificacion de esta mejora (28/12/2026): la suite completa del chat ejecuto
+117 pruebas, con 116 aprobadas y una prueba opcional de credenciales nativas
+omitida; cobertura conjunta 94 %. Despues de ampliar expresiones de fechas y
+refactorizar los selectores, pasaron 21 pruebas de consultas, 24 regresiones de
+contexto y 9 del exportador. La exportacion real se mantuvo identica byte por byte
+tras el refactor. Las cuatro pruebas del paquete completo tambien pasaron,
+incluida la reconstruccion en carpeta limpia y el arranque de la API. El limite
+de esa reconstruccion en frio se amplio de 60 a 120 segundos para la base completa.
+
+Evidencia TDD: los modulos nuevos fallaron inicialmente por ausencia de
+implementacion; la prueba del generador detecto que faltaban las observaciones
+diarias en el HTML. Las regresiones de fechas/seguimientos reprodujeron sus
+casos antes de corregirlos. Piura 27/12/2026 se verifico ademas directamente contra
+el CSV: media 11,80 mm, seis cantidades numericas y 22 estaciones en el inventario.
+El JSON publico local mide 6,36 MB, por debajo del limite de lectura de Render.
+Las pruebas no consultaron OpenAI ni alteraron los archivos de observaciones.
+
 ## Publicación y actualización automática en GitHub
 
 El workflow `.github/workflows/actualizar-dashboard.yml` consulta NOAA y SENAMHI,

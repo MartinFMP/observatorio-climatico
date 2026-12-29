@@ -5,6 +5,7 @@ the final display bound is applied only after netting the station anomalies.
 """
 from __future__ import annotations
 
+from .rain_queries import daily_rain_context
 from collections import defaultdict
 import json
 import math
@@ -18,7 +19,7 @@ METHOD = (
     'ATSM es anomalía de temperatura superficial; TSM es nivel absoluto, en °C. '
     'Las mediciones costeras IMARPE y las medias de las áreas Niño NOAA son productos distintos. '
     'Paita actual usa IMARPE; los históricos 1982/83 y 1997/98 proceden del Excel original copiado a valores. '
-    'Lluvias/Sequías están en mm/día, no son acumulados. Se netean primero los valores positivos '
+    'Los graficos de Lluvias/Sequias muestran anomalias y medias en mm/dia. daily_observations contiene precipitacion observada en mm de cada dia y acumulados por estacion con cobertura explicita; no confundirlos. Se netean primero los valores positivos '
     'y negativos de cada estación a lo largo del período. Los departamentos promedian estaciones; '
     'las regiones usan los pesos originales del dashboard. El indicador exceso=max(anomalía neta,0); '
     'déficit=max(-anomalía neta,0). El cuadro adicional conserva media, máximo y mínimo con signo '
@@ -266,7 +267,7 @@ def question_topics(data, text):
     topics = set()
     if 'sequia' in text or 'deficit' in text:
         topics.add('drought')
-    if any(word in text for word in ['lluv', 'pisco', 'precipit']):
+    if any(word in text for word in ['lluv', 'llov', 'pisco', 'precipit']):
         topics.add('rain')
     if any(word in text for word in ['subsuperfic', 'profund', 'godas']):
         topics.add('subsurface')
@@ -278,9 +279,12 @@ def question_topics(data, text):
     if any(mentions(text, station.get('name', '')) and normalized(station.get('name', '')) not in department_names
            for station in data.get('coastal_imarpe', {}).get('stations', [])):
         topics.add('atsm')
+    if any(mentions(text, sid) or (mentions(text, station.get('name', '')) and (normalized(station.get('name', '')) not in department_names or 'estacion' in text))
+           for sid, station in data.get('rain_daily_observations', {}).get('stations', {}).items()):
+        topics.add('rain')
     river_names = [s.get('river', '') for s in data.get('caudales', {}).get('stations', [])]
     if (re.search(r'\brios?\b', text) or any(word in text for word in ['caudal', 'capacidad', 'desbord']) or
-            any(mentions(text, name) for name in river_names)):
+            any(mentions(text, name) and normalized(name) not in department_names for name in river_names)):
         topics.add('caudales')
     if not topics and any(mentions(text, d['name']) for d in data.get('departments', [])):
         topics.add('rain')
@@ -289,17 +293,18 @@ def question_topics(data, text):
 
 def retrieval_text(data, message, history):
     text = normalized(message)
-    # Only elliptical follow-ups inherit the last user's subject; fresh explicit
-    # questions never inherit unrelated page filters or earlier question topics.
     if len(text) < 110 and not question_topics(data, text):
-        followup = re.search(r'\b(y|eso|esos|esa|mismo|misma|antes|ahora|en)\b', text)
+        followup = re.search(r'\b(y|eso|esos|esa|mismo|misma|antes|ahora|en|ayer|anteayer)\b', text)
         if followup:
-            previous = next((item.get('content', '') for item in reversed(history or [])
-                             if item.get('role') == 'user' and isinstance(item.get('content'), str)), '')
-            if previous:
-                return normalized(previous[-2000:]) + '\nPregunta de seguimiento: ' + text
+            for item in reversed(history or []):
+                if item.get('role') != 'user' or not isinstance(item.get('content'), str):
+                    continue
+                previous = normalized(item['content'][-2000:])
+                names, regions = geography_selection(data, previous, {})
+                elliptical = bool(re.match(r'^\W*y\b', previous))
+                if question_topics(data, previous) and (names or regions or not elliptical):
+                    return previous + '\nPregunta de seguimiento: ' + text
     return text
-
 
 def rain_context(data, message, filters, metrics=None):
     text = normalized(message)
@@ -330,7 +335,8 @@ def rain_context(data, message, filters, metrics=None):
             entry['drought_monthly_values'] = current.get('regions', {}).get('drought', {}).get(region_id)
             entry['drought_table_periods'] = rain_periods(weekly, weekly.get('period_regions', {}).get(region_id, []), 'drought')
         selected_regions[region_id] = clean(entry)
-    return {'indicator': indicator, 'metrics': metrics, 'unit': 'mm/día',
+    return {'daily_observations': daily_rain_context(data, text, filters, names, region_ids),
+            'indicator': indicator, 'metrics': metrics, 'unit': 'mm/día',
             'monthly_labels': data.get('months'), 'season': current.get('label'),
             'source': 'SENAMHI; referencia local PISCO V3', 'cutoff_date': current.get('latest_date'),
             'departments': selected_departments, 'regions': selected_regions,
@@ -386,6 +392,7 @@ def fit_context(result):
     """Keep overview facts for every topic; reduce redundant history before refusing."""
     if len(json.dumps(result, ensure_ascii=False, allow_nan=False)) <= CONTEXT_LIMIT:
         return result
+    result = {**result, 'overview': dict(result['overview'])}
     # A column-oriented overview preserves every station and department while
     # removing repeated field names. Detailed requested series remain untouched.
     for key in ['rain_departments', 'rain_regions']:
@@ -396,6 +403,28 @@ def fit_context(result):
                 'rows': [[name, *[record.get(column) for column in columns]] for name, record in records.items()]}
     if len(json.dumps(result, ensure_ascii=False, allow_nan=False)) <= CONTEXT_LIMIT:
         return result
+    daily = result.get('rain', {}).get('daily_observations')
+    if daily and daily.get('interval_departments'):
+        reduced = {**daily, 'department_series': {},
+                   'days': daily.get('days', []) if len(daily.get('days', [])) == 1 else [],
+                   'summary_only': True,
+                   'detail_note': 'Se conservan resumenes y extremos del intervalo; el detalle diario extenso requiere una consulta mas acotada.'}
+        rain = {key: value for key, value in result['rain'].items()
+                if key != 'daily_observations'}
+        result = {**result, 'rain': {**rain, 'daily_observations': reduced}}
+        topics = set(result.get('requested_topics', ['rain']))
+        def requested_overview(key):
+            if key.startswith('rain_'): return bool(topics & {'rain', 'drought'})
+            if key == 'caudales': return 'caudales' in topics
+            if key.startswith(('atsm_', 'coastal_', 'global_sst')): return 'atsm' in topics
+            if key.startswith('subsurface'): return 'subsurface' in topics
+            return True
+        result['overview'] = {key: value for key, value in result['overview'].items() if requested_overview(key)}
+        if len(json.dumps(result, ensure_ascii=False, allow_nan=False)) > CONTEXT_LIMIT:
+            result['overview'] = {key: value for key, value in result['overview'].items() if key not in {'rain_departments', 'rain_regions'}}
+            reduced['overview_reduction_note'] = 'Se omiten resumenes mensuales redundantes para priorizar el intervalo diario solicitado.'
+        if len(json.dumps(result, ensure_ascii=False, allow_nan=False)) <= CONTEXT_LIMIT:
+            return result
     raise ValueError('La consulta reúne muchos períodos y zonas. Indica en el chat qué región o período quieres analizar primero.')
 
 

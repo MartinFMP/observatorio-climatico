@@ -1011,6 +1011,7 @@ def build_dashboard(source: Path = DATA_PATH, output: Path = OUTPUT_PATH, as_of=
     validate_indicators(raw)
     paita = load_paita_input(as_of)
     from fuentes_lluvias.monitoreo import load_monitoring
+    from Chatbot.rain_snapshot import load_daily_observations
     rain_current = load_monitoring(RAIN_DIRECTORY / 'observaciones_diarias.csv',
                                   RAIN_DIRECTORY / 'estaciones.json', source)
     rain_weekly = load_rain_weekly(RAIN_DIRECTORY / 'observaciones_diarias.csv',
@@ -1018,12 +1019,16 @@ def build_dashboard(source: Path = DATA_PATH, output: Path = OUTPUT_PATH, as_of=
                                   source.with_name('pisco_referencia_estaciones.json'), rain_current,
                                   raw['metadata']['spatial_weights'],
                                   {item['name']: str(item['region']) for item in raw['departments']}) if rain_current is not None else None
+    daily_observations = load_daily_observations(
+        RAIN_DIRECTORY / 'observaciones_diarias.csv', RAIN_DIRECTORY / 'estaciones.json',
+        {item['name']: str(item['region']) for item in raw['departments']}, as_of=as_of)
     display = integrate_station_comparison(raw, rain_current)
     payload = {**display, 'regional_indicators': {
         'rain': display['regional_rain_series'], 'drought': display['regional_drought_series']},
         'atsm': load_atsm(), 'atsm_current': load_current_atsm(), 'rain_current': rain_current, 'paita': paita,
         'subsurface': load_subsurface_input(as_of), 'rain_weekly': rain_weekly,
         'caudales': load_caudales_input(),
+        'rain_daily_observations': daily_observations,
         'globe_geography': load_globe_geography(),
         'global_sst': load_global_sst(as_of=as_of),
         'coastal_imarpe': load_coastal_input(as_of)}

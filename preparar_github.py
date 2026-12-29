@@ -14,6 +14,7 @@ FILES = (
     '.gitattributes',
     '.github/workflows/actualizar-dashboard.yml',
     'Chatbot/__init__.py', 'Chatbot/context.py', 'Chatbot/server.py', 'Chatbot/render.py',
+    'Chatbot/rain_snapshot.py', 'Chatbot/rain_queries.py',
     'chat-data.json', 'preparar_github.py',
     'Caudales/__init__.py', 'Caudales/actualizar.py', 'Caudales/datos.json', 'Caudales/mensual.py', 'Caudales/mensuales.json', 'Caudales/METODOLOGIA.md',
     'Dashboard.py', 'paita.py', 'paita_imarpe.py', 'paita_historicos.py', 'paita_referencia.py',
@@ -55,6 +56,7 @@ FILES = (
 RENDER_FILES = (
     '.gitattributes',
     'Chatbot/__init__.py', 'Chatbot/context.py', 'Chatbot/server.py', 'Chatbot/render.py',
+    'Chatbot/rain_snapshot.py', 'Chatbot/rain_queries.py',
     'chat-data.json', 'index.html', 'Dashboard.py', 'preparar_github.py', 'README.md',
     'assets/climate_chat.html', 'assets/climate_chat.css', 'assets/climate_chat.js',
     'assets/mm_bot_avatar.svg', '.github/workflows/actualizar-dashboard.yml',
