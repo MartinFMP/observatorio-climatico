@@ -63,17 +63,45 @@ class ChatBuildTests(unittest.TestCase):
                     Dashboard.write_publication(html, output)
                 self.assertEqual(output.read_text(encoding='utf-8'), 'previous publication')
 
-    def test_build_publishes_full_daily_observations_in_html_and_json(self):
+    def test_public_html_excludes_raw_rows_but_chat_snapshot_retains_them(self):
+        original = json.dumps(self.data, ensure_ascii=False)
+        with patch.dict('os.environ', {'DASHBOARD_CHAT_ENDPOINT': 'https://chat.example/api/chat'}):
+            html = Dashboard.render_html(self.data)
+        embedded, _ = json.JSONDecoder().raw_decode(html.rsplit('<script>window.DATA=', 1)[1])
+        self.assertNotIn('rain_daily_observations', embedded.keys())
+        with TemporaryDirectory() as directory:
+            output = Path(directory) / 'index.html'
+            Dashboard.write_publication(html, output, snapshot_data=self.data)
+            published = json.loads(output.with_name('chat-data.json').read_text(encoding='utf-8'))
+        self.assertTrue(published['rain_daily_observations'] == self.data['rain_daily_observations'])
+        self.assertEqual(published['generated_at'], embedded['generated_at'])
+        self.assertEqual(json.dumps(self.data, ensure_ascii=False), original)
+        with patch.dict('os.environ', {'DASHBOARD_CHAT_ENDPOINT': ''}):
+            local_html = Dashboard.render_html(self.data)
+        local, _ = json.JSONDecoder().raw_decode(local_html.rsplit('<script>window.DATA=', 1)[1])
+        self.assertTrue(local['rain_daily_observations'] == self.data['rain_daily_observations'])
+
+    def test_mismatched_complete_snapshot_cannot_replace_publication(self):
+        html = Dashboard.render_html(self.data)
+        with TemporaryDirectory() as directory:
+            output = Path(directory) / 'index.html'
+            output.write_text('previous publication', encoding='utf-8')
+            with self.assertRaises(ValueError):
+                Dashboard.write_publication(html, output, snapshot_data={**self.data, 'generated_at': '2000-01-01T00:00:00+00:00'})
+            self.assertEqual(output.read_text(encoding='utf-8'), 'previous publication')
+            self.assertFalse(output.with_name('chat-data.json').exists())
+
+    def test_public_build_keeps_full_daily_observations_only_in_chat_json(self):
         import csv
         from Chatbot.context import Snapshot
         with TemporaryDirectory() as directory:
             output = Path(directory) / 'index.html'
-            Dashboard.build_dashboard(output=output)
+            with patch.dict('os.environ', {'DASHBOARD_CHAT_ENDPOINT': 'https://chat.example/api/chat'}):
+                Dashboard.build_dashboard(output=output)
             embedded = Snapshot(output).load()
             public = json.loads(output.with_name('chat-data.json').read_text(encoding='utf-8'))
-            self.assertIn('rain_daily_observations', embedded.keys())
-            daily = embedded['rain_daily_observations']
-            self.assertTrue(daily == public['rain_daily_observations'], 'Daily snapshot blocks differ')
+            self.assertNotIn('rain_daily_observations', embedded.keys())
+            daily = public['rain_daily_observations']
             self.assertEqual(public['generated_at'], embedded['generated_at'])
             self.assertLess(output.with_name('chat-data.json').stat().st_size, 12_000_000)
         source = self.root / 'data/lluvias_actuales/senamhi/observaciones_diarias.csv'

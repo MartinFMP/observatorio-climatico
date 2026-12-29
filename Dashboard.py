@@ -677,7 +677,7 @@ BODY = """
    <div id="panelGrid">
    <article class="card regional">
     <div class="chart-heading" id="regionHeading"><h2 id="regionTitle"></h2></div>
-    <div class="chart" id="regionChart"></div>
+    <div class="chart" id="regionChart"><p role="status">Cargando indicadores climaticos...</p></div>
    </article>
    <div id="charts" aria-live="polite"></div>
    </div>
@@ -707,7 +707,9 @@ def publication_timestamp(value=None):
 def render_html(payload: dict) -> str:
     generated, update_label = publication_timestamp(payload.get('generated_at'))
     payload = {**payload, **generated}
-    serialized = json.dumps(payload, ensure_ascii=False, allow_nan=False).replace('<', '\\u003c')
+    display_payload = ({key: value for key, value in payload.items() if key != 'rain_daily_observations'}
+                       if os.environ.get('DASHBOARD_CHAT_ENDPOINT', '').strip() else payload)
+    serialized = json.dumps(display_payload, ensure_ascii=False, allow_nan=False, separators=(',', ':')).replace('<', '\\u003c')
     # Official emblem: https://estadisticas.bcrp.gob.pe/estadisticas/series/images/logo-70-espacio.png
     logo = base64.b64encode((HERE / 'assets' / 'bcrp-logo.png').read_bytes()).decode('ascii')
     body = BODY.replace('__BCRP_LOGO__', 'data:image/png;base64,' + logo)
@@ -974,8 +976,8 @@ def load_subsurface_input(as_of=None):
                        for key, layer in snapshot['layers'].items()}}
 
 
-def write_publication(html: str, output: Path) -> Path:
-    """Publish HTML and a factual snapshot from the exact same JSON."""
+def write_publication(html: str, output: Path, snapshot_data: dict | None = None) -> Path:
+    """Publish display data and the complete chat snapshot with matching generation."""
     from Chatbot.context import clean
     from tempfile import NamedTemporaryFile
 
@@ -985,6 +987,11 @@ def write_publication(html: str, output: Path) -> Path:
     data, _ = json.JSONDecoder().raw_decode(parts[1])
     if not isinstance(data, dict) or not data.get('generated_at'):
         raise ValueError('La publicacion debe incluir su fecha de generacion.')
+    if snapshot_data is not None:
+        if not isinstance(snapshot_data, dict) or any(
+                snapshot_data.get(key) != data.get(key) for key in ('generated_at', 'generated_on')):
+            raise ValueError('La pagina y los datos completos deben tener la misma generacion.')
+        data = snapshot_data
     snapshot = json.dumps(clean(data), ensure_ascii=False, allow_nan=False, separators=(',', ':'))
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -1032,8 +1039,10 @@ def build_dashboard(source: Path = DATA_PATH, output: Path = OUTPUT_PATH, as_of=
         'globe_geography': load_globe_geography(),
         'global_sst': load_global_sst(as_of=as_of),
         'coastal_imarpe': load_coastal_input(as_of)}
-    html = render_html(to_daily_rainfall(payload))
-    return write_publication(html, output)
+    generated, _ = publication_timestamp(payload.get('generated_at'))
+    publication = {**to_daily_rainfall(payload), **generated}
+    html = render_html(publication)
+    return write_publication(html, output, snapshot_data=publication)
 
 
 def main() -> None:

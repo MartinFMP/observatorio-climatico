@@ -88,8 +88,12 @@ conexión; JSZip y el exportador están incorporados en el archivo.
 MM-Bot consulta los datos numericos y la metodologia publicados del observatorio,
 aunque la pantalla muestre otro indicador. El generador incorpora tambien
 `rain_daily_observations`: todas las observaciones diarias SENAMHI disponibles,
-con estacion, fecha, cantidad y calidad. El mismo bloque se conserva en el HTML
-y en `chat-data.json`; los graficos y sus formulas no cambian.
+con estacion, fecha, cantidad y calidad. El bloque completo se conserva en
+`chat-data.json`, que lee Render. Cuando `DASHBOARD_CHAT_ENDPOINT` esta configurado,
+el HTML publico omite esos registros exclusivos del chat para evitar retrasar
+la inicializacion de filtros y graficos. El HTML local conserva el bloque para
+el servidor local. Ambas salidas comparten la misma fecha de generacion; las
+formulas y los datos utilizados por los graficos se mantienen.
 
 El servidor selecciona fechas, zonas y estaciones segun la pregunta antes de
 preparar el contexto. Puede comparar dias, recuperar el ultimo dia de cada zona,
